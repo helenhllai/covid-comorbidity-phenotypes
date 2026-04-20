@@ -1,0 +1,2394 @@
+icd10_term,description,Domain,SubDomain
+J40,"Bronchitis, not specified as acute or chronic",Resp,COPD
+J410,Simple chronic bronchitis,Resp,COPD
+J411,Mucopurulent chronic bronchitis,Resp,COPD
+J418,Mixed simple and mucopurulent chronic bronchitis,Resp,COPD
+J42,Unspecified chronic bronchitis,Resp,COPD
+J430,Unilateral pulmonary emphysema [MacLeod's syndrome],Resp,COPD
+J431,Panlobular emphysema,Resp,COPD
+J432,Centrilobular emphysema,Resp,COPD
+J438,Other emphysema,Resp,COPD
+J439,"Emphysema, unspecified",Resp,COPD
+J440,Chronic obstructive pulmon disease w acute lower resp infct,Resp,COPD
+J441,Chronic obstructive pulmonary disease w (acute) exacerbation,Resp,COPD
+J449,"Chronic obstructive pulmonary disease, unspecified",Resp,COPD
+J470,Bronchiectasis with acute lower respiratory infection,Resp,COPD
+J471,Bronchiectasis with (acute) exacerbation,Resp,COPD
+J479,"Bronchiectasis, uncomplicated",Resp,COPD
+J4520,"Mild intermittent asthma, uncomplicated",Resp,Asthma
+J4521,Mild intermittent asthma with (acute) exacerbation,Resp,Asthma
+J4522,Mild intermittent asthma with status asthmaticus,Resp,Asthma
+J4530,"Mild persistent asthma, uncomplicated",Resp,Asthma
+J4531,Mild persistent asthma with (acute) exacerbation,Resp,Asthma
+J4532,Mild persistent asthma with status asthmaticus,Resp,Asthma
+J4540,"Moderate persistent asthma, uncomplicated",Resp,Asthma
+J4541,Moderate persistent asthma with (acute) exacerbation,Resp,Asthma
+J4542,Moderate persistent asthma with status asthmaticus,Resp,Asthma
+J4550,"Severe persistent asthma, uncomplicated",Resp,Asthma
+J4551,Severe persistent asthma with (acute) exacerbation,Resp,Asthma
+J4552,Severe persistent asthma with status asthmaticus,Resp,Asthma
+J45901,Unspecified asthma with (acute) exacerbation,Resp,Asthma
+J45902,Unspecified asthma with status asthmaticus,Resp,Asthma
+J45909,"Unspecified asthma, uncomplicated",Resp,Asthma
+J45990,Exercise induced bronchospasm,Resp,Asthma
+J45991,Cough variant asthma,Resp,Asthma
+J45998,Other asthma,Resp,Asthma
+N181,"Chronic kidney disease, stage 1",Renal,CKD
+N182,"Chronic kidney disease, stage 2 (mild)",Renal,CKD
+N183,"Chronic kidney disease, stage 3 (moderate)",Renal,CKD
+N184,"Chronic kidney disease, stage 4 (severe)",Renal,CKD
+N185,"Chronic kidney disease, stage 5",Renal,CKD
+N186,End stage renal disease,Renal,CKD
+N189,"Chronic kidney disease, unspecified",Renal,CKD
+E0800,Diab d/t undrl cond w hyprosm w/o nonket hyprgly-hypros coma,Metabolic,Diabetes
+E0801,Diabetes due to underlying condition w hyprosm w coma,Metabolic,Diabetes
+E0810,Diabetes due to underlying condition w ketoacidosis w/o coma,Metabolic,Diabetes
+E0811,Diabetes due to underlying condition w ketoacidosis w coma,Metabolic,Diabetes
+E0822,Diabetes due to undrl cond w diabetic chronic kidney disease,Metabolic,Diabetes
+E0829,Diabetes due to undrl condition w oth diabetic kidney comp,Metabolic,Diabetes
+E08311,Diab due to undrl cond w unsp diabetic rtnop w macular edema,Metabolic,Diabetes
+E08319,Diab due to undrl cond w unsp diab rtnop w/o macular edema,Metabolic,Diabetes
+E083211,"Diabetes with mild nonp rtnop with macular edema, right eye",Metabolic,Diabetes
+E083212,"Diabetes with mild nonp rtnop with macular edema, left eye",Metabolic,Diabetes
+E083213,"Diabetes with mild nonp rtnop with macular edema, bilateral",Metabolic,Diabetes
+E083219,"Diabetes with mild nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E083291,"Diabetes with mild nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E083292,"Diab with mild nonp rtnop without macular edema, left eye",Metabolic,Diabetes
+E083293,"Diabetes with mild nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E083299,"Diabetes with mild nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E083311,"Diabetes with moderate nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E083312,"Diab with moderate nonp rtnop with macular edema, left eye",Metabolic,Diabetes
+E083313,"Diabetes with moderate nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E083319,"Diabetes with moderate nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E083391,"Diab with moderate nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E083392,"Diab with moderate nonp rtnop without macular edema, l eye",Metabolic,Diabetes
+E083393,"Diabetes with moderate nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E083399,"Diab with moderate nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E083411,"Diabetes with severe nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E083412,"Diabetes with severe nonp rtnop with macular edema, left eye",Metabolic,Diabetes
+E083413,"Diabetes with severe nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E083419,"Diabetes with severe nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E083491,"Diabetes with severe nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E083492,"Diab with severe nonp rtnop without macular edema, left eye",Metabolic,Diabetes
+E083493,"Diabetes with severe nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E083499,"Diabetes with severe nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E083511,"Diab with prolif diabetic rtnop with macular edema, r eye",Metabolic,Diabetes
+E083512,"Diab with prolif diabetic rtnop with macular edema, left eye",Metabolic,Diabetes
+E083513,"Diabetes with prolif diabetic rtnop with macular edema, bi",Metabolic,Diabetes
+E083519,"Diabetes with prolif diabetic rtnop with macular edema, unsp",Metabolic,Diabetes
+E083521,"Diab with prolif diab rtnop with trctn dtch macula, r eye",Metabolic,Diabetes
+E083522,"Diab with prolif diab rtnop with trctn dtch macula, left eye",Metabolic,Diabetes
+E083523,"Diab with prolif diabetic rtnop with trctn dtch macula, bi",Metabolic,Diabetes
+E083529,"Diab with prolif diabetic rtnop with trctn dtch macula, unsp",Metabolic,Diabetes
+E083531,"Diab with prolif diab rtnop with trctn dtch n-mcla, r eye",Metabolic,Diabetes
+E083532,"Diab with prolif diab rtnop with trctn dtch n-mcla, left eye",Metabolic,Diabetes
+E083533,"Diab with prolif diabetic rtnop with trctn dtch n-mcla, bi",Metabolic,Diabetes
+E083539,"Diab with prolif diabetic rtnop with trctn dtch n-mcla, unsp",Metabolic,Diabetes
+E083541,"Diabetes with prolif diabetic rtnop with comb detach, r eye",Metabolic,Diabetes
+E083542,"Diab with prolif diabetic rtnop with comb detach, left eye",Metabolic,Diabetes
+E083543,"Diabetes with prolif diabetic rtnop with combined detach, bi",Metabolic,Diabetes
+E083549,"Diabetes with prolif diabetic rtnop with comb detach, unsp",Metabolic,Diabetes
+E083551,"Diabetes with stable prolif diabetic retinopathy, right eye",Metabolic,Diabetes
+E083552,"Diabetes with stable prolif diabetic retinopathy, left eye",Metabolic,Diabetes
+E083553,"Diabetes with stable prolif diabetic retinopathy, bilateral",Metabolic,Diabetes
+E083559,"Diabetes with stable prolif diabetic retinopathy, unsp",Metabolic,Diabetes
+E083591,"Diab with prolif diabetic rtnop without macular edema, r eye",Metabolic,Diabetes
+E083592,"Diab with prolif diab rtnop without macular edema, left eye",Metabolic,Diabetes
+E083593,"Diab with prolif diabetic rtnop without macular edema, bi",Metabolic,Diabetes
+E083599,"Diab with prolif diabetic rtnop without macular edema, unsp",Metabolic,Diabetes
+E0837X1,"Diab with diabetic macular edema, resolved fol trtmt, r eye",Metabolic,Diabetes
+E0837X2,"Diab with diab macular edema, resolved fol trtmt, left eye",Metabolic,Diabetes
+E0837X3,"Diabetes with diabetic macular edema, resolved fol trtmt, bi",Metabolic,Diabetes
+E0837X9,"Diab with diabetic macular edema, resolved fol trtmt, unsp",Metabolic,Diabetes
+E0839,Diabetes due to undrl condition w oth diabetic opth comp,Metabolic,Diabetes
+E0840,"Diabetes due to underlying condition w diabetic neurop, unsp",Metabolic,Diabetes
+E0841,Diabetes due to undrl condition w diabetic mononeuropathy,Metabolic,Diabetes
+E0842,Diabetes due to underlying condition w diabetic polyneurop,Metabolic,Diabetes
+E0843,Diab due to undrl cond w diabetic autonm (poly)neuropathy,Metabolic,Diabetes
+E0844,Diabetes due to underlying condition w diabetic amyotrophy,Metabolic,Diabetes
+E0849,Diabetes due to undrl condition w oth diabetic neuro comp,Metabolic,Diabetes
+E0851,Diab due to undrl cond w diab prph angiopath w/o gangrene,Metabolic,Diabetes
+E0852,Diab due to undrl cond w diabetic prph angiopath w gangrene,Metabolic,Diabetes
+E0859,Diabetes due to underlying condition w oth circulatory comp,Metabolic,Diabetes
+E08610,Diabetes due to undrl cond w diabetic neuropathic arthrop,Metabolic,Diabetes
+E08618,Diabetes due to underlying condition w oth diabetic arthrop,Metabolic,Diabetes
+E08620,Diabetes due to underlying condition w diabetic dermatitis,Metabolic,Diabetes
+E08621,Diabetes mellitus due to underlying condition w foot ulcer,Metabolic,Diabetes
+E08622,Diabetes due to underlying condition w oth skin ulcer,Metabolic,Diabetes
+E08628,Diabetes due to underlying condition w oth skin comp,Metabolic,Diabetes
+E08630,Diabetes due to underlying condition w periodontal disease,Metabolic,Diabetes
+E08638,Diabetes due to underlying condition w oth oral comp,Metabolic,Diabetes
+E08641,Diabetes due to underlying condition w hypoglycemia w coma,Metabolic,Diabetes
+E08649,Diabetes due to underlying condition w hypoglycemia w/o coma,Metabolic,Diabetes
+E0865,Diabetes due to underlying condition w hyperglycemia,Metabolic,Diabetes
+E0869,Diabetes due to underlying condition w oth complication,Metabolic,Diabetes
+E088,Diabetes due to underlying condition w unsp complications,Metabolic,Diabetes
+E089,Diabetes due to underlying condition w/o complications,Metabolic,Diabetes
+E0900,Drug/chem diab w hyprosm w/o nonket hyprgly-hypros coma,Metabolic,Diabetes
+E0901,Drug/chem diabetes mellitus w hyperosmolarity w coma,Metabolic,Diabetes
+E0910,Drug/chem diabetes mellitus w ketoacidosis w/o coma,Metabolic,Diabetes
+E0911,Drug/chem diabetes mellitus w ketoacidosis w coma,Metabolic,Diabetes
+E0922,Drug/chem diabetes w diabetic chronic kidney disease,Metabolic,Diabetes
+E0929,Drug/chem diabetes w oth diabetic kidney complication,Metabolic,Diabetes
+E09311,Drug/chem diabetes w unsp diabetic rtnop w macular edema,Metabolic,Diabetes
+E09319,Drug/chem diabetes w unsp diabetic rtnop w/o macular edema,Metabolic,Diabetes
+E093211,"Drug/chem diab with mild nonp rtnop with mclr edema, r eye",Metabolic,Diabetes
+E093212,"Drug/chem diab with mild nonp rtnop with mclr edema, l eye",Metabolic,Diabetes
+E093213,"Drug/chem diab with mild nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E093219,"Drug/chem diab with mild nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E093291,"Drug/chem diab with mild nonp rtnop w/o mclr edema, r eye",Metabolic,Diabetes
+E093292,"Drug/chem diab with mild nonp rtnop w/o mclr edema, l eye",Metabolic,Diabetes
+E093293,"Drug/chem diab with mild nonp rtnop without mclr edema, bi",Metabolic,Diabetes
+E093299,"Drug/chem diab with mild nonp rtnop without mclr edema, unsp",Metabolic,Diabetes
+E093311,"Drug/chem diab with mod nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E093312,"Drug/chem diab with mod nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E093313,"Drug/chem diab with mod nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E093319,"Drug/chem diab with mod nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E093391,"Drug/chem diab with mod nonp rtnop without mclr edema, r eye",Metabolic,Diabetes
+E093392,"Drug/chem diab with mod nonp rtnop without mclr edema, l eye",Metabolic,Diabetes
+E093393,"Drug/chem diab with mod nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E093399,"Drug/chem diab with mod nonp rtnop without mclr edema, unsp",Metabolic,Diabetes
+E093411,"Drug/chem diab with severe nonp rtnop with mclr edema, r eye",Metabolic,Diabetes
+E093412,"Drug/chem diab with severe nonp rtnop with mclr edema, l eye",Metabolic,Diabetes
+E093413,"Drug/chem diab with severe nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E093419,"Drug/chem diab with severe nonp rtnop with mclr edema, unsp",Metabolic,Diabetes
+E093491,"Drug/chem diab with severe nonp rtnop w/o mclr edema, r eye",Metabolic,Diabetes
+E093492,"Drug/chem diab with severe nonp rtnop w/o mclr edema, l eye",Metabolic,Diabetes
+E093493,"Drug/chem diab with severe nonp rtnop without mclr edema, bi",Metabolic,Diabetes
+E093499,"Drug/chem diab with severe nonp rtnop w/o mclr edema, unsp",Metabolic,Diabetes
+E093511,"Drug/chem diab with prolif diab rtnop with mclr edema, r eye",Metabolic,Diabetes
+E093512,"Drug/chem diab with prolif diab rtnop with mclr edema, l eye",Metabolic,Diabetes
+E093513,"Drug/chem diab with prolif diab rtnop with macular edema, bi",Metabolic,Diabetes
+E093519,"Drug/chem diab with prolif diab rtnop with mclr edema, unsp",Metabolic,Diabetes
+E093521,"Drug/chem diab w prolif diab rtnop w trctn dtch macula,r eye",Metabolic,Diabetes
+E093522,"Drug/chem diab w prolif diab rtnop w trctn dtch macula,l eye",Metabolic,Diabetes
+E093523,"Drug/chem diab w prolif diab rtnop w trctn dtch macula, bi",Metabolic,Diabetes
+E093529,"Drug/chem diab w prolif diab rtnop w trctn dtch macula, unsp",Metabolic,Diabetes
+E093531,"Drug/chem diab w prolif diab rtnop w trctn dtch n-mcla,r eye",Metabolic,Diabetes
+E093532,"Drug/chem diab w prolif diab rtnop w trctn dtch n-mcla,l eye",Metabolic,Diabetes
+E093533,"Drug/chem diab w prolif diab rtnop w trctn dtch n-mcla, bi",Metabolic,Diabetes
+E093539,"Drug/chem diab w prolif diab rtnop w trctn dtch n-mcla, unsp",Metabolic,Diabetes
+E093541,"Drug/chem diab w prolif diab rtnop with comb detach, r eye",Metabolic,Diabetes
+E093542,"Drug/chem diab w prolif diab rtnop with comb detach, l eye",Metabolic,Diabetes
+E093543,"Drug/chem diab with prolif diab rtnop with comb detach, bi",Metabolic,Diabetes
+E093549,"Drug/chem diab with prolif diab rtnop with comb detach, unsp",Metabolic,Diabetes
+E093551,"Drug/chem diabetes with stable prolif diabetic rtnop, r eye",Metabolic,Diabetes
+E093552,"Drug/chem diab with stable prolif diabetic rtnop, left eye",Metabolic,Diabetes
+E093553,"Drug/chem diabetes with stable prolif diabetic rtnop, bi",Metabolic,Diabetes
+E093559,"Drug/chem diabetes with stable prolif diabetic rtnop, unsp",Metabolic,Diabetes
+E093591,"Drug/chem diab with prolif diab rtnop w/o mclr edema, r eye",Metabolic,Diabetes
+E093592,"Drug/chem diab with prolif diab rtnop w/o mclr edema, l eye",Metabolic,Diabetes
+E093593,"Drug/chem diab with prolif diab rtnop without mclr edema, bi",Metabolic,Diabetes
+E093599,"Drug/chem diab with prolif diab rtnop w/o mclr edema, unsp",Metabolic,Diabetes
+E0937X1,"Drug/chem diab w diab mclr edma, resolved fol trtmt, r eye",Metabolic,Diabetes
+E0937X2,"Drug/chem diab w diab mclr edma, resolved fol trtmt, l eye",Metabolic,Diabetes
+E0937X3,"Drug/chem diab with diab mclr edema, resolved fol trtmt, bi",Metabolic,Diabetes
+E0937X9,"Drug/chem diab with diab mclr edma, resolved fol trtmt, unsp",Metabolic,Diabetes
+E0939,Drug/chem diabetes w oth diabetic ophthalmic complication,Metabolic,Diabetes
+E0940,"Drug/chem diabetes w neuro comp w diabetic neuropathy, unsp",Metabolic,Diabetes
+E0941,Drug/chem diabetes w neuro comp w diabetic mononeuropathy,Metabolic,Diabetes
+E0942,Drug/chem diabetes w neurological comp w diabetic polyneurop,Metabolic,Diabetes
+E0943,Drug/chem diab w neuro comp w diab autonm (poly)neuropathy,Metabolic,Diabetes
+E0944,Drug/chem diabetes w neurological comp w diabetic amyotrophy,Metabolic,Diabetes
+E0949,Drug/chem diabetes w neuro comp w oth diabetic neuro comp,Metabolic,Diabetes
+E0951,Drug/chem diabetes w diabetic prph angiopath w/o gangrene,Metabolic,Diabetes
+E0952,Drug/chem diabetes w diabetic prph angiopath w gangrene,Metabolic,Diabetes
+E0959,Drug/chem diabetes mellitus w oth circulatory complications,Metabolic,Diabetes
+E09610,Drug/chem diabetes w diabetic neuropathic arthropathy,Metabolic,Diabetes
+E09618,Drug/chem diabetes mellitus w oth diabetic arthropathy,Metabolic,Diabetes
+E09620,Drug/chem diabetes mellitus w diabetic dermatitis,Metabolic,Diabetes
+E09621,Drug or chemical induced diabetes mellitus with foot ulcer,Metabolic,Diabetes
+E09622,Drug or chemical induced diabetes mellitus w oth skin ulcer,Metabolic,Diabetes
+E09628,Drug/chem diabetes mellitus w oth skin complications,Metabolic,Diabetes
+E09630,Drug/chem diabetes mellitus w periodontal disease,Metabolic,Diabetes
+E09638,Drug/chem diabetes mellitus w oth oral complications,Metabolic,Diabetes
+E09641,Drug/chem diabetes mellitus w hypoglycemia w coma,Metabolic,Diabetes
+E09649,Drug/chem diabetes mellitus w hypoglycemia w/o coma,Metabolic,Diabetes
+E0965,Drug or chemical induced diabetes mellitus w hyperglycemia,Metabolic,Diabetes
+E0969,Drug/chem diabetes mellitus w oth complication,Metabolic,Diabetes
+E098,Drug/chem diabetes mellitus w unsp complications,Metabolic,Diabetes
+E099,Drug or chemical induced diabetes mellitus w/o complications,Metabolic,Diabetes
+E1010,Type 1 diabetes mellitus with ketoacidosis without coma,Metabolic,Diabetes
+E1011,Type 1 diabetes mellitus with ketoacidosis with coma,Metabolic,Diabetes
+E1022,Type 1 diabetes mellitus w diabetic chronic kidney disease,Metabolic,Diabetes
+E1029,Type 1 diabetes mellitus w oth diabetic kidney complication,Metabolic,Diabetes
+E10311,Type 1 diabetes w unsp diabetic retinopathy w macular edema,Metabolic,Diabetes
+E10319,Type 1 diabetes w unsp diabetic rtnop w/o macular edema,Metabolic,Diabetes
+E103211,"Type 1 diab with mild nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E103212,"Type 1 diab with mild nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E103213,"Type 1 diabetes with mild nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E103219,"Type 1 diab with mild nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E103291,"Type 1 diab with mild nonp rtnop without mclr edema, r eye",Metabolic,Diabetes
+E103292,"Type 1 diab with mild nonp rtnop without mclr edema, l eye",Metabolic,Diabetes
+E103293,"Type 1 diab with mild nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E103299,"Type 1 diab with mild nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E103311,"Type 1 diab with mod nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E103312,"Type 1 diab with mod nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E103313,"Type 1 diab with moderate nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E103319,"Type 1 diab with mod nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E103391,"Type 1 diab with mod nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E103392,"Type 1 diab with mod nonp rtnop without macular edema, l eye",Metabolic,Diabetes
+E103393,"Type 1 diab with mod nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E103399,"Type 1 diab with mod nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E103411,"Type 1 diab with severe nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E103412,"Type 1 diab with severe nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E103413,"Type 1 diab with severe nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E103419,"Type 1 diab with severe nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E103491,"Type 1 diab with severe nonp rtnop without mclr edema, r eye",Metabolic,Diabetes
+E103492,"Type 1 diab with severe nonp rtnop without mclr edema, l eye",Metabolic,Diabetes
+E103493,"Type 1 diab with severe nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E103499,"Type 1 diab with severe nonp rtnop without mclr edema, unsp",Metabolic,Diabetes
+E103511,"Type 1 diab with prolif diab rtnop with macular edema, r eye",Metabolic,Diabetes
+E103512,"Type 1 diab with prolif diab rtnop with macular edema, l eye",Metabolic,Diabetes
+E103513,"Type 1 diab with prolif diab rtnop with macular edema, bi",Metabolic,Diabetes
+E103519,"Type 1 diab with prolif diab rtnop with macular edema, unsp",Metabolic,Diabetes
+E103521,"Type 1 diab w prolif diab rtnop w trctn dtch macula, r eye",Metabolic,Diabetes
+E103522,"Type 1 diab w prolif diab rtnop w trctn dtch macula, l eye",Metabolic,Diabetes
+E103523,"Type 1 diab w prolif diab rtnop with trctn dtch macula, bi",Metabolic,Diabetes
+E103529,"Type 1 diab w prolif diab rtnop with trctn dtch macula, unsp",Metabolic,Diabetes
+E103531,"Type 1 diab w prolif diab rtnop w trctn dtch n-mcla, r eye",Metabolic,Diabetes
+E103532,"Type 1 diab w prolif diab rtnop w trctn dtch n-mcla, l eye",Metabolic,Diabetes
+E103533,"Type 1 diab w prolif diab rtnop with trctn dtch n-mcla, bi",Metabolic,Diabetes
+E103539,"Type 1 diab w prolif diab rtnop with trctn dtch n-mcla, unsp",Metabolic,Diabetes
+E103541,"Type 1 diab with prolif diab rtnop with comb detach, r eye",Metabolic,Diabetes
+E103542,"Type 1 diab with prolif diab rtnop with comb detach, l eye",Metabolic,Diabetes
+E103543,"Type 1 diab with prolif diabetic rtnop with comb detach, bi",Metabolic,Diabetes
+E103549,"Type 1 diab with prolif diab rtnop with comb detach, unsp",Metabolic,Diabetes
+E103551,"Type 1 diabetes with stable prolif diabetic rtnop, right eye",Metabolic,Diabetes
+E103552,"Type 1 diabetes with stable prolif diabetic rtnop, left eye",Metabolic,Diabetes
+E103553,"Type 1 diabetes with stable prolif diabetic rtnop, bilateral",Metabolic,Diabetes
+E103559,"Type 1 diabetes with stable prolif diabetic rtnop, unsp",Metabolic,Diabetes
+E103591,"Type 1 diab with prolif diab rtnop without mclr edema, r eye",Metabolic,Diabetes
+E103592,"Type 1 diab with prolif diab rtnop without mclr edema, l eye",Metabolic,Diabetes
+E103593,"Type 1 diab with prolif diab rtnop without macular edema, bi",Metabolic,Diabetes
+E103599,"Type 1 diab with prolif diab rtnop without mclr edema, unsp",Metabolic,Diabetes
+E1037X1,"Type 1 diab with diab mclr edema, resolved fol trtmt, r eye",Metabolic,Diabetes
+E1037X2,"Type 1 diab with diab mclr edema, resolved fol trtmt, l eye",Metabolic,Diabetes
+E1037X3,"Type 1 diab with diab macular edema, resolved fol trtmt, bi",Metabolic,Diabetes
+E1037X9,"Type 1 diab with diab mclr edema, resolved fol trtmt, unsp",Metabolic,Diabetes
+E1039,Type 1 diabetes w oth diabetic ophthalmic complication,Metabolic,Diabetes
+E1040,"Type 1 diabetes mellitus with diabetic neuropathy, unsp",Metabolic,Diabetes
+E1041,Type 1 diabetes mellitus with diabetic mononeuropathy,Metabolic,Diabetes
+E1042,Type 1 diabetes mellitus with diabetic polyneuropathy,Metabolic,Diabetes
+E1043,Type 1 diabetes w diabetic autonomic (poly)neuropathy,Metabolic,Diabetes
+E1044,Type 1 diabetes mellitus with diabetic amyotrophy,Metabolic,Diabetes
+E1049,Type 1 diabetes w oth diabetic neurological complication,Metabolic,Diabetes
+E1051,Type 1 diabetes w diabetic peripheral angiopath w/o gangrene,Metabolic,Diabetes
+E1052,Type 1 diabetes w diabetic peripheral angiopathy w gangrene,Metabolic,Diabetes
+E1059,Type 1 diabetes mellitus with oth circulatory complications,Metabolic,Diabetes
+E10610,Type 1 diabetes mellitus w diabetic neuropathic arthropathy,Metabolic,Diabetes
+E10618,Type 1 diabetes mellitus with other diabetic arthropathy,Metabolic,Diabetes
+E10620,Type 1 diabetes mellitus with diabetic dermatitis,Metabolic,Diabetes
+E10621,Type 1 diabetes mellitus with foot ulcer,Metabolic,Diabetes
+E10622,Type 1 diabetes mellitus with other skin ulcer,Metabolic,Diabetes
+E10628,Type 1 diabetes mellitus with other skin complications,Metabolic,Diabetes
+E10630,Type 1 diabetes mellitus with periodontal disease,Metabolic,Diabetes
+E10638,Type 1 diabetes mellitus with other oral complications,Metabolic,Diabetes
+E10641,Type 1 diabetes mellitus with hypoglycemia with coma,Metabolic,Diabetes
+E10649,Type 1 diabetes mellitus with hypoglycemia without coma,Metabolic,Diabetes
+E1065,Type 1 diabetes mellitus with hyperglycemia,Metabolic,Diabetes
+E1069,Type 1 diabetes mellitus with other specified complication,Metabolic,Diabetes
+E108,Type 1 diabetes mellitus with unspecified complications,Metabolic,Diabetes
+E109,Type 1 diabetes mellitus without complications,Metabolic,Diabetes
+E1100,Type 2 diab w hyprosm w/o nonket hyprgly-hypros coma (NKHHC),Metabolic,Diabetes
+E1101,Type 2 diabetes mellitus with hyperosmolarity with coma,Metabolic,Diabetes
+E1110,Type 2 diabetes mellitus with ketoacidosis without coma,Metabolic,Diabetes
+E1111,Type 2 diabetes mellitus with ketoacidosis with coma,Metabolic,Diabetes
+E1122,Type 2 diabetes mellitus w diabetic chronic kidney disease,Metabolic,Diabetes
+E1129,Type 2 diabetes mellitus w oth diabetic kidney complication,Metabolic,Diabetes
+E11311,Type 2 diabetes w unsp diabetic retinopathy w macular edema,Metabolic,Diabetes
+E11319,Type 2 diabetes w unsp diabetic rtnop w/o macular edema,Metabolic,Diabetes
+E113211,"Type 2 diab with mild nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E113212,"Type 2 diab with mild nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E113213,"Type 2 diabetes with mild nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E113219,"Type 2 diab with mild nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E113291,"Type 2 diab with mild nonp rtnop without mclr edema, r eye",Metabolic,Diabetes
+E113292,"Type 2 diab with mild nonp rtnop without mclr edema, l eye",Metabolic,Diabetes
+E113293,"Type 2 diab with mild nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E113299,"Type 2 diab with mild nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E113311,"Type 2 diab with mod nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E113312,"Type 2 diab with mod nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E113313,"Type 2 diab with moderate nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E113319,"Type 2 diab with mod nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E113391,"Type 2 diab with mod nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E113392,"Type 2 diab with mod nonp rtnop without macular edema, l eye",Metabolic,Diabetes
+E113393,"Type 2 diab with mod nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E113399,"Type 2 diab with mod nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E113411,"Type 2 diab with severe nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E113412,"Type 2 diab with severe nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E113413,"Type 2 diab with severe nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E113419,"Type 2 diab with severe nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E113491,"Type 2 diab with severe nonp rtnop without mclr edema, r eye",Metabolic,Diabetes
+E113492,"Type 2 diab with severe nonp rtnop without mclr edema, l eye",Metabolic,Diabetes
+E113493,"Type 2 diab with severe nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E113499,"Type 2 diab with severe nonp rtnop without mclr edema, unsp",Metabolic,Diabetes
+E113511,"Type 2 diab with prolif diab rtnop with macular edema, r eye",Metabolic,Diabetes
+E113512,"Type 2 diab with prolif diab rtnop with macular edema, l eye",Metabolic,Diabetes
+E113513,"Type 2 diab with prolif diab rtnop with macular edema, bi",Metabolic,Diabetes
+E113519,"Type 2 diab with prolif diab rtnop with macular edema, unsp",Metabolic,Diabetes
+E113521,"Type 2 diab w prolif diab rtnop w trctn dtch macula, r eye",Metabolic,Diabetes
+E113522,"Type 2 diab w prolif diab rtnop w trctn dtch macula, l eye",Metabolic,Diabetes
+E113523,"Type 2 diab w prolif diab rtnop with trctn dtch macula, bi",Metabolic,Diabetes
+E113529,"Type 2 diab w prolif diab rtnop with trctn dtch macula, unsp",Metabolic,Diabetes
+E113531,"Type 2 diab w prolif diab rtnop w trctn dtch n-mcla, r eye",Metabolic,Diabetes
+E113532,"Type 2 diab w prolif diab rtnop w trctn dtch n-mcla, l eye",Metabolic,Diabetes
+E113533,"Type 2 diab w prolif diab rtnop with trctn dtch n-mcla, bi",Metabolic,Diabetes
+E113539,"Type 2 diab w prolif diab rtnop with trctn dtch n-mcla, unsp",Metabolic,Diabetes
+E113541,"Type 2 diab with prolif diab rtnop with comb detach, r eye",Metabolic,Diabetes
+E113542,"Type 2 diab with prolif diab rtnop with comb detach, l eye",Metabolic,Diabetes
+E113543,"Type 2 diab with prolif diabetic rtnop with comb detach, bi",Metabolic,Diabetes
+E113549,"Type 2 diab with prolif diab rtnop with comb detach, unsp",Metabolic,Diabetes
+E113551,"Type 2 diabetes with stable prolif diabetic rtnop, right eye",Metabolic,Diabetes
+E113552,"Type 2 diabetes with stable prolif diabetic rtnop, left eye",Metabolic,Diabetes
+E113553,"Type 2 diabetes with stable prolif diabetic rtnop, bilateral",Metabolic,Diabetes
+E113559,"Type 2 diabetes with stable prolif diabetic rtnop, unsp",Metabolic,Diabetes
+E113591,"Type 2 diab with prolif diab rtnop without mclr edema, r eye",Metabolic,Diabetes
+E113592,"Type 2 diab with prolif diab rtnop without mclr edema, l eye",Metabolic,Diabetes
+E113593,"Type 2 diab with prolif diab rtnop without macular edema, bi",Metabolic,Diabetes
+E113599,"Type 2 diab with prolif diab rtnop without mclr edema, unsp",Metabolic,Diabetes
+E1137X1,"Type 2 diab with diab mclr edema, resolved fol trtmt, r eye",Metabolic,Diabetes
+E1137X2,"Type 2 diab with diab mclr edema, resolved fol trtmt, l eye",Metabolic,Diabetes
+E1137X3,"Type 2 diab with diab macular edema, resolved fol trtmt, bi",Metabolic,Diabetes
+E1137X9,"Type 2 diab with diab mclr edema, resolved fol trtmt, unsp",Metabolic,Diabetes
+E1139,Type 2 diabetes w oth diabetic ophthalmic complication,Metabolic,Diabetes
+E1140,"Type 2 diabetes mellitus with diabetic neuropathy, unsp",Metabolic,Diabetes
+E1141,Type 2 diabetes mellitus with diabetic mononeuropathy,Metabolic,Diabetes
+E1142,Type 2 diabetes mellitus with diabetic polyneuropathy,Metabolic,Diabetes
+E1143,Type 2 diabetes w diabetic autonomic (poly)neuropathy,Metabolic,Diabetes
+E1144,Type 2 diabetes mellitus with diabetic amyotrophy,Metabolic,Diabetes
+E1149,Type 2 diabetes w oth diabetic neurological complication,Metabolic,Diabetes
+E1151,Type 2 diabetes w diabetic peripheral angiopath w/o gangrene,Metabolic,Diabetes
+E1152,Type 2 diabetes w diabetic peripheral angiopathy w gangrene,Metabolic,Diabetes
+E1159,Type 2 diabetes mellitus with oth circulatory complications,Metabolic,Diabetes
+E11610,Type 2 diabetes mellitus w diabetic neuropathic arthropathy,Metabolic,Diabetes
+E11618,Type 2 diabetes mellitus with other diabetic arthropathy,Metabolic,Diabetes
+E11620,Type 2 diabetes mellitus with diabetic dermatitis,Metabolic,Diabetes
+E11621,Type 2 diabetes mellitus with foot ulcer,Metabolic,Diabetes
+E11622,Type 2 diabetes mellitus with other skin ulcer,Metabolic,Diabetes
+E11628,Type 2 diabetes mellitus with other skin complications,Metabolic,Diabetes
+E11630,Type 2 diabetes mellitus with periodontal disease,Metabolic,Diabetes
+E11638,Type 2 diabetes mellitus with other oral complications,Metabolic,Diabetes
+E11641,Type 2 diabetes mellitus with hypoglycemia with coma,Metabolic,Diabetes
+E11649,Type 2 diabetes mellitus with hypoglycemia without coma,Metabolic,Diabetes
+E1165,Type 2 diabetes mellitus with hyperglycemia,Metabolic,Diabetes
+E1169,Type 2 diabetes mellitus with other specified complication,Metabolic,Diabetes
+E118,Type 2 diabetes mellitus with unspecified complications,Metabolic,Diabetes
+E119,Type 2 diabetes mellitus without complications,Metabolic,Diabetes
+E1300,Oth diab w hyprosm w/o nonket hyprgly-hypros coma (NKHHC),Metabolic,Diabetes
+E1301,Oth diabetes mellitus with hyperosmolarity with coma,Metabolic,Diabetes
+E1310,Oth diabetes mellitus with ketoacidosis without coma,Metabolic,Diabetes
+E1311,Oth diabetes mellitus with ketoacidosis with coma,Metabolic,Diabetes
+E1322,Oth diabetes mellitus with diabetic chronic kidney disease,Metabolic,Diabetes
+E1329,Oth diabetes mellitus with oth diabetic kidney complication,Metabolic,Diabetes
+E13311,Oth diabetes w unsp diabetic retinopathy w macular edema,Metabolic,Diabetes
+E13319,Oth diabetes w unsp diabetic retinopathy w/o macular edema,Metabolic,Diabetes
+E133211,"Oth diabetes with mild nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E133212,"Oth diab with mild nonp rtnop with macular edema, left eye",Metabolic,Diabetes
+E133213,"Oth diabetes with mild nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E133219,"Oth diabetes with mild nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E133291,"Oth diab with mild nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E133292,"Oth diab with mild nonp rtnop without macular edema, l eye",Metabolic,Diabetes
+E133293,"Oth diabetes with mild nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E133299,"Oth diab with mild nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E133311,"Oth diab with moderate nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E133312,"Oth diab with moderate nonp rtnop with macular edema, l eye",Metabolic,Diabetes
+E133313,"Oth diabetes with moderate nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E133319,"Oth diab with moderate nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E133391,"Oth diab with mod nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E133392,"Oth diab with mod nonp rtnop without macular edema, l eye",Metabolic,Diabetes
+E133393,"Oth diab with moderate nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E133399,"Oth diab with mod nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E133411,"Oth diab with severe nonp rtnop with macular edema, r eye",Metabolic,Diabetes
+E133412,"Oth diab with severe nonp rtnop with macular edema, left eye",Metabolic,Diabetes
+E133413,"Oth diabetes with severe nonp rtnop with macular edema, bi",Metabolic,Diabetes
+E133419,"Oth diabetes with severe nonp rtnop with macular edema, unsp",Metabolic,Diabetes
+E133491,"Oth diab with severe nonp rtnop without macular edema, r eye",Metabolic,Diabetes
+E133492,"Oth diab with severe nonp rtnop without macular edema, l eye",Metabolic,Diabetes
+E133493,"Oth diab with severe nonp rtnop without macular edema, bi",Metabolic,Diabetes
+E133499,"Oth diab with severe nonp rtnop without macular edema, unsp",Metabolic,Diabetes
+E133511,"Oth diab with prolif diab rtnop with macular edema, r eye",Metabolic,Diabetes
+E133512,"Oth diab with prolif diab rtnop with macular edema, left eye",Metabolic,Diabetes
+E133513,"Oth diab with prolif diabetic rtnop with macular edema, bi",Metabolic,Diabetes
+E133519,"Oth diab with prolif diabetic rtnop with macular edema, unsp",Metabolic,Diabetes
+E133521,"Oth diab w prolif diab rtnop with trctn dtch macula, r eye",Metabolic,Diabetes
+E133522,"Oth diab w prolif diab rtnop with trctn dtch macula, l eye",Metabolic,Diabetes
+E133523,"Oth diab with prolif diab rtnop with trctn dtch macula, bi",Metabolic,Diabetes
+E133529,"Oth diab with prolif diab rtnop with trctn dtch macula, unsp",Metabolic,Diabetes
+E133531,"Oth diab w prolif diab rtnop with trctn dtch n-mcla, r eye",Metabolic,Diabetes
+E133532,"Oth diab w prolif diab rtnop with trctn dtch n-mcla, l eye",Metabolic,Diabetes
+E133533,"Oth diab with prolif diab rtnop with trctn dtch n-mcla, bi",Metabolic,Diabetes
+E133539,"Oth diab with prolif diab rtnop with trctn dtch n-mcla, unsp",Metabolic,Diabetes
+E133541,"Oth diab with prolif diabetic rtnop with comb detach, r eye",Metabolic,Diabetes
+E133542,"Oth diab with prolif diab rtnop with comb detach, left eye",Metabolic,Diabetes
+E133543,"Oth diabetes with prolif diabetic rtnop with comb detach, bi",Metabolic,Diabetes
+E133549,"Oth diab with prolif diabetic rtnop with comb detach, unsp",Metabolic,Diabetes
+E133551,"Oth diabetes with stable prolif diabetic rtnop, right eye",Metabolic,Diabetes
+E133552,"Oth diabetes with stable prolif diabetic rtnop, left eye",Metabolic,Diabetes
+E133553,"Oth diabetes with stable prolif diabetic rtnop, bilateral",Metabolic,Diabetes
+E133559,"Oth diabetes with stable prolif diabetic retinopathy, unsp",Metabolic,Diabetes
+E133591,"Oth diab with prolif diab rtnop without macular edema, r eye",Metabolic,Diabetes
+E133592,"Oth diab with prolif diab rtnop without macular edema, l eye",Metabolic,Diabetes
+E133593,"Oth diab with prolif diab rtnop without macular edema, bi",Metabolic,Diabetes
+E133599,"Oth diab with prolif diab rtnop without macular edema, unsp",Metabolic,Diabetes
+E1337X1,"Oth diab with diab macular edema, resolved fol trtmt, r eye",Metabolic,Diabetes
+E1337X2,"Oth diab with diab macular edema, resolved fol trtmt, l eye",Metabolic,Diabetes
+E1337X3,"Oth diab with diabetic macular edema, resolved fol trtmt, bi",Metabolic,Diabetes
+E1337X9,"Oth diab with diab macular edema, resolved fol trtmt, unsp",Metabolic,Diabetes
+E1339,Oth diabetes mellitus w oth diabetic ophthalmic complication,Metabolic,Diabetes
+E1340,"Oth diabetes mellitus with diabetic neuropathy, unspecified",Metabolic,Diabetes
+E1341,Oth diabetes mellitus with diabetic mononeuropathy,Metabolic,Diabetes
+E1342,Oth diabetes mellitus with diabetic polyneuropathy,Metabolic,Diabetes
+E1343,Oth diabetes mellitus w diabetic autonomic (poly)neuropathy,Metabolic,Diabetes
+E1344,Other specified diabetes mellitus with diabetic amyotrophy,Metabolic,Diabetes
+E1349,Oth diabetes w oth diabetic neurological complication,Metabolic,Diabetes
+E1351,Oth diabetes w diabetic peripheral angiopathy w/o gangrene,Metabolic,Diabetes
+E1352,Oth diabetes w diabetic peripheral angiopathy w gangrene,Metabolic,Diabetes
+E1359,Oth diabetes mellitus with other circulatory complications,Metabolic,Diabetes
+E13610,Oth diabetes mellitus with diabetic neuropathic arthropathy,Metabolic,Diabetes
+E13618,Oth diabetes mellitus with other diabetic arthropathy,Metabolic,Diabetes
+E13620,Other specified diabetes mellitus with diabetic dermatitis,Metabolic,Diabetes
+E13621,Other specified diabetes mellitus with foot ulcer,Metabolic,Diabetes
+E13622,Other specified diabetes mellitus with other skin ulcer,Metabolic,Diabetes
+E13628,Oth diabetes mellitus with other skin complications,Metabolic,Diabetes
+E13630,Other specified diabetes mellitus with periodontal disease,Metabolic,Diabetes
+E13638,Oth diabetes mellitus with other oral complications,Metabolic,Diabetes
+E13641,Oth diabetes mellitus with hypoglycemia with coma,Metabolic,Diabetes
+E13649,Oth diabetes mellitus with hypoglycemia without coma,Metabolic,Diabetes
+E1365,Other specified diabetes mellitus with hyperglycemia,Metabolic,Diabetes
+E1369,Oth diabetes mellitus with other specified complication,Metabolic,Diabetes
+E138,Oth diabetes mellitus with unspecified complications,Metabolic,Diabetes
+E139,Other specified diabetes mellitus without complications,Metabolic,Diabetes
+E6601,Morbid (severe) obesity due to excess calories,Metabolic,Obesity
+E6609,Other obesity due to excess calories,Metabolic,Obesity
+E661,Drug-induced obesity,Metabolic,Obesity
+E662,Morbid (severe) obesity with alveolar hypoventilation,Metabolic,Obesity
+E663,Overweight,Metabolic,Obesity
+E668,Other obesity,Metabolic,Obesity
+E669,"Obesity, unspecified",Metabolic,Obesity
+E030,Congenital hypothyroidism with diffuse goiter,Metabolic,Hypothyroidism
+E031,Congenital hypothyroidism without goiter,Metabolic,Hypothyroidism
+E032,Hypothyroidism due to meds and oth exogenous substances,Metabolic,Hypothyroidism
+E033,Postinfectious hypothyroidism,Metabolic,Hypothyroidism
+E034,Atrophy of thyroid (acquired),Metabolic,Hypothyroidism
+E035,Myxedema coma,Metabolic,Hypothyroidism
+E038,Other specified hypothyroidism,Metabolic,Hypothyroidism
+E039,"Hypothyroidism, unspecified",Metabolic,Hypothyroidism
+B180,Chronic viral hepatitis B with delta-agent,Liver,Non-Alcoholic_Mild
+B181,Chronic viral hepatitis B without delta-agent,Liver,Non-Alcoholic_Mild
+B182,Chronic viral hepatitis C,Liver,Non-Alcoholic_Mild
+B188,Other chronic viral hepatitis,Liver,Non-Alcoholic_Mild
+B189,"Chronic viral hepatitis, unspecified",Liver,Non-Alcoholic_Mild
+K713,Toxic liver disease with chronic persistent hepatitis,Liver,Non-Alcoholic_Mild
+K714,Toxic liver disease with chronic lobular hepatitis,Liver,Non-Alcoholic_Mild
+K7150,Toxic liver disease w chronic active hepatitis w/o ascites,Liver,Non-Alcoholic_Mild
+K7151,Toxic liver disease w chronic active hepatitis with ascites,Liver,Non-Alcoholic_Mild
+K717,Toxic liver disease with fibrosis and cirrhosis of liver,Liver,Non-Alcoholic_Mild
+K730,"Chronic persistent hepatitis, not elsewhere classified",Liver,Non-Alcoholic_Mild
+K731,"Chronic lobular hepatitis, not elsewhere classified",Liver,Non-Alcoholic_Mild
+K732,"Chronic active hepatitis, not elsewhere classified",Liver,Non-Alcoholic_Mild
+K738,"Other chronic hepatitis, not elsewhere classified",Liver,Non-Alcoholic_Mild
+K739,"Chronic hepatitis, unspecified",Liver,Non-Alcoholic_Mild
+K740,Hepatic fibrosis,Liver,Non-Alcoholic_Mild
+K741,Hepatic sclerosis,Liver,Non-Alcoholic_Mild
+K742,Hepatic fibrosis with hepatic sclerosis,Liver,Non-Alcoholic_Mild
+K743,Primary biliary cirrhosis,Liver,Non-Alcoholic_Mild
+K744,Secondary biliary cirrhosis,Liver,Non-Alcoholic_Mild
+K745,"Biliary cirrhosis, unspecified",Liver,Non-Alcoholic_Mild
+K7460,Unspecified cirrhosis of liver,Liver,Non-Alcoholic_Mild
+K7469,Other cirrhosis of liver,Liver,Non-Alcoholic_Mild
+K760,"Fatty (change of) liver, not elsewhere classified",Liver,Non-Alcoholic_Mild
+K762,Central hemorrhagic necrosis of liver,Liver,Non-Alcoholic_Mild
+K763,Infarction of liver,Liver,Non-Alcoholic_Mild
+K764,Peliosis hepatis,Liver,Non-Alcoholic_Mild
+K7681,Hepatopulmonary syndrome,Liver,Non-Alcoholic_Mild
+K7689,Other specified diseases of liver,Liver,Non-Alcoholic_Mild
+K769,"Liver disease, unspecified",Liver,Non-Alcoholic_Mild
+Z944,Liver transplant status,Liver,Non-Alcoholic_Mild
+I8500,Esophageal varices without bleeding,Liver,Non-Alcoholic_ModSev
+I8501,Esophageal varices with bleeding,Liver,Non-Alcoholic_ModSev
+I864,Gastric varices,Liver,Non-Alcoholic_ModSev
+K7110,"Toxic liver disease with hepatic necrosis, without coma",Liver,Non-Alcoholic_ModSev
+K7111,"Toxic liver disease with hepatic necrosis, with coma",Liver,Non-Alcoholic_ModSev
+K7210,Chronic hepatic failure without coma,Liver,Non-Alcoholic_ModSev
+K7211,Chronic hepatic failure with coma,Liver,Non-Alcoholic_ModSev
+K7290,"Hepatic failure, unspecified without coma",Liver,Non-Alcoholic_ModSev
+K7291,"Hepatic failure, unspecified with coma",Liver,Non-Alcoholic_ModSev
+K765,Hepatic veno-occlusive disease,Liver,Non-Alcoholic_ModSev
+K767,Hepatorenal syndrome,Liver,Non-Alcoholic_ModSev
+K700,Alcoholic fatty liver,Liver,Alcoholic_Liver_Disease
+K7010,Alcoholic hepatitis without ascites,Liver,Alcoholic_Liver_Disease
+K7011,Alcoholic hepatitis with ascites,Liver,Alcoholic_Liver_Disease
+K702,Alcoholic fibrosis and sclerosis of liver,Liver,Alcoholic_Liver_Disease
+K7030,Alcoholic cirrhosis of liver without ascites,Liver,Alcoholic_Liver_Disease
+K7031,Alcoholic cirrhosis of liver with ascites,Liver,Alcoholic_Liver_Disease
+K7040,Alcoholic hepatic failure without coma,Liver,Alcoholic_Liver_Disease
+K7041,Alcoholic hepatic failure with coma,Liver,Alcoholic_Liver_Disease
+K709,"Alcoholic liver disease, unspecified",Liver,Alcoholic_Liver_Disease
+G300,Alzheimer's disease with early onset,Dementia,Alzheimers_disease
+G301,Alzheimer's disease with late onset,Dementia,Alzheimers_disease
+G308,Other Alzheimer's disease,Dementia,Alzheimers_disease
+G309,"Alzheimer's disease, unspecified",Dementia,Alzheimers_disease
+F0150,Vascular dementia without behavioral disturbance,Dementia,Vascular_dementia
+F0151,Vascular dementia with behavioral disturbance,Dementia,Vascular_dementia
+F0390,Unspecified dementia without behavioral disturbance,Dementia,Unspecified_dementia
+F0391,Unspecified dementia with behavioral disturbance,Dementia,Unspecified_dementia
+A8100,"Creutzfeldt-Jakob disease, unspecified",Dementia,Dementia_in_other_diseases
+A8101,Variant Creutzfeldt-Jakob disease,Dementia,Dementia_in_other_diseases
+A8109,Other Creutzfeldt-Jakob disease,Dementia,Dementia_in_other_diseases
+A811,Subacute sclerosing panencephalitis,Dementia,Dementia_in_other_diseases
+A812,Progressive multifocal leukoencephalopathy,Dementia,Dementia_in_other_diseases
+A8181,Kuru,Dementia,Dementia_in_other_diseases
+A8182,Gerstmann-Straussler-Scheinker syndrome,Dementia,Dementia_in_other_diseases
+A8183,Fatal familial insomnia,Dementia,Dementia_in_other_diseases
+F0280,Dementia in oth diseases classd elswhr w/o behavrl disturb,Dementia,Dementia_in_other_diseases
+F0281,Dementia in oth diseases classd elswhr w behavioral disturb,Dementia,Dementia_in_other_diseases
+G3101,Pick's disease,Dementia,Dementia_in_other_diseases
+G3109,Other frontotemporal dementia,Dementia,Dementia_in_other_diseases
+G311,"Senile degeneration of brain, not elsewhere classified",Dementia,Dementia_in_other_diseases
+G312,Degeneration of nervous system due to alcohol,Dementia,Dementia_in_other_diseases
+G3181,Alpers disease,Dementia,Dementia_in_other_diseases
+G3183,Dementia with Lewy bodies,Dementia,Dementia_in_other_diseases
+G3184,"Mild cognitive impairment, so stated",Dementia,Dementia_in_other_diseases
+G3185,Corticobasal degeneration,Dementia,Dementia_in_other_diseases
+G3189,Other specified degenerative diseases of nervous system,Dementia,Dementia_in_other_diseases
+G319,"Degenerative disease of nervous system, unspecified",Dementia,Dementia_in_other_diseases
+I6300,Cerebral infarction due to thombos unsp precerebral artery,Cerebrovasc,Stroke
+I63011,Cerebral infarction due to thrombosis of r verteb art,Cerebrovasc,Stroke
+I63012,Cerebral infarction due to thrombosis of l verteb art,Cerebrovasc,Stroke
+I63013,Cerebral infrc due to thrombosis of bilateral verteb art,Cerebrovasc,Stroke
+I63019,Cerebral infarction due to thombos unsp vertebral artery,Cerebrovasc,Stroke
+I6302,Cerebral infarction due to thrombosis of basilar artery,Cerebrovasc,Stroke
+I63031,Cerebral infrc due to thrombosis of right carotid artery,Cerebrovasc,Stroke
+I63032,Cerebral infarction due to thrombosis of left carotid artery,Cerebrovasc,Stroke
+I63033,Cerebral infrc due to thombos of bilateral carotid arteries,Cerebrovasc,Stroke
+I63039,Cerebral infarction due to thrombosis of unsp carotid artery,Cerebrovasc,Stroke
+I6309,Cerebral infarction due to thrombosis of precerebral artery,Cerebrovasc,Stroke
+I6310,Cerebral infarction due to embolism of unsp precerb artery,Cerebrovasc,Stroke
+I63111,Cerebral infarction due to embolism of r verteb art,Cerebrovasc,Stroke
+I63112,Cerebral infarction due to embolism of left vertebral artery,Cerebrovasc,Stroke
+I63113,Cerebral infarction due to embolism of bilateral verteb art,Cerebrovasc,Stroke
+I63119,Cerebral infarction due to embolism of unsp vertebral artery,Cerebrovasc,Stroke
+I6312,Cerebral infarction due to embolism of basilar artery,Cerebrovasc,Stroke
+I63131,Cerebral infarction due to embolism of right carotid artery,Cerebrovasc,Stroke
+I63132,Cerebral infarction due to embolism of left carotid artery,Cerebrovasc,Stroke
+I63133,Cerebral infrc due to embolism of bilateral carotid arteries,Cerebrovasc,Stroke
+I63139,Cerebral infarction due to embolism of unsp carotid artery,Cerebrovasc,Stroke
+I6319,Cerebral infarction due to embolism of precerebral artery,Cerebrovasc,Stroke
+I6320,Cereb infrc due to unsp occls or stenos of unsp precerb art,Cerebrovasc,Stroke
+I63211,Cerebral infrc due to unsp occls or stenosis of r verteb art,Cerebrovasc,Stroke
+I63212,Cerebral infrc due to unsp occls or stenosis of l verteb art,Cerebrovasc,Stroke
+I63213,Cereb infrc due to unsp occls or stenosis of bi verteb art,Cerebrovasc,Stroke
+I63219,Cereb infrc due to unsp occls or stenosis of unsp verteb art,Cerebrovasc,Stroke
+I6322,Cereb infrc due to unsp occls or stenosis of basilar artery,Cerebrovasc,Stroke
+I63231,Cereb infrc due to unsp occls or stenos of right carotid art,Cerebrovasc,Stroke
+I63232,Cereb infrc due to unsp occls or stenos of left carotid art,Cerebrovasc,Stroke
+I63233,Cereb infrc due to unsp occls or stenosis of bi carotid art,Cerebrovasc,Stroke
+I63239,Cereb infrc due to unsp occls or stenos of unsp carotid art,Cerebrovasc,Stroke
+I6329,Cerebral infrc due to unsp occls or stenosis of precerb art,Cerebrovasc,Stroke
+I6330,Cerebral infarction due to thombos unsp cerebral artery,Cerebrovasc,Stroke
+I63311,Cereb infrc due to thombos of right middle cerebral artery,Cerebrovasc,Stroke
+I63312,Cerebral infrc due to thombos of left middle cerebral artery,Cerebrovasc,Stroke
+I63313,Cerebral infrc due to thombos of bi middle cerebral arteries,Cerebrovasc,Stroke
+I63319,Cerebral infrc due to thombos unsp middle cerebral artery,Cerebrovasc,Stroke
+I63321,Cerebral infrc due to thombos of right ant cerebral artery,Cerebrovasc,Stroke
+I63322,Cerebral infrc due to thombos of left ant cerebral artery,Cerebrovasc,Stroke
+I63323,Cerebral infrc due to thombos of bi ant cerebral arteries,Cerebrovasc,Stroke
+I63329,Cerebral infrc due to thombos unsp anterior cerebral artery,Cerebrovasc,Stroke
+I63331,Cerebral infrc due to thombos of right post cerebral artery,Cerebrovasc,Stroke
+I63332,Cerebral infrc due to thombos of left post cerebral artery,Cerebrovasc,Stroke
+I63333,Cerebral infrc to thombos of bi posterior cerebral arteries,Cerebrovasc,Stroke
+I63339,Cerebral infrc due to thombos unsp posterior cerebral artery,Cerebrovasc,Stroke
+I63341,Cerebral infrc due to thrombosis of right cereblr artery,Cerebrovasc,Stroke
+I63342,Cerebral infarction due to thrombosis of left cereblr artery,Cerebrovasc,Stroke
+I63343,Cerebral infrc to thrombosis of bilateral cereblr arteries,Cerebrovasc,Stroke
+I63349,Cerebral infarction due to thombos unsp cerebellar artery,Cerebrovasc,Stroke
+I6339,Cerebral infarction due to thrombosis of oth cerebral artery,Cerebrovasc,Stroke
+I6340,Cerebral infarction due to embolism of unsp cerebral artery,Cerebrovasc,Stroke
+I63411,Cereb infrc due to embolism of right middle cerebral artery,Cerebrovasc,Stroke
+I63412,Cereb infrc due to embolism of left middle cerebral artery,Cerebrovasc,Stroke
+I63413,Cerebral infrc due to embolism of bi middle cerebral art,Cerebrovasc,Stroke
+I63419,Cereb infrc due to embolism of unsp middle cerebral artery,Cerebrovasc,Stroke
+I63421,Cerebral infrc due to embolism of right ant cerebral artery,Cerebrovasc,Stroke
+I63422,Cerebral infrc due to embolism of left ant cerebral artery,Cerebrovasc,Stroke
+I63423,Cerebral infrc due to embolism of bi ant cerebral arteries,Cerebrovasc,Stroke
+I63429,Cerebral infrc due to embolism of unsp ant cerebral artery,Cerebrovasc,Stroke
+I63431,Cerebral infrc due to embolism of right post cerebral artery,Cerebrovasc,Stroke
+I63432,Cerebral infrc due to embolism of left post cerebral artery,Cerebrovasc,Stroke
+I63433,Cerebral infrc due to embolism of bi post cerebral arteries,Cerebrovasc,Stroke
+I63439,Cerebral infrc due to embolism of unsp post cerebral artery,Cerebrovasc,Stroke
+I63441,Cerebral infarction due to embolism of right cereblr artery,Cerebrovasc,Stroke
+I63442,Cerebral infarction due to embolism of left cereblr artery,Cerebrovasc,Stroke
+I63443,Cerebral infrc due to embolism of bilateral cereblr arteries,Cerebrovasc,Stroke
+I63449,Cerebral infarction due to embolism of unsp cereblr artery,Cerebrovasc,Stroke
+I6349,Cerebral infarction due to embolism of other cerebral artery,Cerebrovasc,Stroke
+I6350,Cereb infrc due to unsp occls or stenos of unsp cereb artery,Cerebrovasc,Stroke
+I63511,Cereb infrc d/t unsp occls or stenos of right mid cereb art,Cerebrovasc,Stroke
+I63512,Cereb infrc d/t unsp occls or stenos of left mid cereb art,Cerebrovasc,Stroke
+I63513,Cereb infrc d/t unsp occls or stenos of bi middle cereb art,Cerebrovasc,Stroke
+I63519,Cereb infrc d/t unsp occls or stenos of unsp mid cereb art,Cerebrovasc,Stroke
+I63521,Cereb infrc d/t unsp occls or stenos of right ant cereb art,Cerebrovasc,Stroke
+I63522,Cereb infrc d/t unsp occls or stenos of left ant cereb art,Cerebrovasc,Stroke
+I63523,Cereb infrc due to unsp occls or stenos of bi ant cereb art,Cerebrovasc,Stroke
+I63529,Cereb infrc d/t unsp occls or stenos of unsp ant cereb art,Cerebrovasc,Stroke
+I63531,Cereb infrc d/t unsp occls or stenos of right post cereb art,Cerebrovasc,Stroke
+I63532,Cereb infrc d/t unsp occls or stenos of left post cereb art,Cerebrovasc,Stroke
+I63533,Cereb infrc due to unsp occls or stenos of bi post cereb art,Cerebrovasc,Stroke
+I63539,Cereb infrc d/t unsp occls or stenos of unsp post cereb art,Cerebrovasc,Stroke
+I63541,Cereb infrc due to unsp occls or stenos of right cereblr art,Cerebrovasc,Stroke
+I63542,Cereb infrc due to unsp occls or stenos of left cereblr art,Cerebrovasc,Stroke
+I63543,Cereb infrc due to unsp occls or stenosis of bi cereblr art,Cerebrovasc,Stroke
+I63549,Cereb infrc due to unsp occls or stenos of unsp cereblr art,Cerebrovasc,Stroke
+I6359,Cereb infrc due to unsp occls or stenosis of cerebral artery,Cerebrovasc,Stroke
+I636,"Cerebral infrc due to cerebral venous thombos, nonpyogenic",Cerebrovasc,Stroke
+I638,Other cerebral infarction,Cerebrovasc,Stroke
+I639,"Cerebral infarction, unspecified",Cerebrovasc,Stroke
+I501,"Left ventricular failure, unspecified",Cardio,Heart_failure
+I5020,Unspecified systolic (congestive) heart failure,Cardio,Heart_failure
+I5021,Acute systolic (congestive) heart failure,Cardio,Heart_failure
+I5022,Chronic systolic (congestive) heart failure,Cardio,Heart_failure
+I5023,Acute on chronic systolic (congestive) heart failure,Cardio,Heart_failure
+I5030,Unspecified diastolic (congestive) heart failure,Cardio,Heart_failure
+I5031,Acute diastolic (congestive) heart failure,Cardio,Heart_failure
+I5032,Chronic diastolic (congestive) heart failure,Cardio,Heart_failure
+I5033,Acute on chronic diastolic (congestive) heart failure,Cardio,Heart_failure
+I5040,Unsp combined systolic and diastolic (congestive) hrt fail,Cardio,Heart_failure
+I5041,Acute combined systolic and diastolic (congestive) hrt fail,Cardio,Heart_failure
+I5042,Chronic combined systolic and diastolic hrt fail,Cardio,Heart_failure
+I5043,Acute on chronic combined systolic and diastolic hrt fail,Cardio,Heart_failure
+I50810,"Right heart failure, unspecified",Cardio,Heart_failure
+I50811,Acute right heart failure,Cardio,Heart_failure
+I50812,Chronic right heart failure,Cardio,Heart_failure
+I50813,Acute on chronic right heart failure,Cardio,Heart_failure
+I50814,Right heart failure due to left heart failure,Cardio,Heart_failure
+I5082,Biventricular heart failure,Cardio,Heart_failure
+I5083,High output heart failure,Cardio,Heart_failure
+I5084,End stage heart failure,Cardio,Heart_failure
+I5089,Other heart failure,Cardio,Heart_failure
+I509,"Heart failure, unspecified",Cardio,Heart_failure
+I480,Paroxysmal atrial fibrillation,Cardio,Atrial_fibrillation
+I481,Persistent atrial fibrillation,Cardio,Atrial_fibrillation
+I482,Chronic atrial fibrillation,Cardio,Atrial_fibrillation
+I483,Typical atrial flutter,Cardio,Atrial_fibrillation
+I484,Atypical atrial flutter,Cardio,Atrial_fibrillation
+I4891,Unspecified atrial fibrillation,Cardio,Atrial_fibrillation
+I4892,Unspecified atrial flutter,Cardio,Atrial_fibrillation
+I10,Essential (primary) hypertension,Cardio,Hypertension
+I158,Other secondary hypertension,Cardio,Hypertension
+I159,"Secondary hypertension, unspecified",Cardio,Hypertension
+I200,Unstable angina,Cardio,Ischemic_heart_disease
+I201,Angina pectoris with documented spasm,Cardio,Ischemic_heart_disease
+I208,Other forms of angina pectoris,Cardio,Ischemic_heart_disease
+I209,"Angina pectoris, unspecified",Cardio,Ischemic_heart_disease
+I2101,STEMI involving left main coronary artery,Cardio,Ischemic_heart_disease
+I2102,STEMI involving left anterior descending coronary artery,Cardio,Ischemic_heart_disease
+I2109,STEMI involving oth coronary artery of anterior wall,Cardio,Ischemic_heart_disease
+I2111,STEMI involving right coronary artery,Cardio,Ischemic_heart_disease
+I2119,STEMI involving oth coronary artery of inferior wall,Cardio,Ischemic_heart_disease
+I2121,STEMI involving left circumflex coronary artery,Cardio,Ischemic_heart_disease
+I2129,STEMI involving oth sites,Cardio,Ischemic_heart_disease
+I213,ST elevation (STEMI) myocardial infarction of unsp site,Cardio,Ischemic_heart_disease
+I214,Non-ST elevation (NSTEMI) myocardial infarction,Cardio,Ischemic_heart_disease
+I219,"Acute myocardial infarction, unspecified",Cardio,Ischemic_heart_disease
+I21A1,Myocardial infarction type 2,Cardio,Ischemic_heart_disease
+I21A9,Other myocardial infarction type,Cardio,Ischemic_heart_disease
+I220,Subsequent STEMI of anterior wall,Cardio,Ischemic_heart_disease
+I221,Subsequent STEMI of inferior wall,Cardio,Ischemic_heart_disease
+I222,Subsequent non-ST elevation (NSTEMI) myocardial infarction,Cardio,Ischemic_heart_disease
+I228,Subsequent STEMI of sites,Cardio,Ischemic_heart_disease
+I229,Subsequent STEMI of unsp site,Cardio,Ischemic_heart_disease
+I230,Hemopericardium as current complication following AMI,Cardio,Ischemic_heart_disease
+I231,Atrial septal defect as current complication following AMI,Cardio,Ischemic_heart_disease
+I232,Ventricular septal defect as current comp following AMI,Cardio,Ischemic_heart_disease
+I233,Rupture of card wall w/o hemoperic as current comp fol AMI,Cardio,Ischemic_heart_disease
+I234,Rupture of chord tendne as current comp following AMI,Cardio,Ischemic_heart_disease
+I235,Rupture of papillary muscle as current comp following AMI,Cardio,Ischemic_heart_disease
+I236,Thombos of atrium/auric append/ventr as current comp fol AMI,Cardio,Ischemic_heart_disease
+I237,Postinfarction angina,Cardio,Ischemic_heart_disease
+I238,Oth current complications following AMI,Cardio,Ischemic_heart_disease
+I240,Acute coronary thrombosis not resulting in myocardial infrc,Cardio,Ischemic_heart_disease
+I241,Dressler's syndrome,Cardio,Ischemic_heart_disease
+I248,Other forms of acute ischemic heart disease,Cardio,Ischemic_heart_disease
+I249,"Acute ischemic heart disease, unspecified",Cardio,Ischemic_heart_disease
+I2510,Athscl heart disease of native coronary artery w/o ang pctrs,Cardio,Ischemic_heart_disease
+I25110,Athscl heart disease of native cor art w unstable ang pctrs,Cardio,Ischemic_heart_disease
+I25111,Athscl heart disease of native cor art w ang pctrs w spasm,Cardio,Ischemic_heart_disease
+I25118,Athscl heart disease of native cor art w oth ang pctrs,Cardio,Ischemic_heart_disease
+I25119,Athscl heart disease of native cor art w unsp ang pctrs,Cardio,Ischemic_heart_disease
+I252,Old myocardial infarction,Cardio,Ischemic_heart_disease
+I253,Aneurysm of heart,Cardio,Ischemic_heart_disease
+I2541,Coronary artery aneurysm,Cardio,Ischemic_heart_disease
+I2542,Coronary artery dissection,Cardio,Ischemic_heart_disease
+I255,Ischemic cardiomyopathy,Cardio,Ischemic_heart_disease
+I256,Silent myocardial ischemia,Cardio,Ischemic_heart_disease
+I25700,"Atherosclerosis of CABG, unsp, w unstable angina pectoris",Cardio,Ischemic_heart_disease
+I25701,"Athscl CABG, unsp, w angina pectoris w documented spasm",Cardio,Ischemic_heart_disease
+I25708,"Atherosclerosis of CABG, unsp, w oth angina pectoris",Cardio,Ischemic_heart_disease
+I25709,"Atherosclerosis of CABG, unsp, w unsp angina pectoris",Cardio,Ischemic_heart_disease
+I25710,Athscl autologous vein CABG w unstable angina pectoris,Cardio,Ischemic_heart_disease
+I25711,Athscl autologous vein CABG w ang pctrs w documented spasm,Cardio,Ischemic_heart_disease
+I25718,Athscl autologous vein CABG w oth angina pectoris,Cardio,Ischemic_heart_disease
+I25719,Athscl autologous vein CABG w unsp angina pectoris,Cardio,Ischemic_heart_disease
+I25720,Athscl autologous artery CABG w unstable angina pectoris,Cardio,Ischemic_heart_disease
+I25721,Athscl autologous artery CABG w ang pctrs w documented spasm,Cardio,Ischemic_heart_disease
+I25728,Athscl autologous artery CABG w oth angina pectoris,Cardio,Ischemic_heart_disease
+I25729,Athscl autologous artery CABG w unsp angina pectoris,Cardio,Ischemic_heart_disease
+I25730,Athscl nonautologous biological CABG w unstable ang pctrs,Cardio,Ischemic_heart_disease
+I25731,Athscl nonaut biological CABG w ang pctrs w documented spasm,Cardio,Ischemic_heart_disease
+I25738,Athscl nonautologous biological CABG w oth angina pectoris,Cardio,Ischemic_heart_disease
+I25739,Athscl nonautologous biological CABG w unsp angina pectoris,Cardio,Ischemic_heart_disease
+I25750,Athscl native cor art of txplt heart w unstable angina,Cardio,Ischemic_heart_disease
+I25751,Athscl native cor art of txplt heart w ang pctrs w spasm,Cardio,Ischemic_heart_disease
+I25758,Athscl native cor art of transplanted heart w oth ang pctrs,Cardio,Ischemic_heart_disease
+I25759,Athscl native cor art of transplanted heart w unsp ang pctrs,Cardio,Ischemic_heart_disease
+I25760,Athscl bypass of cor art of txplt heart w unstable angina,Cardio,Ischemic_heart_disease
+I25761,Athscl bypass of cor art of txplt heart w ang pctrs w spasm,Cardio,Ischemic_heart_disease
+I25768,Athscl bypass of cor art of txplt heart w oth ang pctrs,Cardio,Ischemic_heart_disease
+I25769,Athscl bypass of cor art of txplt heart w unsp ang pctrs,Cardio,Ischemic_heart_disease
+I25790,Atherosclerosis of CABG w unstable angina pectoris,Cardio,Ischemic_heart_disease
+I25791,Atherosclerosis of CABG w angina pectoris w documented spasm,Cardio,Ischemic_heart_disease
+I25798,Atherosclerosis of CABG w oth angina pectoris,Cardio,Ischemic_heart_disease
+I25799,Atherosclerosis of CABG w unsp angina pectoris,Cardio,Ischemic_heart_disease
+I25810,Atherosclerosis of CABG w/o angina pectoris,Cardio,Ischemic_heart_disease
+I25811,Athscl native cor art of transplanted heart w/o ang pctrs,Cardio,Ischemic_heart_disease
+I25812,Athscl bypass of cor art of transplanted heart w/o ang pctrs,Cardio,Ischemic_heart_disease
+I2582,Chronic total occlusion of coronary artery,Cardio,Ischemic_heart_disease
+I2583,Coronary atherosclerosis due to lipid rich plaque,Cardio,Ischemic_heart_disease
+I2584,Coronary atherosclerosis due to calcified coronary lesion,Cardio,Ischemic_heart_disease
+I2589,Other forms of chronic ischemic heart disease,Cardio,Ischemic_heart_disease
+I259,"Chronic ischemic heart disease, unspecified",Cardio,Ischemic_heart_disease
+C000,Malignant neoplasm of external upper lip,Cancer,Cancer
+C001,Malignant neoplasm of external lower lip,Cancer,Cancer
+C002,"Malignant neoplasm of external lip, unspecified",Cancer,Cancer
+C003,"Malignant neoplasm of upper lip, inner aspect",Cancer,Cancer
+C004,"Malignant neoplasm of lower lip, inner aspect",Cancer,Cancer
+C005,"Malignant neoplasm of lip, unspecified, inner aspect",Cancer,Cancer
+C006,"Malignant neoplasm of commissure of lip, unspecified",Cancer,Cancer
+C008,Malignant neoplasm of overlapping sites of lip,Cancer,Cancer
+C009,"Malignant neoplasm of lip, unspecified",Cancer,Cancer
+C01,Malignant neoplasm of base of tongue,Cancer,Cancer
+C020,Malignant neoplasm of dorsal surface of tongue,Cancer,Cancer
+C021,Malignant neoplasm of border of tongue,Cancer,Cancer
+C022,Malignant neoplasm of ventral surface of tongue,Cancer,Cancer
+C023,"Malig neoplasm of anterior two-thirds of tongue, part unsp",Cancer,Cancer
+C024,Malignant neoplasm of lingual tonsil,Cancer,Cancer
+C028,Malignant neoplasm of overlapping sites of tongue,Cancer,Cancer
+C029,"Malignant neoplasm of tongue, unspecified",Cancer,Cancer
+C030,Malignant neoplasm of upper gum,Cancer,Cancer
+C031,Malignant neoplasm of lower gum,Cancer,Cancer
+C039,"Malignant neoplasm of gum, unspecified",Cancer,Cancer
+C040,Malignant neoplasm of anterior floor of mouth,Cancer,Cancer
+C041,Malignant neoplasm of lateral floor of mouth,Cancer,Cancer
+C048,Malignant neoplasm of overlapping sites of floor of mouth,Cancer,Cancer
+C049,"Malignant neoplasm of floor of mouth, unspecified",Cancer,Cancer
+C050,Malignant neoplasm of hard palate,Cancer,Cancer
+C051,Malignant neoplasm of soft palate,Cancer,Cancer
+C052,Malignant neoplasm of uvula,Cancer,Cancer
+C058,Malignant neoplasm of overlapping sites of palate,Cancer,Cancer
+C059,"Malignant neoplasm of palate, unspecified",Cancer,Cancer
+C060,Malignant neoplasm of cheek mucosa,Cancer,Cancer
+C061,Malignant neoplasm of vestibule of mouth,Cancer,Cancer
+C062,Malignant neoplasm of retromolar area,Cancer,Cancer
+C0680,Malignant neoplasm of ovrlp sites of unsp parts of mouth,Cancer,Cancer
+C0689,Malignant neoplasm of overlapping sites of oth prt mouth,Cancer,Cancer
+C069,"Malignant neoplasm of mouth, unspecified",Cancer,Cancer
+C07,Malignant neoplasm of parotid gland,Cancer,Cancer
+C080,Malignant neoplasm of submandibular gland,Cancer,Cancer
+C081,Malignant neoplasm of sublingual gland,Cancer,Cancer
+C089,"Malignant neoplasm of major salivary gland, unspecified",Cancer,Cancer
+C090,Malignant neoplasm of tonsillar fossa,Cancer,Cancer
+C091,Malig neoplasm of tonsillar pillar (anterior) (posterior),Cancer,Cancer
+C098,Malignant neoplasm of overlapping sites of tonsil,Cancer,Cancer
+C099,"Malignant neoplasm of tonsil, unspecified",Cancer,Cancer
+C100,Malignant neoplasm of vallecula,Cancer,Cancer
+C101,Malignant neoplasm of anterior surface of epiglottis,Cancer,Cancer
+C102,Malignant neoplasm of lateral wall of oropharynx,Cancer,Cancer
+C103,Malignant neoplasm of posterior wall of oropharynx,Cancer,Cancer
+C104,Malignant neoplasm of branchial cleft,Cancer,Cancer
+C108,Malignant neoplasm of overlapping sites of oropharynx,Cancer,Cancer
+C109,"Malignant neoplasm of oropharynx, unspecified",Cancer,Cancer
+C110,Malignant neoplasm of superior wall of nasopharynx,Cancer,Cancer
+C111,Malignant neoplasm of posterior wall of nasopharynx,Cancer,Cancer
+C112,Malignant neoplasm of lateral wall of nasopharynx,Cancer,Cancer
+C113,Malignant neoplasm of anterior wall of nasopharynx,Cancer,Cancer
+C118,Malignant neoplasm of overlapping sites of nasopharynx,Cancer,Cancer
+C119,"Malignant neoplasm of nasopharynx, unspecified",Cancer,Cancer
+C12,Malignant neoplasm of pyriform sinus,Cancer,Cancer
+C130,Malignant neoplasm of postcricoid region,Cancer,Cancer
+C131,"Malig neoplasm of aryepiglottic fold, hypopharyngeal aspect",Cancer,Cancer
+C132,Malignant neoplasm of posterior wall of hypopharynx,Cancer,Cancer
+C138,Malignant neoplasm of overlapping sites of hypopharynx,Cancer,Cancer
+C139,"Malignant neoplasm of hypopharynx, unspecified",Cancer,Cancer
+C140,"Malignant neoplasm of pharynx, unspecified",Cancer,Cancer
+C142,Malignant neoplasm of Waldeyer's ring,Cancer,Cancer
+C148,"Malig neoplm of ovrlp sites of lip, oral cavity and pharynx",Cancer,Cancer
+C153,Malignant neoplasm of upper third of esophagus,Cancer,Cancer
+C154,Malignant neoplasm of middle third of esophagus,Cancer,Cancer
+C155,Malignant neoplasm of lower third of esophagus,Cancer,Cancer
+C158,Malignant neoplasm of overlapping sites of esophagus,Cancer,Cancer
+C159,"Malignant neoplasm of esophagus, unspecified",Cancer,Cancer
+C160,Malignant neoplasm of cardia,Cancer,Cancer
+C161,Malignant neoplasm of fundus of stomach,Cancer,Cancer
+C162,Malignant neoplasm of body of stomach,Cancer,Cancer
+C163,Malignant neoplasm of pyloric antrum,Cancer,Cancer
+C164,Malignant neoplasm of pylorus,Cancer,Cancer
+C165,"Malignant neoplasm of lesser curvature of stomach, unsp",Cancer,Cancer
+C166,"Malignant neoplasm of greater curvature of stomach, unsp",Cancer,Cancer
+C168,Malignant neoplasm of overlapping sites of stomach,Cancer,Cancer
+C169,"Malignant neoplasm of stomach, unspecified",Cancer,Cancer
+C170,Malignant neoplasm of duodenum,Cancer,Cancer
+C171,Malignant neoplasm of jejunum,Cancer,Cancer
+C172,Malignant neoplasm of ileum,Cancer,Cancer
+C173,"Meckel's diverticulum, malignant",Cancer,Cancer
+C178,Malignant neoplasm of overlapping sites of small intestine,Cancer,Cancer
+C179,"Malignant neoplasm of small intestine, unspecified",Cancer,Cancer
+C180,Malignant neoplasm of cecum,Cancer,Cancer
+C181,Malignant neoplasm of appendix,Cancer,Cancer
+C182,Malignant neoplasm of ascending colon,Cancer,Cancer
+C183,Malignant neoplasm of hepatic flexure,Cancer,Cancer
+C184,Malignant neoplasm of transverse colon,Cancer,Cancer
+C185,Malignant neoplasm of splenic flexure,Cancer,Cancer
+C186,Malignant neoplasm of descending colon,Cancer,Cancer
+C187,Malignant neoplasm of sigmoid colon,Cancer,Cancer
+C188,Malignant neoplasm of overlapping sites of colon,Cancer,Cancer
+C189,"Malignant neoplasm of colon, unspecified",Cancer,Cancer
+C19,Malignant neoplasm of rectosigmoid junction,Cancer,Cancer
+C20,Malignant neoplasm of rectum,Cancer,Cancer
+C210,"Malignant neoplasm of anus, unspecified",Cancer,Cancer
+C211,Malignant neoplasm of anal canal,Cancer,Cancer
+C212,Malignant neoplasm of cloacogenic zone,Cancer,Cancer
+C218,"Malig neoplasm of ovrlp sites of rectum, anus and anal canal",Cancer,Cancer
+C220,Liver cell carcinoma,Cancer,Cancer
+C221,Intrahepatic bile duct carcinoma,Cancer,Cancer
+C222,Hepatoblastoma,Cancer,Cancer
+C223,Angiosarcoma of liver,Cancer,Cancer
+C224,Other sarcomas of liver,Cancer,Cancer
+C227,Other specified carcinomas of liver,Cancer,Cancer
+C228,"Malignant neoplasm of liver, primary, unspecified as to type",Cancer,Cancer
+C229,"Malig neoplasm of liver, not specified as primary or sec",Cancer,Cancer
+C23,Malignant neoplasm of gallbladder,Cancer,Cancer
+C240,Malignant neoplasm of extrahepatic bile duct,Cancer,Cancer
+C241,Malignant neoplasm of ampulla of Vater,Cancer,Cancer
+C248,Malignant neoplasm of overlapping sites of biliary tract,Cancer,Cancer
+C249,"Malignant neoplasm of biliary tract, unspecified",Cancer,Cancer
+C250,Malignant neoplasm of head of pancreas,Cancer,Cancer
+C251,Malignant neoplasm of body of pancreas,Cancer,Cancer
+C252,Malignant neoplasm of tail of pancreas,Cancer,Cancer
+C253,Malignant neoplasm of pancreatic duct,Cancer,Cancer
+C254,Malignant neoplasm of endocrine pancreas,Cancer,Cancer
+C257,Malignant neoplasm of other parts of pancreas,Cancer,Cancer
+C258,Malignant neoplasm of overlapping sites of pancreas,Cancer,Cancer
+C259,"Malignant neoplasm of pancreas, unspecified",Cancer,Cancer
+C260,"Malignant neoplasm of intestinal tract, part unspecified",Cancer,Cancer
+C261,Malignant neoplasm of spleen,Cancer,Cancer
+C269,Malignant neoplasm of ill-defined sites within the dgstv sys,Cancer,Cancer
+C300,Malignant neoplasm of nasal cavity,Cancer,Cancer
+C301,Malignant neoplasm of middle ear,Cancer,Cancer
+C310,Malignant neoplasm of maxillary sinus,Cancer,Cancer
+C311,Malignant neoplasm of ethmoidal sinus,Cancer,Cancer
+C312,Malignant neoplasm of frontal sinus,Cancer,Cancer
+C313,Malignant neoplasm of sphenoid sinus,Cancer,Cancer
+C318,Malignant neoplasm of overlapping sites of accessory sinuses,Cancer,Cancer
+C319,"Malignant neoplasm of accessory sinus, unspecified",Cancer,Cancer
+C320,Malignant neoplasm of glottis,Cancer,Cancer
+C321,Malignant neoplasm of supraglottis,Cancer,Cancer
+C322,Malignant neoplasm of subglottis,Cancer,Cancer
+C323,Malignant neoplasm of laryngeal cartilage,Cancer,Cancer
+C328,Malignant neoplasm of overlapping sites of larynx,Cancer,Cancer
+C329,"Malignant neoplasm of larynx, unspecified",Cancer,Cancer
+C33,Malignant neoplasm of trachea,Cancer,Cancer
+C3400,Malignant neoplasm of unspecified main bronchus,Cancer,Cancer
+C3401,Malignant neoplasm of right main bronchus,Cancer,Cancer
+C3402,Malignant neoplasm of left main bronchus,Cancer,Cancer
+C3410,"Malignant neoplasm of upper lobe, unsp bronchus or lung",Cancer,Cancer
+C3411,"Malignant neoplasm of upper lobe, right bronchus or lung",Cancer,Cancer
+C3412,"Malignant neoplasm of upper lobe, left bronchus or lung",Cancer,Cancer
+C342,"Malignant neoplasm of middle lobe, bronchus or lung",Cancer,Cancer
+C3430,"Malignant neoplasm of lower lobe, unsp bronchus or lung",Cancer,Cancer
+C3431,"Malignant neoplasm of lower lobe, right bronchus or lung",Cancer,Cancer
+C3432,"Malignant neoplasm of lower lobe, left bronchus or lung",Cancer,Cancer
+C3480,Malignant neoplasm of ovrlp sites of unsp bronchus and lung,Cancer,Cancer
+C3481,Malignant neoplasm of ovrlp sites of right bronchus and lung,Cancer,Cancer
+C3482,Malignant neoplasm of ovrlp sites of left bronchus and lung,Cancer,Cancer
+C3490,Malignant neoplasm of unsp part of unsp bronchus or lung,Cancer,Cancer
+C3491,Malignant neoplasm of unsp part of right bronchus or lung,Cancer,Cancer
+C3492,Malignant neoplasm of unsp part of left bronchus or lung,Cancer,Cancer
+C37,Malignant neoplasm of thymus,Cancer,Cancer
+C380,Malignant neoplasm of heart,Cancer,Cancer
+C381,Malignant neoplasm of anterior mediastinum,Cancer,Cancer
+C382,Malignant neoplasm of posterior mediastinum,Cancer,Cancer
+C383,"Malignant neoplasm of mediastinum, part unspecified",Cancer,Cancer
+C384,Malignant neoplasm of pleura,Cancer,Cancer
+C388,"Malig neoplm of ovrlp sites of heart, mediastinum and pleura",Cancer,Cancer
+C390,"Malignant neoplasm of upper respiratory tract, part unsp",Cancer,Cancer
+C399,"Malignant neoplasm of lower respiratory tract, part unsp",Cancer,Cancer
+C4000,Malig neoplasm of scapula and long bones of unsp upper limb,Cancer,Cancer
+C4001,Malig neoplasm of scapula and long bones of right upper limb,Cancer,Cancer
+C4002,Malig neoplasm of scapula and long bones of left upper limb,Cancer,Cancer
+C4010,Malignant neoplasm of short bones of unspecified upper limb,Cancer,Cancer
+C4011,Malignant neoplasm of short bones of right upper limb,Cancer,Cancer
+C4012,Malignant neoplasm of short bones of left upper limb,Cancer,Cancer
+C4020,Malignant neoplasm of long bones of unspecified lower limb,Cancer,Cancer
+C4021,Malignant neoplasm of long bones of right lower limb,Cancer,Cancer
+C4022,Malignant neoplasm of long bones of left lower limb,Cancer,Cancer
+C4030,Malignant neoplasm of short bones of unspecified lower limb,Cancer,Cancer
+C4031,Malignant neoplasm of short bones of right lower limb,Cancer,Cancer
+C4032,Malignant neoplasm of short bones of left lower limb,Cancer,Cancer
+C4080,Malig neoplm of ovrlp sites of bone/artic cartl of unsp limb,Cancer,Cancer
+C4081,Malig neoplm of ovrlp sites of bone/artic cartl of r limb,Cancer,Cancer
+C4082,Malig neoplm of ovrlp sites of bone/artic cartl of left limb,Cancer,Cancer
+C4090,Malig neoplasm of unsp bones and artic cartlg of unsp limb,Cancer,Cancer
+C4091,Malig neoplasm of unsp bones and artic cartlg of right limb,Cancer,Cancer
+C4092,Malig neoplasm of unsp bones and artic cartlg of left limb,Cancer,Cancer
+C410,Malignant neoplasm of bones of skull and face,Cancer,Cancer
+C411,Malignant neoplasm of mandible,Cancer,Cancer
+C412,Malignant neoplasm of vertebral column,Cancer,Cancer
+C413,"Malignant neoplasm of ribs, sternum and clavicle",Cancer,Cancer
+C414,"Malignant neoplasm of pelvic bones, sacrum and coccyx",Cancer,Cancer
+C419,"Malignant neoplasm of bone and articular cartilage, unsp",Cancer,Cancer
+C430,Malignant melanoma of lip,Cancer,Cancer
+C4310,"Malignant melanoma of unspecified eyelid, including canthus",Cancer,Cancer
+C4311,"Malignant melanoma of right eyelid, including canthus",Cancer,Cancer
+C4312,"Malignant melanoma of left eyelid, including canthus",Cancer,Cancer
+C4320,Malignant melanoma of unsp ear and external auricular canal,Cancer,Cancer
+C4321,Malignant melanoma of right ear and external auricular canal,Cancer,Cancer
+C4322,Malignant melanoma of left ear and external auricular canal,Cancer,Cancer
+C4330,Malignant melanoma of unspecified part of face,Cancer,Cancer
+C4331,Malignant melanoma of nose,Cancer,Cancer
+C4339,Malignant melanoma of other parts of face,Cancer,Cancer
+C434,Malignant melanoma of scalp and neck,Cancer,Cancer
+C4351,Malignant melanoma of anal skin,Cancer,Cancer
+C4352,Malignant melanoma of skin of breast,Cancer,Cancer
+C4359,Malignant melanoma of other part of trunk,Cancer,Cancer
+C4360,"Malignant melanoma of unsp upper limb, including shoulder",Cancer,Cancer
+C4361,"Malignant melanoma of right upper limb, including shoulder",Cancer,Cancer
+C4362,"Malignant melanoma of left upper limb, including shoulder",Cancer,Cancer
+C4370,"Malignant melanoma of unspecified lower limb, including hip",Cancer,Cancer
+C4371,"Malignant melanoma of right lower limb, including hip",Cancer,Cancer
+C4372,"Malignant melanoma of left lower limb, including hip",Cancer,Cancer
+C438,Malignant melanoma of overlapping sites of skin,Cancer,Cancer
+C439,"Malignant melanoma of skin, unspecified",Cancer,Cancer
+C4A0,Merkel cell carcinoma of lip,Cancer,Cancer
+C4A10,"Merkel cell carcinoma of unsp eyelid, including canthus",Cancer,Cancer
+C4A11,"Merkel cell carcinoma of right eyelid, including canthus",Cancer,Cancer
+C4A12,"Merkel cell carcinoma of left eyelid, including canthus",Cancer,Cancer
+C4A20,Merkel cell carcinoma of unsp ear and external auric canal,Cancer,Cancer
+C4A21,Merkel cell carcinoma of right ear and external auric canal,Cancer,Cancer
+C4A22,Merkel cell carcinoma of left ear and external auric canal,Cancer,Cancer
+C4A30,Merkel cell carcinoma of unspecified part of face,Cancer,Cancer
+C4A31,Merkel cell carcinoma of nose,Cancer,Cancer
+C4A39,Merkel cell carcinoma of other parts of face,Cancer,Cancer
+C4A4,Merkel cell carcinoma of scalp and neck,Cancer,Cancer
+C4A51,Merkel cell carcinoma of anal skin,Cancer,Cancer
+C4A52,Merkel cell carcinoma of skin of breast,Cancer,Cancer
+C4A59,Merkel cell carcinoma of other part of trunk,Cancer,Cancer
+C4A60,"Merkel cell carcinoma of unsp upper limb, including shoulder",Cancer,Cancer
+C4A61,"Merkel cell carcinoma of right upper limb, inc shoulder",Cancer,Cancer
+C4A62,"Merkel cell carcinoma of left upper limb, including shoulder",Cancer,Cancer
+C4A70,"Merkel cell carcinoma of unsp lower limb, including hip",Cancer,Cancer
+C4A71,"Merkel cell carcinoma of right lower limb, including hip",Cancer,Cancer
+C4A72,"Merkel cell carcinoma of left lower limb, including hip",Cancer,Cancer
+C4A8,Merkel cell carcinoma of overlapping sites,Cancer,Cancer
+C4A9,"Merkel cell carcinoma, unspecified",Cancer,Cancer
+C4400,Unspecified malignant neoplasm of skin of lip,Cancer,Cancer
+C4401,Basal cell carcinoma of skin of lip,Cancer,Cancer
+C4402,Squamous cell carcinoma of skin of lip,Cancer,Cancer
+C4409,Other specified malignant neoplasm of skin of lip,Cancer,Cancer
+C44101,"Unsp malignant neoplasm skin/ unsp eyelid, including canthus",Cancer,Cancer
+C44102,"Unsp malignant neoplasm skin/ right eyelid, inc canthus",Cancer,Cancer
+C44109,"Unsp malignant neoplasm skin/ left eyelid, including canthus",Cancer,Cancer
+C44111,"Basal cell carcinoma skin/ unsp eyelid, including canthus",Cancer,Cancer
+C44112,"Basal cell carcinoma skin/ right eyelid, including canthus",Cancer,Cancer
+C44119,"Basal cell carcinoma skin/ left eyelid, including canthus",Cancer,Cancer
+C44121,"Squamous cell carcinoma skin/ unsp eyelid, including canthus",Cancer,Cancer
+C44122,"Squamous cell carcinoma skin/ right eyelid, inc canthus",Cancer,Cancer
+C44129,"Squamous cell carcinoma skin/ left eyelid, including canthus",Cancer,Cancer
+C44191,"Oth malignant neoplasm skin/ unsp eyelid, including canthus",Cancer,Cancer
+C44192,"Oth malignant neoplasm skin/ right eyelid, including canthus",Cancer,Cancer
+C44199,"Oth malignant neoplasm skin/ left eyelid, including canthus",Cancer,Cancer
+C44201,Unsp malig neoplasm skin/ unsp ear and external auric canal,Cancer,Cancer
+C44202,Unsp malig neoplasm skin/ right ear and external auric canal,Cancer,Cancer
+C44209,Unsp malig neoplasm skin/ left ear and external auric canal,Cancer,Cancer
+C44211,Basal cell carcinoma skin/ unsp ear and external auric canal,Cancer,Cancer
+C44212,Basal cell carcinoma skin/ r ear and external auric canal,Cancer,Cancer
+C44219,Basal cell carcinoma skin/ left ear and external auric canal,Cancer,Cancer
+C44221,Squamous cell carcinoma skin/ unsp ear and extrn auric canal,Cancer,Cancer
+C44222,Squamous cell carcinoma skin/ r ear and external auric canal,Cancer,Cancer
+C44229,Squamous cell carcinoma skin/ left ear and extrn auric canal,Cancer,Cancer
+C44291,Oth malig neoplasm skin/ unsp ear and external auric canal,Cancer,Cancer
+C44292,Oth malig neoplasm skin/ right ear and external auric canal,Cancer,Cancer
+C44299,Oth malig neoplasm skin/ left ear and external auric canal,Cancer,Cancer
+C44300,Unsp malignant neoplasm of skin of unspecified part of face,Cancer,Cancer
+C44301,Unspecified malignant neoplasm of skin of nose,Cancer,Cancer
+C44309,Unsp malignant neoplasm of skin of other parts of face,Cancer,Cancer
+C44310,Basal cell carcinoma of skin of unspecified parts of face,Cancer,Cancer
+C44311,Basal cell carcinoma of skin of nose,Cancer,Cancer
+C44319,Basal cell carcinoma of skin of other parts of face,Cancer,Cancer
+C44320,Squamous cell carcinoma of skin of unspecified parts of face,Cancer,Cancer
+C44321,Squamous cell carcinoma of skin of nose,Cancer,Cancer
+C44329,Squamous cell carcinoma of skin of other parts of face,Cancer,Cancer
+C44390,Oth malignant neoplasm of skin of unspecified parts of face,Cancer,Cancer
+C44391,Other specified malignant neoplasm of skin of nose,Cancer,Cancer
+C44399,Oth malignant neoplasm of skin of other parts of face,Cancer,Cancer
+C4440,Unspecified malignant neoplasm of skin of scalp and neck,Cancer,Cancer
+C4441,Basal cell carcinoma of skin of scalp and neck,Cancer,Cancer
+C4442,Squamous cell carcinoma of skin of scalp and neck,Cancer,Cancer
+C4449,Other specified malignant neoplasm of skin of scalp and neck,Cancer,Cancer
+C44500,Unspecified malignant neoplasm of anal skin,Cancer,Cancer
+C44501,Unspecified malignant neoplasm of skin of breast,Cancer,Cancer
+C44509,Unsp malignant neoplasm of skin of other part of trunk,Cancer,Cancer
+C44510,Basal cell carcinoma of anal skin,Cancer,Cancer
+C44511,Basal cell carcinoma of skin of breast,Cancer,Cancer
+C44519,Basal cell carcinoma of skin of other part of trunk,Cancer,Cancer
+C44520,Squamous cell carcinoma of anal skin,Cancer,Cancer
+C44521,Squamous cell carcinoma of skin of breast,Cancer,Cancer
+C44529,Squamous cell carcinoma of skin of other part of trunk,Cancer,Cancer
+C44590,Other specified malignant neoplasm of anal skin,Cancer,Cancer
+C44591,Other specified malignant neoplasm of skin of breast,Cancer,Cancer
+C44599,Oth malignant neoplasm of skin of other part of trunk,Cancer,Cancer
+C44601,"Unsp malignant neoplasm skin/ unsp upper limb, inc shoulder",Cancer,Cancer
+C44602,"Unsp malignant neoplasm skin/ right upper limb, inc shoulder",Cancer,Cancer
+C44609,"Unsp malignant neoplasm skin/ left upper limb, inc shoulder",Cancer,Cancer
+C44611,"Basal cell carcinoma skin/ unsp upper limb, inc shoulder",Cancer,Cancer
+C44612,"Basal cell carcinoma skin/ right upper limb, inc shoulder",Cancer,Cancer
+C44619,"Basal cell carcinoma skin/ left upper limb, inc shoulder",Cancer,Cancer
+C44621,"Squamous cell carcinoma skin/ unsp upper limb, inc shoulder",Cancer,Cancer
+C44622,"Squamous cell carcinoma skin/ right upper limb, inc shoulder",Cancer,Cancer
+C44629,"Squamous cell carcinoma skin/ left upper limb, inc shoulder",Cancer,Cancer
+C44691,"Oth malignant neoplasm skin/ unsp upper limb, inc shoulder",Cancer,Cancer
+C44692,"Oth malignant neoplasm skin/ right upper limb, inc shoulder",Cancer,Cancer
+C44699,"Oth malignant neoplasm skin/ left upper limb, inc shoulder",Cancer,Cancer
+C44701,"Unsp malignant neoplasm skin/ unsp lower limb, including hip",Cancer,Cancer
+C44702,"Unsp malignant neoplasm skin/ right lower limb, inc hip",Cancer,Cancer
+C44709,"Unsp malignant neoplasm skin/ left lower limb, including hip",Cancer,Cancer
+C44711,"Basal cell carcinoma skin/ unsp lower limb, including hip",Cancer,Cancer
+C44712,"Basal cell carcinoma skin/ right lower limb, including hip",Cancer,Cancer
+C44719,"Basal cell carcinoma skin/ left lower limb, including hip",Cancer,Cancer
+C44721,"Squamous cell carcinoma skin/ unsp lower limb, including hip",Cancer,Cancer
+C44722,"Squamous cell carcinoma skin/ right lower limb, inc hip",Cancer,Cancer
+C44729,"Squamous cell carcinoma skin/ left lower limb, including hip",Cancer,Cancer
+C44791,"Oth malignant neoplasm skin/ unsp lower limb, including hip",Cancer,Cancer
+C44792,"Oth malignant neoplasm skin/ right lower limb, including hip",Cancer,Cancer
+C44799,"Oth malignant neoplasm skin/ left lower limb, including hip",Cancer,Cancer
+C4480,Unspecified malignant neoplasm of overlapping sites of skin,Cancer,Cancer
+C4481,Basal cell carcinoma of overlapping sites of skin,Cancer,Cancer
+C4482,Squamous cell carcinoma of overlapping sites of skin,Cancer,Cancer
+C4489,Oth malignant neoplasm of overlapping sites of skin,Cancer,Cancer
+C4490,"Unspecified malignant neoplasm of skin, unspecified",Cancer,Cancer
+C4491,"Basal cell carcinoma of skin, unspecified",Cancer,Cancer
+C4492,"Squamous cell carcinoma of skin, unspecified",Cancer,Cancer
+C4499,"Other specified malignant neoplasm of skin, unspecified",Cancer,Cancer
+C450,Mesothelioma of pleura,Cancer,Cancer
+C451,Mesothelioma of peritoneum,Cancer,Cancer
+C452,Mesothelioma of pericardium,Cancer,Cancer
+C457,Mesothelioma of other sites,Cancer,Cancer
+C459,"Mesothelioma, unspecified",Cancer,Cancer
+C460,Kaposi's sarcoma of skin,Cancer,Cancer
+C461,Kaposi's sarcoma of soft tissue,Cancer,Cancer
+C462,Kaposi's sarcoma of palate,Cancer,Cancer
+C463,Kaposi's sarcoma of lymph nodes,Cancer,Cancer
+C464,Kaposi's sarcoma of gastrointestinal sites,Cancer,Cancer
+C4650,Kaposi's sarcoma of unspecified lung,Cancer,Cancer
+C4651,Kaposi's sarcoma of right lung,Cancer,Cancer
+C4652,Kaposi's sarcoma of left lung,Cancer,Cancer
+C467,Kaposi's sarcoma of other sites,Cancer,Cancer
+C469,"Kaposi's sarcoma, unspecified",Cancer,Cancer
+C470,"Malignant neoplasm of prph nerves of head, face and neck",Cancer,Cancer
+C4710,"Malig neoplm of prph nerves of unsp upper limb, inc shoulder",Cancer,Cancer
+C4711,"Malig neoplm of prph nerves of right upper limb, inc shldr",Cancer,Cancer
+C4712,"Malig neoplm of prph nerves of left upper limb, inc shoulder",Cancer,Cancer
+C4720,"Malig neoplasm of prph nerves of unsp lower limb, inc hip",Cancer,Cancer
+C4721,"Malig neoplasm of prph nerves of right lower limb, inc hip",Cancer,Cancer
+C4722,"Malig neoplasm of prph nerves of left lower limb, inc hip",Cancer,Cancer
+C473,Malignant neoplasm of peripheral nerves of thorax,Cancer,Cancer
+C474,Malignant neoplasm of peripheral nerves of abdomen,Cancer,Cancer
+C475,Malignant neoplasm of peripheral nerves of pelvis,Cancer,Cancer
+C476,"Malignant neoplasm of peripheral nerves of trunk, unsp",Cancer,Cancer
+C478,Malig neoplm of ovrlp sites of prph nrv and autonm nrv sys,Cancer,Cancer
+C479,"Malig neoplasm of prph nerves and autonm nervous sys, unsp",Cancer,Cancer
+C480,Malignant neoplasm of retroperitoneum,Cancer,Cancer
+C481,Malignant neoplasm of specified parts of peritoneum,Cancer,Cancer
+C482,"Malignant neoplasm of peritoneum, unspecified",Cancer,Cancer
+C488,Malig neoplasm of ovrlp sites of retroperiton and peritoneum,Cancer,Cancer
+C490,"Malig neoplm of conn and soft tissue of head, face and neck",Cancer,Cancer
+C4910,"Malig neoplm of conn & soft tiss of unsp upr lmb, inc shldr",Cancer,Cancer
+C4911,"Malig neoplm of conn and soft tiss of r upr limb, inc shldr",Cancer,Cancer
+C4912,"Malig neoplm of conn and soft tiss of l upr limb, inc shldr",Cancer,Cancer
+C4920,"Malig neoplm of conn and soft tiss of unsp low limb, inc hip",Cancer,Cancer
+C4921,"Malig neoplm of conn and soft tiss of r low limb, inc hip",Cancer,Cancer
+C4922,"Malig neoplm of conn and soft tiss of left low limb, inc hip",Cancer,Cancer
+C493,Malignant neoplasm of connective and soft tissue of thorax,Cancer,Cancer
+C494,Malignant neoplasm of connective and soft tissue of abdomen,Cancer,Cancer
+C495,Malignant neoplasm of connective and soft tissue of pelvis,Cancer,Cancer
+C496,"Malignant neoplasm of conn and soft tissue of trunk, unsp",Cancer,Cancer
+C498,Malignant neoplasm of ovrlp sites of conn and soft tissue,Cancer,Cancer
+C499,"Malignant neoplasm of connective and soft tissue, unsp",Cancer,Cancer
+C49A0,"Gastrointestinal stromal tumor, unspecified site",Cancer,Cancer
+C49A1,Gastrointestinal stromal tumor of esophagus,Cancer,Cancer
+C49A2,Gastrointestinal stromal tumor of stomach,Cancer,Cancer
+C49A3,Gastrointestinal stromal tumor of small intestine,Cancer,Cancer
+C49A4,Gastrointestinal stromal tumor of large intestine,Cancer,Cancer
+C49A5,Gastrointestinal stromal tumor of rectum,Cancer,Cancer
+C49A9,Gastrointestinal stromal tumor of other sites,Cancer,Cancer
+C50011,"Malignant neoplasm of nipple and areola, right female breast",Cancer,Cancer
+C50012,"Malignant neoplasm of nipple and areola, left female breast",Cancer,Cancer
+C50019,"Malignant neoplasm of nipple and areola, unsp female breast",Cancer,Cancer
+C50021,"Malignant neoplasm of nipple and areola, right male breast",Cancer,Cancer
+C50022,"Malignant neoplasm of nipple and areola, left male breast",Cancer,Cancer
+C50029,"Malignant neoplasm of nipple and areola, unsp male breast",Cancer,Cancer
+C50111,Malignant neoplasm of central portion of right female breast,Cancer,Cancer
+C50112,Malignant neoplasm of central portion of left female breast,Cancer,Cancer
+C50119,Malignant neoplasm of central portion of unsp female breast,Cancer,Cancer
+C50121,Malignant neoplasm of central portion of right male breast,Cancer,Cancer
+C50122,Malignant neoplasm of central portion of left male breast,Cancer,Cancer
+C50129,Malignant neoplasm of central portion of unsp male breast,Cancer,Cancer
+C50211,Malig neoplm of upper-inner quadrant of right female breast,Cancer,Cancer
+C50212,Malig neoplasm of upper-inner quadrant of left female breast,Cancer,Cancer
+C50219,Malig neoplasm of upper-inner quadrant of unsp female breast,Cancer,Cancer
+C50221,Malig neoplasm of upper-inner quadrant of right male breast,Cancer,Cancer
+C50222,Malig neoplasm of upper-inner quadrant of left male breast,Cancer,Cancer
+C50229,Malig neoplasm of upper-inner quadrant of unsp male breast,Cancer,Cancer
+C50311,Malig neoplm of lower-inner quadrant of right female breast,Cancer,Cancer
+C50312,Malig neoplasm of lower-inner quadrant of left female breast,Cancer,Cancer
+C50319,Malig neoplasm of lower-inner quadrant of unsp female breast,Cancer,Cancer
+C50321,Malig neoplasm of lower-inner quadrant of right male breast,Cancer,Cancer
+C50322,Malig neoplasm of lower-inner quadrant of left male breast,Cancer,Cancer
+C50329,Malig neoplasm of lower-inner quadrant of unsp male breast,Cancer,Cancer
+C50411,Malig neoplm of upper-outer quadrant of right female breast,Cancer,Cancer
+C50412,Malig neoplasm of upper-outer quadrant of left female breast,Cancer,Cancer
+C50419,Malig neoplasm of upper-outer quadrant of unsp female breast,Cancer,Cancer
+C50421,Malig neoplasm of upper-outer quadrant of right male breast,Cancer,Cancer
+C50422,Malig neoplasm of upper-outer quadrant of left male breast,Cancer,Cancer
+C50429,Malig neoplasm of upper-outer quadrant of unsp male breast,Cancer,Cancer
+C50511,Malig neoplm of lower-outer quadrant of right female breast,Cancer,Cancer
+C50512,Malig neoplasm of lower-outer quadrant of left female breast,Cancer,Cancer
+C50519,Malig neoplasm of lower-outer quadrant of unsp female breast,Cancer,Cancer
+C50521,Malig neoplasm of lower-outer quadrant of right male breast,Cancer,Cancer
+C50522,Malig neoplasm of lower-outer quadrant of left male breast,Cancer,Cancer
+C50529,Malig neoplasm of lower-outer quadrant of unsp male breast,Cancer,Cancer
+C50611,Malignant neoplasm of axillary tail of right female breast,Cancer,Cancer
+C50612,Malignant neoplasm of axillary tail of left female breast,Cancer,Cancer
+C50619,Malignant neoplasm of axillary tail of unsp female breast,Cancer,Cancer
+C50621,Malignant neoplasm of axillary tail of right male breast,Cancer,Cancer
+C50622,Malignant neoplasm of axillary tail of left male breast,Cancer,Cancer
+C50629,Malignant neoplasm of axillary tail of unsp male breast,Cancer,Cancer
+C50811,Malignant neoplasm of ovrlp sites of right female breast,Cancer,Cancer
+C50812,Malignant neoplasm of ovrlp sites of left female breast,Cancer,Cancer
+C50819,Malignant neoplasm of ovrlp sites of unsp female breast,Cancer,Cancer
+C50821,Malignant neoplasm of overlapping sites of right male breast,Cancer,Cancer
+C50822,Malignant neoplasm of overlapping sites of left male breast,Cancer,Cancer
+C50829,Malignant neoplasm of overlapping sites of unsp male breast,Cancer,Cancer
+C50911,Malignant neoplasm of unsp site of right female breast,Cancer,Cancer
+C50912,Malignant neoplasm of unspecified site of left female breast,Cancer,Cancer
+C50919,Malignant neoplasm of unsp site of unspecified female breast,Cancer,Cancer
+C50921,Malignant neoplasm of unspecified site of right male breast,Cancer,Cancer
+C50922,Malignant neoplasm of unspecified site of left male breast,Cancer,Cancer
+C50929,Malignant neoplasm of unsp site of unspecified male breast,Cancer,Cancer
+C510,Malignant neoplasm of labium majus,Cancer,Cancer
+C511,Malignant neoplasm of labium minus,Cancer,Cancer
+C512,Malignant neoplasm of clitoris,Cancer,Cancer
+C518,Malignant neoplasm of overlapping sites of vulva,Cancer,Cancer
+C519,"Malignant neoplasm of vulva, unspecified",Cancer,Cancer
+C52,Malignant neoplasm of vagina,Cancer,Cancer
+C530,Malignant neoplasm of endocervix,Cancer,Cancer
+C531,Malignant neoplasm of exocervix,Cancer,Cancer
+C538,Malignant neoplasm of overlapping sites of cervix uteri,Cancer,Cancer
+C539,"Malignant neoplasm of cervix uteri, unspecified",Cancer,Cancer
+C540,Malignant neoplasm of isthmus uteri,Cancer,Cancer
+C541,Malignant neoplasm of endometrium,Cancer,Cancer
+C542,Malignant neoplasm of myometrium,Cancer,Cancer
+C543,Malignant neoplasm of fundus uteri,Cancer,Cancer
+C548,Malignant neoplasm of overlapping sites of corpus uteri,Cancer,Cancer
+C549,"Malignant neoplasm of corpus uteri, unspecified",Cancer,Cancer
+C55,"Malignant neoplasm of uterus, part unspecified",Cancer,Cancer
+C561,Malignant neoplasm of right ovary,Cancer,Cancer
+C562,Malignant neoplasm of left ovary,Cancer,Cancer
+C569,Malignant neoplasm of unspecified ovary,Cancer,Cancer
+C5700,Malignant neoplasm of unspecified fallopian tube,Cancer,Cancer
+C5701,Malignant neoplasm of right fallopian tube,Cancer,Cancer
+C5702,Malignant neoplasm of left fallopian tube,Cancer,Cancer
+C5710,Malignant neoplasm of unspecified broad ligament,Cancer,Cancer
+C5711,Malignant neoplasm of right broad ligament,Cancer,Cancer
+C5712,Malignant neoplasm of left broad ligament,Cancer,Cancer
+C5720,Malignant neoplasm of unspecified round ligament,Cancer,Cancer
+C5721,Malignant neoplasm of right round ligament,Cancer,Cancer
+C5722,Malignant neoplasm of left round ligament,Cancer,Cancer
+C573,Malignant neoplasm of parametrium,Cancer,Cancer
+C574,"Malignant neoplasm of uterine adnexa, unspecified",Cancer,Cancer
+C577,Malignant neoplasm of other specified female genital organs,Cancer,Cancer
+C578,Malignant neoplasm of ovrlp sites of female genital organs,Cancer,Cancer
+C579,"Malignant neoplasm of female genital organ, unspecified",Cancer,Cancer
+C58,Malignant neoplasm of placenta,Cancer,Cancer
+C600,Malignant neoplasm of prepuce,Cancer,Cancer
+C601,Malignant neoplasm of glans penis,Cancer,Cancer
+C602,Malignant neoplasm of body of penis,Cancer,Cancer
+C608,Malignant neoplasm of overlapping sites of penis,Cancer,Cancer
+C609,"Malignant neoplasm of penis, unspecified",Cancer,Cancer
+C61,Malignant neoplasm of prostate,Cancer,Cancer
+C6200,Malignant neoplasm of unspecified undescended testis,Cancer,Cancer
+C6201,Malignant neoplasm of undescended right testis,Cancer,Cancer
+C6202,Malignant neoplasm of undescended left testis,Cancer,Cancer
+C6210,Malignant neoplasm of unspecified descended testis,Cancer,Cancer
+C6211,Malignant neoplasm of descended right testis,Cancer,Cancer
+C6212,Malignant neoplasm of descended left testis,Cancer,Cancer
+C6290,"Malig neoplasm of unsp testis, unsp descended or undescended",Cancer,Cancer
+C6291,"Malig neoplm of right testis, unsp descended or undescended",Cancer,Cancer
+C6292,"Malig neoplasm of left testis, unsp descended or undescended",Cancer,Cancer
+C6300,Malignant neoplasm of unspecified epididymis,Cancer,Cancer
+C6301,Malignant neoplasm of right epididymis,Cancer,Cancer
+C6302,Malignant neoplasm of left epididymis,Cancer,Cancer
+C6310,Malignant neoplasm of unspecified spermatic cord,Cancer,Cancer
+C6311,Malignant neoplasm of right spermatic cord,Cancer,Cancer
+C6312,Malignant neoplasm of left spermatic cord,Cancer,Cancer
+C632,Malignant neoplasm of scrotum,Cancer,Cancer
+C637,Malignant neoplasm of other specified male genital organs,Cancer,Cancer
+C638,Malignant neoplasm of ovrlp sites of male genital organs,Cancer,Cancer
+C639,"Malignant neoplasm of male genital organ, unspecified",Cancer,Cancer
+C641,"Malignant neoplasm of right kidney, except renal pelvis",Cancer,Cancer
+C642,"Malignant neoplasm of left kidney, except renal pelvis",Cancer,Cancer
+C649,"Malignant neoplasm of unsp kidney, except renal pelvis",Cancer,Cancer
+C651,Malignant neoplasm of right renal pelvis,Cancer,Cancer
+C652,Malignant neoplasm of left renal pelvis,Cancer,Cancer
+C659,Malignant neoplasm of unspecified renal pelvis,Cancer,Cancer
+C661,Malignant neoplasm of right ureter,Cancer,Cancer
+C662,Malignant neoplasm of left ureter,Cancer,Cancer
+C669,Malignant neoplasm of unspecified ureter,Cancer,Cancer
+C670,Malignant neoplasm of trigone of bladder,Cancer,Cancer
+C671,Malignant neoplasm of dome of bladder,Cancer,Cancer
+C672,Malignant neoplasm of lateral wall of bladder,Cancer,Cancer
+C673,Malignant neoplasm of anterior wall of bladder,Cancer,Cancer
+C674,Malignant neoplasm of posterior wall of bladder,Cancer,Cancer
+C675,Malignant neoplasm of bladder neck,Cancer,Cancer
+C676,Malignant neoplasm of ureteric orifice,Cancer,Cancer
+C677,Malignant neoplasm of urachus,Cancer,Cancer
+C678,Malignant neoplasm of overlapping sites of bladder,Cancer,Cancer
+C679,"Malignant neoplasm of bladder, unspecified",Cancer,Cancer
+C680,Malignant neoplasm of urethra,Cancer,Cancer
+C681,Malignant neoplasm of paraurethral glands,Cancer,Cancer
+C688,Malignant neoplasm of overlapping sites of urinary organs,Cancer,Cancer
+C689,"Malignant neoplasm of urinary organ, unspecified",Cancer,Cancer
+C6900,Malignant neoplasm of unspecified conjunctiva,Cancer,Cancer
+C6901,Malignant neoplasm of right conjunctiva,Cancer,Cancer
+C6902,Malignant neoplasm of left conjunctiva,Cancer,Cancer
+C6910,Malignant neoplasm of unspecified cornea,Cancer,Cancer
+C6911,Malignant neoplasm of right cornea,Cancer,Cancer
+C6912,Malignant neoplasm of left cornea,Cancer,Cancer
+C6920,Malignant neoplasm of unspecified retina,Cancer,Cancer
+C6921,Malignant neoplasm of right retina,Cancer,Cancer
+C6922,Malignant neoplasm of left retina,Cancer,Cancer
+C6930,Malignant neoplasm of unspecified choroid,Cancer,Cancer
+C6931,Malignant neoplasm of right choroid,Cancer,Cancer
+C6932,Malignant neoplasm of left choroid,Cancer,Cancer
+C6940,Malignant neoplasm of unspecified ciliary body,Cancer,Cancer
+C6941,Malignant neoplasm of right ciliary body,Cancer,Cancer
+C6942,Malignant neoplasm of left ciliary body,Cancer,Cancer
+C6950,Malignant neoplasm of unspecified lacrimal gland and duct,Cancer,Cancer
+C6951,Malignant neoplasm of right lacrimal gland and duct,Cancer,Cancer
+C6952,Malignant neoplasm of left lacrimal gland and duct,Cancer,Cancer
+C6960,Malignant neoplasm of unspecified orbit,Cancer,Cancer
+C6961,Malignant neoplasm of right orbit,Cancer,Cancer
+C6962,Malignant neoplasm of left orbit,Cancer,Cancer
+C6980,Malignant neoplasm of ovrlp sites of unsp eye and adnexa,Cancer,Cancer
+C6981,Malignant neoplasm of ovrlp sites of right eye and adnexa,Cancer,Cancer
+C6982,Malignant neoplasm of ovrlp sites of left eye and adnexa,Cancer,Cancer
+C6990,Malignant neoplasm of unspecified site of unspecified eye,Cancer,Cancer
+C6991,Malignant neoplasm of unspecified site of right eye,Cancer,Cancer
+C6992,Malignant neoplasm of unspecified site of left eye,Cancer,Cancer
+C700,Malignant neoplasm of cerebral meninges,Cancer,Cancer
+C701,Malignant neoplasm of spinal meninges,Cancer,Cancer
+C709,"Malignant neoplasm of meninges, unspecified",Cancer,Cancer
+C710,"Malignant neoplasm of cerebrum, except lobes and ventricles",Cancer,Cancer
+C711,Malignant neoplasm of frontal lobe,Cancer,Cancer
+C712,Malignant neoplasm of temporal lobe,Cancer,Cancer
+C713,Malignant neoplasm of parietal lobe,Cancer,Cancer
+C714,Malignant neoplasm of occipital lobe,Cancer,Cancer
+C715,Malignant neoplasm of cerebral ventricle,Cancer,Cancer
+C716,Malignant neoplasm of cerebellum,Cancer,Cancer
+C717,Malignant neoplasm of brain stem,Cancer,Cancer
+C718,Malignant neoplasm of overlapping sites of brain,Cancer,Cancer
+C719,"Malignant neoplasm of brain, unspecified",Cancer,Cancer
+C720,Malignant neoplasm of spinal cord,Cancer,Cancer
+C721,Malignant neoplasm of cauda equina,Cancer,Cancer
+C7220,Malignant neoplasm of unspecified olfactory nerve,Cancer,Cancer
+C7221,Malignant neoplasm of right olfactory nerve,Cancer,Cancer
+C7222,Malignant neoplasm of left olfactory nerve,Cancer,Cancer
+C7230,Malignant neoplasm of unspecified optic nerve,Cancer,Cancer
+C7231,Malignant neoplasm of right optic nerve,Cancer,Cancer
+C7232,Malignant neoplasm of left optic nerve,Cancer,Cancer
+C7240,Malignant neoplasm of unspecified acoustic nerve,Cancer,Cancer
+C7241,Malignant neoplasm of right acoustic nerve,Cancer,Cancer
+C7242,Malignant neoplasm of left acoustic nerve,Cancer,Cancer
+C7250,Malignant neoplasm of unspecified cranial nerve,Cancer,Cancer
+C7259,Malignant neoplasm of other cranial nerves,Cancer,Cancer
+C729,"Malignant neoplasm of central nervous system, unspecified",Cancer,Cancer
+C73,Malignant neoplasm of thyroid gland,Cancer,Cancer
+C7400,Malignant neoplasm of cortex of unspecified adrenal gland,Cancer,Cancer
+C7401,Malignant neoplasm of cortex of right adrenal gland,Cancer,Cancer
+C7402,Malignant neoplasm of cortex of left adrenal gland,Cancer,Cancer
+C7410,Malignant neoplasm of medulla of unspecified adrenal gland,Cancer,Cancer
+C7411,Malignant neoplasm of medulla of right adrenal gland,Cancer,Cancer
+C7412,Malignant neoplasm of medulla of left adrenal gland,Cancer,Cancer
+C7490,Malignant neoplasm of unsp part of unspecified adrenal gland,Cancer,Cancer
+C7491,Malignant neoplasm of unsp part of right adrenal gland,Cancer,Cancer
+C7492,Malignant neoplasm of unspecified part of left adrenal gland,Cancer,Cancer
+C750,Malignant neoplasm of parathyroid gland,Cancer,Cancer
+C751,Malignant neoplasm of pituitary gland,Cancer,Cancer
+C752,Malignant neoplasm of craniopharyngeal duct,Cancer,Cancer
+C753,Malignant neoplasm of pineal gland,Cancer,Cancer
+C754,Malignant neoplasm of carotid body,Cancer,Cancer
+C755,Malignant neoplasm of aortic body and other paraganglia,Cancer,Cancer
+C758,"Malignant neoplasm with pluriglandular involvement, unsp",Cancer,Cancer
+C759,"Malignant neoplasm of endocrine gland, unspecified",Cancer,Cancer
+C7A00,Malignant carcinoid tumor of unspecified site,Cancer,Cancer
+C7A010,Malignant carcinoid tumor of the duodenum,Cancer,Cancer
+C7A011,Malignant carcinoid tumor of the jejunum,Cancer,Cancer
+C7A012,Malignant carcinoid tumor of the ileum,Cancer,Cancer
+C7A019,"Malignant carcinoid tumor of the sm int, unsp portion",Cancer,Cancer
+C7A020,Malignant carcinoid tumor of the appendix,Cancer,Cancer
+C7A021,Malignant carcinoid tumor of the cecum,Cancer,Cancer
+C7A022,Malignant carcinoid tumor of the ascending colon,Cancer,Cancer
+C7A023,Malignant carcinoid tumor of the transverse colon,Cancer,Cancer
+C7A024,Malignant carcinoid tumor of the descending colon,Cancer,Cancer
+C7A025,Malignant carcinoid tumor of the sigmoid colon,Cancer,Cancer
+C7A026,Malignant carcinoid tumor of the rectum,Cancer,Cancer
+C7A029,"Malignant carcinoid tumor of the lg int, unsp portion",Cancer,Cancer
+C7A090,Malignant carcinoid tumor of the bronchus and lung,Cancer,Cancer
+C7A091,Malignant carcinoid tumor of the thymus,Cancer,Cancer
+C7A092,Malignant carcinoid tumor of the stomach,Cancer,Cancer
+C7A093,Malignant carcinoid tumor of the kidney,Cancer,Cancer
+C7A094,"Malignant carcinoid tumor of the foregut, unspecified",Cancer,Cancer
+C7A095,"Malignant carcinoid tumor of the midgut, unspecified",Cancer,Cancer
+C7A096,"Malignant carcinoid tumor of the hindgut, unspecified",Cancer,Cancer
+C7A098,Malignant carcinoid tumors of other sites,Cancer,Cancer
+C7A1,Malignant poorly differentiated neuroendocrine tumors,Cancer,Cancer
+C7A8,Other malignant neuroendocrine tumors,Cancer,Cancer
+C7B00,"Secondary carcinoid tumors, unspecified site",Cancer,Cancer
+C7B01,Secondary carcinoid tumors of distant lymph nodes,Cancer,Cancer
+C7B02,Secondary carcinoid tumors of liver,Cancer,Cancer
+C7B03,Secondary carcinoid tumors of bone,Cancer,Cancer
+C7B04,Secondary carcinoid tumors of peritoneum,Cancer,Cancer
+C7B09,Secondary carcinoid tumors of other sites,Cancer,Cancer
+C7B1,Secondary Merkel cell carcinoma,Cancer,Cancer
+C7B8,Other secondary neuroendocrine tumors,Cancer,Cancer
+C760,"Malignant neoplasm of head, face and neck",Cancer,Cancer
+C761,Malignant neoplasm of thorax,Cancer,Cancer
+C762,Malignant neoplasm of abdomen,Cancer,Cancer
+C763,Malignant neoplasm of pelvis,Cancer,Cancer
+C7640,Malignant neoplasm of unspecified upper limb,Cancer,Cancer
+C7641,Malignant neoplasm of right upper limb,Cancer,Cancer
+C7642,Malignant neoplasm of left upper limb,Cancer,Cancer
+C7650,Malignant neoplasm of unspecified lower limb,Cancer,Cancer
+C7651,Malignant neoplasm of right lower limb,Cancer,Cancer
+C7652,Malignant neoplasm of left lower limb,Cancer,Cancer
+C768,Malignant neoplasm of other specified ill-defined sites,Cancer,Cancer
+C770,"Sec and unsp malig neoplasm of nodes of head, face and neck",Cancer,Cancer
+C771,Secondary and unsp malignant neoplasm of intrathorac nodes,Cancer,Cancer
+C772,Secondary and unsp malignant neoplasm of intra-abd nodes,Cancer,Cancer
+C773,Sec and unsp malig neoplasm of axilla and upper limb nodes,Cancer,Cancer
+C774,Sec and unsp malig neoplasm of inguinal and lower limb nodes,Cancer,Cancer
+C775,Secondary and unsp malignant neoplasm of intrapelv nodes,Cancer,Cancer
+C778,Sec and unsp malig neoplasm of nodes of multiple regions,Cancer,Cancer
+C779,"Secondary and unsp malignant neoplasm of lymph node, unsp",Cancer,Cancer
+C7800,Secondary malignant neoplasm of unspecified lung,Cancer,Cancer
+C7801,Secondary malignant neoplasm of right lung,Cancer,Cancer
+C7802,Secondary malignant neoplasm of left lung,Cancer,Cancer
+C781,Secondary malignant neoplasm of mediastinum,Cancer,Cancer
+C782,Secondary malignant neoplasm of pleura,Cancer,Cancer
+C7830,Secondary malignant neoplasm of unsp respiratory organ,Cancer,Cancer
+C7839,Secondary malignant neoplasm of other respiratory organs,Cancer,Cancer
+C784,Secondary malignant neoplasm of small intestine,Cancer,Cancer
+C785,Secondary malignant neoplasm of large intestine and rectum,Cancer,Cancer
+C786,Secondary malignant neoplasm of retroperiton and peritoneum,Cancer,Cancer
+C787,Secondary malig neoplasm of liver and intrahepatic bile duct,Cancer,Cancer
+C7880,Secondary malignant neoplasm of unspecified digestive organ,Cancer,Cancer
+C7889,Secondary malignant neoplasm of other digestive organs,Cancer,Cancer
+C7900,Secondary malignant neoplasm of unsp kidney and renal pelvis,Cancer,Cancer
+C7901,Secondary malignant neoplasm of r kidney and renal pelvis,Cancer,Cancer
+C7902,Secondary malignant neoplasm of left kidney and renal pelvis,Cancer,Cancer
+C7910,Secondary malignant neoplasm of unspecified urinary organs,Cancer,Cancer
+C7911,Secondary malignant neoplasm of bladder,Cancer,Cancer
+C7919,Secondary malignant neoplasm of other urinary organs,Cancer,Cancer
+C792,Secondary malignant neoplasm of skin,Cancer,Cancer
+C7931,Secondary malignant neoplasm of brain,Cancer,Cancer
+C7932,Secondary malignant neoplasm of cerebral meninges,Cancer,Cancer
+C7940,Secondary malignant neoplasm of unsp part of nervous system,Cancer,Cancer
+C7949,Secondary malignant neoplasm of oth parts of nervous system,Cancer,Cancer
+C7951,Secondary malignant neoplasm of bone,Cancer,Cancer
+C7952,Secondary malignant neoplasm of bone marrow,Cancer,Cancer
+C7960,Secondary malignant neoplasm of unspecified ovary,Cancer,Cancer
+C7961,Secondary malignant neoplasm of right ovary,Cancer,Cancer
+C7962,Secondary malignant neoplasm of left ovary,Cancer,Cancer
+C7970,Secondary malignant neoplasm of unspecified adrenal gland,Cancer,Cancer
+C7971,Secondary malignant neoplasm of right adrenal gland,Cancer,Cancer
+C7972,Secondary malignant neoplasm of left adrenal gland,Cancer,Cancer
+C7981,Secondary malignant neoplasm of breast,Cancer,Cancer
+C7982,Secondary malignant neoplasm of genital organs,Cancer,Cancer
+C7989,Secondary malignant neoplasm of other specified sites,Cancer,Cancer
+C799,Secondary malignant neoplasm of unspecified site,Cancer,Cancer
+C800,"Disseminated malignant neoplasm, unspecified",Cancer,Cancer
+C801,"Malignant (primary) neoplasm, unspecified",Cancer,Cancer
+C802,Malignant neoplasm associated with transplanted organ,Cancer,Cancer
+C8100,"Nodular lymphocyte predominant Hodgkin lymphoma, unsp site",Cancer,Cancer
+C8101,"Nodlr lymphocy predom Hdgkn lymph, nodes of head, face, & nk",Cancer,Cancer
+C8102,"Nodular lymphocy predom Hodgkin lymphoma, intrathorac nodes",Cancer,Cancer
+C8103,"Nodular lymphocyte predom Hodgkin lymphoma, intra-abd nodes",Cancer,Cancer
+C8104,"Nodlr lymphocy predom Hdgkn lymph, nodes of axla and upr lmb",Cancer,Cancer
+C8105,"Nodlr lymphocy predom Hdgkn lymph,nodes of ing rgn & low lmb",Cancer,Cancer
+C8106,"Nodular lymphocyte predom Hodgkin lymphoma, intrapelv nodes",Cancer,Cancer
+C8107,"Nodular lymphocyte predominant Hodgkin lymphoma, spleen",Cancer,Cancer
+C8108,"Nodular lymphocyte predom Hodgkin lymphoma, nodes mult site",Cancer,Cancer
+C8109,"Nodlr lymphocy predom Hdgkn lymph, extrnod & solid org site",Cancer,Cancer
+C8110,"Nodular sclerosis Hodgkin lymphoma, unspecified site",Cancer,Cancer
+C8111,"Nodular scler Hodgkin lymph, nodes of head, face, and neck",Cancer,Cancer
+C8112,"Nodular sclerosis Hodgkin lymphoma, intrathorac lymph nodes",Cancer,Cancer
+C8113,"Nodular sclerosis Hodgkin lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8114,"Nodular scler Hodgkin lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8115,"Nodlr scler Hdgkn lymph, nodes of ing region and lower limb",Cancer,Cancer
+C8116,"Nodular sclerosis Hodgkin lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8117,"Nodular sclerosis Hodgkin lymphoma, spleen",Cancer,Cancer
+C8118,"Nodular sclerosis Hodgkin lymphoma, lymph nodes mult site",Cancer,Cancer
+C8119,"Nodular scler Hodgkin lymph, extrnod and solid organ sites",Cancer,Cancer
+C8120,"Mixed cellularity Hodgkin lymphoma, unspecified site",Cancer,Cancer
+C8121,"Mixed cellular Hodgkin lymph, nodes of head, face, and neck",Cancer,Cancer
+C8122,"Mixed cellularity Hodgkin lymphoma, intrathorac lymph nodes",Cancer,Cancer
+C8123,"Mixed cellularity Hodgkin lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8124,"Mixed cellular Hodgkin lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8125,"Mixed cellular Hdgkn lymph, nodes of ing rgn and lower limb",Cancer,Cancer
+C8126,"Mixed cellularity Hodgkin lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8127,"Mixed cellularity Hodgkin lymphoma, spleen",Cancer,Cancer
+C8128,"Mixed cellularity Hodgkin lymphoma, lymph nodes mult site",Cancer,Cancer
+C8129,"Mixed cellular Hodgkin lymph, extrnod and solid organ sites",Cancer,Cancer
+C8130,"Lymphocyte depleted Hodgkin lymphoma, unspecified site",Cancer,Cancer
+C8131,"Lymphocy deplet Hodgkin lymph, nodes of head, face, and neck",Cancer,Cancer
+C8132,"Lymphocyte depleted Hodgkin lymphoma, intrathorac nodes",Cancer,Cancer
+C8133,"Lymphocyte depleted Hodgkin lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8134,"Lymphocy deplet Hdgkn lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8135,"Lymphocy deplet Hdgkn lymph, nodes of ing rgn and lower limb",Cancer,Cancer
+C8136,"Lymphocyte depleted Hodgkin lymphoma, intrapelv lymph nodes",Cancer,Cancer
+C8137,"Lymphocyte depleted Hodgkin lymphoma, spleen",Cancer,Cancer
+C8138,"Lymphocyte depleted Hodgkin lymphoma, lymph nodes mult site",Cancer,Cancer
+C8139,"Lymphocy deplet Hodgkin lymph, extrnod and solid organ sites",Cancer,Cancer
+C8140,"Lymphocyte-rich Hodgkin lymphoma, unspecified site",Cancer,Cancer
+C8141,"Lymp-rich Hodgkin lymphoma, nodes of head, face, and neck",Cancer,Cancer
+C8142,"Lymphocyte-rich Hodgkin lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8143,"Lymphocyte-rich Hodgkin lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8144,"Lymp-rich Hodgkin lymphoma, nodes of axilla and upper limb",Cancer,Cancer
+C8145,"Lymp-rich Hodgkin lymph, nodes of ing region and lower limb",Cancer,Cancer
+C8146,"Lymphocyte-rich Hodgkin lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8147,"Lymphocyte-rich Hodgkin lymphoma, spleen",Cancer,Cancer
+C8148,"Lymphocyte-rich Hodgkin lymphoma, lymph nodes mult site",Cancer,Cancer
+C8149,"Lymp-rich Hodgkin lymphoma, extranodal and solid organ sites",Cancer,Cancer
+C8170,"Other Hodgkin lymphoma, unspecified site",Cancer,Cancer
+C8171,"Other Hodgkin lymphoma, lymph nodes of head, face, and neck",Cancer,Cancer
+C8172,"Other Hodgkin lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8173,"Other Hodgkin lymphoma, intra-abdominal lymph nodes",Cancer,Cancer
+C8174,"Other Hodgkin lymphoma, lymph nodes of axilla and upper limb",Cancer,Cancer
+C8175,"Other Hodgkin lymphoma, nodes of ing region and lower limb",Cancer,Cancer
+C8176,"Other Hodgkin lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8177,"Other Hodgkin lymphoma, spleen",Cancer,Cancer
+C8178,"Other Hodgkin lymphoma, lymph nodes of multiple sites",Cancer,Cancer
+C8179,"Other Hodgkin lymphoma, extranodal and solid organ sites",Cancer,Cancer
+C8190,"Hodgkin lymphoma, unspecified, unspecified site",Cancer,Cancer
+C8191,"Hodgkin lymphoma, unsp, lymph nodes of head, face, and neck",Cancer,Cancer
+C8192,"Hodgkin lymphoma, unspecified, intrathoracic lymph nodes",Cancer,Cancer
+C8193,"Hodgkin lymphoma, unspecified, intra-abdominal lymph nodes",Cancer,Cancer
+C8194,"Hodgkin lymphoma, unsp, lymph nodes of axilla and upper limb",Cancer,Cancer
+C8195,"Hodgkin lymphoma, unsp, nodes of ing region and lower limb",Cancer,Cancer
+C8196,"Hodgkin lymphoma, unspecified, intrapelvic lymph nodes",Cancer,Cancer
+C8197,"Hodgkin lymphoma, unspecified, spleen",Cancer,Cancer
+C8198,"Hodgkin lymphoma, unspecified, lymph nodes of multiple sites",Cancer,Cancer
+C8199,"Hodgkin lymphoma, unsp, extranodal and solid organ sites",Cancer,Cancer
+C8200,"Follicular lymphoma grade I, unspecified site",Cancer,Cancer
+C8201,"Follicular lymphoma grade I, nodes of head, face, and neck",Cancer,Cancer
+C8202,"Follicular lymphoma grade I, intrathoracic lymph nodes",Cancer,Cancer
+C8203,"Follicular lymphoma grade I, intra-abdominal lymph nodes",Cancer,Cancer
+C8204,"Follicular lymphoma grade I, nodes of axilla and upper limb",Cancer,Cancer
+C8205,"Foliclar lymph grade I, nodes of ing region and lower limb",Cancer,Cancer
+C8206,"Follicular lymphoma grade I, intrapelvic lymph nodes",Cancer,Cancer
+C8207,"Follicular lymphoma grade I, spleen",Cancer,Cancer
+C8208,"Follicular lymphoma grade I, lymph nodes of multiple sites",Cancer,Cancer
+C8209,"Follicular lymphoma grade I, extrnod and solid organ sites",Cancer,Cancer
+C8210,"Follicular lymphoma grade II, unspecified site",Cancer,Cancer
+C8211,"Follicular lymphoma grade II, nodes of head, face, and neck",Cancer,Cancer
+C8212,"Follicular lymphoma grade II, intrathoracic lymph nodes",Cancer,Cancer
+C8213,"Follicular lymphoma grade II, intra-abdominal lymph nodes",Cancer,Cancer
+C8214,"Follicular lymphoma grade II, nodes of axilla and upper limb",Cancer,Cancer
+C8215,"Foliclar lymph grade II, nodes of ing region and lower limb",Cancer,Cancer
+C8216,"Follicular lymphoma grade II, intrapelvic lymph nodes",Cancer,Cancer
+C8217,"Follicular lymphoma grade II, spleen",Cancer,Cancer
+C8218,"Follicular lymphoma grade II, lymph nodes of multiple sites",Cancer,Cancer
+C8219,"Follicular lymphoma grade II, extrnod and solid organ sites",Cancer,Cancer
+C8220,"Follicular lymphoma grade III, unspecified, unspecified site",Cancer,Cancer
+C8221,"Foliclar lymph grade III, unsp, nodes of head, face, and nk",Cancer,Cancer
+C8222,"Follicular lymphoma grade III, unsp, intrathorac lymph nodes",Cancer,Cancer
+C8223,"Follicular lymphoma grade III, unsp, intra-abd lymph nodes",Cancer,Cancer
+C8224,"Foliclar lymph grade III, unsp, nodes of axla and upper limb",Cancer,Cancer
+C8225,"Foliclar lymph grade III, unsp, nodes of ing rgn and low lmb",Cancer,Cancer
+C8226,"Follicular lymphoma grade III, unsp, intrapelvic lymph nodes",Cancer,Cancer
+C8227,"Follicular lymphoma grade III, unspecified, spleen",Cancer,Cancer
+C8228,"Follicular lymphoma grade III, unsp, lymph nodes mult site",Cancer,Cancer
+C8229,"Foliclar lymph grade III, unsp, extrnod and solid org sites",Cancer,Cancer
+C8230,"Follicular lymphoma grade IIIa, unspecified site",Cancer,Cancer
+C8231,"Foliclar lymphoma grade IIIa, nodes of head, face, and neck",Cancer,Cancer
+C8232,"Follicular lymphoma grade IIIa, intrathoracic lymph nodes",Cancer,Cancer
+C8233,"Follicular lymphoma grade IIIa, intra-abdominal lymph nodes",Cancer,Cancer
+C8234,"Foliclar lymphoma grade IIIa, nodes of axilla and upper limb",Cancer,Cancer
+C8235,"Foliclar lymph grade IIIa, nodes of ing rgn and lower limb",Cancer,Cancer
+C8236,"Follicular lymphoma grade IIIa, intrapelvic lymph nodes",Cancer,Cancer
+C8237,"Follicular lymphoma grade IIIa, spleen",Cancer,Cancer
+C8238,"Follicular lymphoma grade IIIa, lymph nodes mult site",Cancer,Cancer
+C8239,"Foliclar lymphoma grade IIIa, extrnod and solid organ sites",Cancer,Cancer
+C8240,"Follicular lymphoma grade IIIb, unspecified site",Cancer,Cancer
+C8241,"Foliclar lymphoma grade IIIb, nodes of head, face, and neck",Cancer,Cancer
+C8242,"Follicular lymphoma grade IIIb, intrathoracic lymph nodes",Cancer,Cancer
+C8243,"Follicular lymphoma grade IIIb, intra-abdominal lymph nodes",Cancer,Cancer
+C8244,"Foliclar lymphoma grade IIIb, nodes of axilla and upper limb",Cancer,Cancer
+C8245,"Foliclar lymph grade IIIb, nodes of ing rgn and lower limb",Cancer,Cancer
+C8246,"Follicular lymphoma grade IIIb, intrapelvic lymph nodes",Cancer,Cancer
+C8247,"Follicular lymphoma grade IIIb, spleen",Cancer,Cancer
+C8248,"Follicular lymphoma grade IIIb, lymph nodes mult site",Cancer,Cancer
+C8249,"Foliclar lymphoma grade IIIb, extrnod and solid organ sites",Cancer,Cancer
+C8250,"Diffuse follicle center lymphoma, unspecified site",Cancer,Cancer
+C8251,"Diffuse folicl center lymph, nodes of head, face, and neck",Cancer,Cancer
+C8252,"Diffuse follicle center lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8253,"Diffuse follicle center lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8254,"Diffuse folicl center lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8255,"Diffus folicl cntr lymph, nodes of ing region and lower limb",Cancer,Cancer
+C8256,"Diffuse follicle center lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8257,"Diffuse follicle center lymphoma, spleen",Cancer,Cancer
+C8258,"Diffuse follicle center lymphoma, lymph nodes mult site",Cancer,Cancer
+C8259,"Diffuse folicl center lymph, extrnod and solid organ sites",Cancer,Cancer
+C8260,"Cutaneous follicle center lymphoma, unspecified site",Cancer,Cancer
+C8261,"Cutan folicl center lymphoma, nodes of head, face, and neck",Cancer,Cancer
+C8262,"Cutaneous follicle center lymphoma, intrathorac lymph nodes",Cancer,Cancer
+C8263,"Cutaneous follicle center lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8264,"Cutan folicl center lymphoma, nodes of axilla and upper limb",Cancer,Cancer
+C8265,"Cutan folicl cntr lymph, nodes of ing region and lower limb",Cancer,Cancer
+C8266,"Cutaneous follicle center lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8267,"Cutaneous follicle center lymphoma, spleen",Cancer,Cancer
+C8268,"Cutaneous follicle center lymphoma, lymph nodes mult site",Cancer,Cancer
+C8269,"Cutan folicl center lymphoma, extrnod and solid organ sites",Cancer,Cancer
+C8280,"Other types of follicular lymphoma, unspecified site",Cancer,Cancer
+C8281,"Oth types of foliclar lymph, nodes of head, face, and neck",Cancer,Cancer
+C8282,"Oth types of follicular lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8283,"Oth types of follicular lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8284,"Oth types of foliclar lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8285,"Oth types of foliclar lymph, nodes of ing rgn and lower limb",Cancer,Cancer
+C8286,"Other types of follicular lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8287,"Other types of follicular lymphoma, spleen",Cancer,Cancer
+C8288,"Oth types of follicular lymphoma, lymph nodes mult site",Cancer,Cancer
+C8289,"Oth types of foliclar lymph, extrnod and solid organ sites",Cancer,Cancer
+C8290,"Follicular lymphoma, unspecified, unspecified site",Cancer,Cancer
+C8291,"Follicular lymphoma, unsp, nodes of head, face, and neck",Cancer,Cancer
+C8292,"Follicular lymphoma, unspecified, intrathoracic lymph nodes",Cancer,Cancer
+C8293,"Follicular lymphoma, unsp, intra-abdominal lymph nodes",Cancer,Cancer
+C8294,"Follicular lymphoma, unsp, nodes of axilla and upper limb",Cancer,Cancer
+C8295,"Foliclar lymphoma, unsp, nodes of ing region and lower limb",Cancer,Cancer
+C8296,"Follicular lymphoma, unspecified, intrapelvic lymph nodes",Cancer,Cancer
+C8297,"Follicular lymphoma, unspecified, spleen",Cancer,Cancer
+C8298,"Follicular lymphoma, unsp, lymph nodes of multiple sites",Cancer,Cancer
+C8299,"Follicular lymphoma, unsp, extranodal and solid organ sites",Cancer,Cancer
+C8300,"Small cell B-cell lymphoma, unspecified site",Cancer,Cancer
+C8301,"Small cell B-cell lymphoma, nodes of head, face, and neck",Cancer,Cancer
+C8302,"Small cell B-cell lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8303,"Small cell B-cell lymphoma, intra-abdominal lymph nodes",Cancer,Cancer
+C8304,"Small cell B-cell lymphoma, nodes of axilla and upper limb",Cancer,Cancer
+C8305,"Small cell B-cell lymph, nodes of ing region and lower limb",Cancer,Cancer
+C8306,"Small cell B-cell lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8307,"Small cell B-cell lymphoma, spleen",Cancer,Cancer
+C8308,"Small cell B-cell lymphoma, lymph nodes of multiple sites",Cancer,Cancer
+C8309,"Small cell B-cell lymphoma, extranodal and solid organ sites",Cancer,Cancer
+C8310,"Mantle cell lymphoma, unspecified site",Cancer,Cancer
+C8311,"Mantle cell lymphoma, lymph nodes of head, face, and neck",Cancer,Cancer
+C8312,"Mantle cell lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8313,"Mantle cell lymphoma, intra-abdominal lymph nodes",Cancer,Cancer
+C8314,"Mantle cell lymphoma, lymph nodes of axilla and upper limb",Cancer,Cancer
+C8315,"Mantle cell lymphoma, nodes of ing region and lower limb",Cancer,Cancer
+C8316,"Mantle cell lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8317,"Mantle cell lymphoma, spleen",Cancer,Cancer
+C8318,"Mantle cell lymphoma, lymph nodes of multiple sites",Cancer,Cancer
+C8319,"Mantle cell lymphoma, extranodal and solid organ sites",Cancer,Cancer
+C8330,"Diffuse large B-cell lymphoma, unspecified site",Cancer,Cancer
+C8331,"Diffuse large B-cell lymphoma, nodes of head, face, and neck",Cancer,Cancer
+C8332,"Diffuse large B-cell lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8333,"Diffuse large B-cell lymphoma, intra-abdominal lymph nodes",Cancer,Cancer
+C8334,"Diffuse large B-cell lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8335,"Diffus large B-cell lymph, nodes of ing rgn and lower limb",Cancer,Cancer
+C8336,"Diffuse large B-cell lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8337,"Diffuse large B-cell lymphoma, spleen",Cancer,Cancer
+C8338,"Diffuse large B-cell lymphoma, lymph nodes of multiple sites",Cancer,Cancer
+C8339,"Diffuse large B-cell lymphoma, extrnod and solid organ sites",Cancer,Cancer
+C8350,"Lymphoblastic (diffuse) lymphoma, unspecified site",Cancer,Cancer
+C8351,"Lymphoblastic lymphoma, nodes of head, face, and neck",Cancer,Cancer
+C8352,"Lymphoblastic (diffuse) lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8353,"Lymphoblastic (diffuse) lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8354,"Lymphoblastic lymphoma, nodes of axilla and upper limb",Cancer,Cancer
+C8355,"Lymphoblastic lymphoma, nodes of ing region and lower limb",Cancer,Cancer
+C8356,"Lymphoblastic (diffuse) lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8357,"Lymphoblastic (diffuse) lymphoma, spleen",Cancer,Cancer
+C8358,"Lymphoblastic (diffuse) lymphoma, lymph nodes mult site",Cancer,Cancer
+C8359,"Lymphoblastic lymphoma, extrnod and solid organ sites",Cancer,Cancer
+C8370,"Burkitt lymphoma, unspecified site",Cancer,Cancer
+C8371,"Burkitt lymphoma, lymph nodes of head, face, and neck",Cancer,Cancer
+C8372,"Burkitt lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8373,"Burkitt lymphoma, intra-abdominal lymph nodes",Cancer,Cancer
+C8374,"Burkitt lymphoma, lymph nodes of axilla and upper limb",Cancer,Cancer
+C8375,"Burkitt lymphoma, nodes of inguinal region and lower limb",Cancer,Cancer
+C8376,"Burkitt lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8377,"Burkitt lymphoma, spleen",Cancer,Cancer
+C8378,"Burkitt lymphoma, lymph nodes of multiple sites",Cancer,Cancer
+C8379,"Burkitt lymphoma, extranodal and solid organ sites",Cancer,Cancer
+C8380,"Other non-follicular lymphoma, unspecified site",Cancer,Cancer
+C8381,"Oth non-follic lymphoma, lymph nodes of head, face, and neck",Cancer,Cancer
+C8382,"Other non-follicular lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8383,"Other non-follicular lymphoma, intra-abdominal lymph nodes",Cancer,Cancer
+C8384,"Oth non-follic lymphoma, nodes of axilla and upper limb",Cancer,Cancer
+C8385,"Oth non-follic lymphoma, nodes of ing region and lower limb",Cancer,Cancer
+C8386,"Other non-follicular lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8387,"Other non-follicular lymphoma, spleen",Cancer,Cancer
+C8388,"Other non-follicular lymphoma, lymph nodes of multiple sites",Cancer,Cancer
+C8389,"Oth non-follic lymphoma, extranodal and solid organ sites",Cancer,Cancer
+C8390,"Non-follicular (diffuse) lymphoma, unsp, unspecified site",Cancer,Cancer
+C8391,"Non-follic lymphoma, unsp, nodes of head, face, and neck",Cancer,Cancer
+C8392,"Non-follic (diffuse) lymphoma, unsp, intrathorac lymph nodes",Cancer,Cancer
+C8393,"Non-follic (diffuse) lymphoma, unsp, intra-abd lymph nodes",Cancer,Cancer
+C8394,"Non-follic lymphoma, unsp, nodes of axilla and upper limb",Cancer,Cancer
+C8395,"Non-follic lymph, unsp, nodes of ing region and lower limb",Cancer,Cancer
+C8396,"Non-follic (diffuse) lymphoma, unsp, intrapelvic lymph nodes",Cancer,Cancer
+C8397,"Non-follicular (diffuse) lymphoma, unspecified, spleen",Cancer,Cancer
+C8398,"Non-follic (diffuse) lymphoma, unsp, lymph nodes mult site",Cancer,Cancer
+C8399,"Non-follic lymphoma, unsp, extrnod and solid organ sites",Cancer,Cancer
+C8400,"Mycosis fungoides, unspecified site",Cancer,Cancer
+C8401,"Mycosis fungoides, lymph nodes of head, face, and neck",Cancer,Cancer
+C8402,"Mycosis fungoides, intrathoracic lymph nodes",Cancer,Cancer
+C8403,"Mycosis fungoides, intra-abdominal lymph nodes",Cancer,Cancer
+C8404,"Mycosis fungoides, lymph nodes of axilla and upper limb",Cancer,Cancer
+C8405,"Mycosis fungoides, nodes of inguinal region and lower limb",Cancer,Cancer
+C8406,"Mycosis fungoides, intrapelvic lymph nodes",Cancer,Cancer
+C8407,"Mycosis fungoides, spleen",Cancer,Cancer
+C8408,"Mycosis fungoides, lymph nodes of multiple sites",Cancer,Cancer
+C8409,"Mycosis fungoides, extranodal and solid organ sites",Cancer,Cancer
+C8410,"Sezary disease, unspecified site",Cancer,Cancer
+C8411,"Sezary disease, lymph nodes of head, face, and neck",Cancer,Cancer
+C8412,"Sezary disease, intrathoracic lymph nodes",Cancer,Cancer
+C8413,"Sezary disease, intra-abdominal lymph nodes",Cancer,Cancer
+C8414,"Sezary disease, lymph nodes of axilla and upper limb",Cancer,Cancer
+C8415,"Sezary disease, nodes of inguinal region and lower limb",Cancer,Cancer
+C8416,"Sezary disease, intrapelvic lymph nodes",Cancer,Cancer
+C8417,"Sezary disease, spleen",Cancer,Cancer
+C8418,"Sezary disease, lymph nodes of multiple sites",Cancer,Cancer
+C8419,"Sezary disease, extranodal and solid organ sites",Cancer,Cancer
+C8440,"Peripheral T-cell lymphoma, not classified, unspecified site",Cancer,Cancer
+C8441,"Prph T-cell lymph, not class, nodes of head, face, and neck",Cancer,Cancer
+C8442,"Peripheral T-cell lymphoma, not class, intrathorac nodes",Cancer,Cancer
+C8443,"Peripheral T-cell lymphoma, not classified, intra-abd nodes",Cancer,Cancer
+C8444,"Prph T-cell lymph, not class, nodes of axilla and upper limb",Cancer,Cancer
+C8445,"Prph T-cell lymph, not class, nodes of ing rgn and low limb",Cancer,Cancer
+C8446,"Peripheral T-cell lymphoma, not classified, intrapelv nodes",Cancer,Cancer
+C8447,"Peripheral T-cell lymphoma, not classified, spleen",Cancer,Cancer
+C8448,"Peripheral T-cell lymphoma, not classified, nodes mult site",Cancer,Cancer
+C8449,"Prph T-cell lymph, not class, extrnod and solid organ sites",Cancer,Cancer
+C8460,"Anaplastic large cell lymphoma, ALK-positive, unsp site",Cancer,Cancer
+C8461,"Anaplstc lg cell lymph, ALK-pos, nodes of head, face, and nk",Cancer,Cancer
+C8462,"Anaplastic large cell lymphoma, ALK-pos, intrathorac nodes",Cancer,Cancer
+C8463,"Anaplastic large cell lymphoma, ALK-pos, intra-abd nodes",Cancer,Cancer
+C8464,"Anaplstc lg cell lymph, ALK-pos, nodes of axla and upr limb",Cancer,Cancer
+C8465,"Anaplstc lg cell lymph, ALK-pos, nodes of ing rgn & low lmb",Cancer,Cancer
+C8466,"Anaplastic large cell lymphoma, ALK-pos, intrapelv nodes",Cancer,Cancer
+C8467,"Anaplastic large cell lymphoma, ALK-positive, spleen",Cancer,Cancer
+C8468,"Anaplastic large cell lymphoma, ALK-pos, nodes mult site",Cancer,Cancer
+C8469,"Anaplstc lg cell lymph, ALK-pos, extrnod and solid org sites",Cancer,Cancer
+C8470,"Anaplastic large cell lymphoma, ALK-negative, unsp site",Cancer,Cancer
+C8471,"Anaplstc lg cell lymph, ALK-neg, nodes of head, face, and nk",Cancer,Cancer
+C8472,"Anaplastic large cell lymphoma, ALK-neg, intrathorac nodes",Cancer,Cancer
+C8473,"Anaplastic large cell lymphoma, ALK-neg, intra-abd nodes",Cancer,Cancer
+C8474,"Anaplstc lg cell lymph, ALK-neg, nodes of axla and upr limb",Cancer,Cancer
+C8475,"Anaplstc lg cell lymph, ALK-neg, nodes of ing rgn & low lmb",Cancer,Cancer
+C8476,"Anaplastic large cell lymphoma, ALK-neg, intrapelv nodes",Cancer,Cancer
+C8477,"Anaplastic large cell lymphoma, ALK-negative, spleen",Cancer,Cancer
+C8478,"Anaplastic large cell lymphoma, ALK-neg, nodes mult site",Cancer,Cancer
+C8479,"Anaplstc lg cell lymph, ALK-neg, extrnod and solid org sites",Cancer,Cancer
+C84A0,"Cutaneous T-cell lymphoma, unspecified, unspecified site",Cancer,Cancer
+C84A1,"Cutan T-cell lymphoma, unsp nodes of head, face, and neck",Cancer,Cancer
+C84A2,"Cutaneous T-cell lymphoma, unsp, intrathoracic lymph nodes",Cancer,Cancer
+C84A3,"Cutaneous T-cell lymphoma, unsp, intra-abdominal lymph nodes",Cancer,Cancer
+C84A4,"Cutan T-cell lymphoma, unsp, nodes of axilla and upper limb",Cancer,Cancer
+C84A5,"Cutan T-cell lymph, unsp, nodes of ing region and lower limb",Cancer,Cancer
+C84A6,"Cutaneous T-cell lymphoma, unsp, intrapelvic lymph nodes",Cancer,Cancer
+C84A7,"Cutaneous T-cell lymphoma, unspecified, spleen",Cancer,Cancer
+C84A8,"Cutaneous T-cell lymphoma, unsp, lymph nodes mult site",Cancer,Cancer
+C84A9,"Cutan T-cell lymphoma, unsp, extrnod and solid organ sites",Cancer,Cancer
+C84Z0,"Other mature T/NK-cell lymphomas, unspecified site",Cancer,Cancer
+C84Z1,"Oth mature T/NK-cell lymph, nodes of head, face, and neck",Cancer,Cancer
+C84Z2,"Other mature T/NK-cell lymphomas, intrathoracic lymph nodes",Cancer,Cancer
+C84Z3,"Oth mature T/NK-cell lymphomas, intra-abdominal lymph nodes",Cancer,Cancer
+C84Z4,"Oth mature T/NK-cell lymph, nodes of axilla and upper limb",Cancer,Cancer
+C84Z5,"Oth mature T/NK-cell lymph, nodes of ing rgn and lower limb",Cancer,Cancer
+C84Z6,"Other mature T/NK-cell lymphomas, intrapelvic lymph nodes",Cancer,Cancer
+C84Z7,"Other mature T/NK-cell lymphomas, spleen",Cancer,Cancer
+C84Z8,"Oth mature T/NK-cell lymphomas, lymph nodes mult site",Cancer,Cancer
+C84Z9,"Oth mature T/NK-cell lymph, extrnod and solid organ sites",Cancer,Cancer
+C8490,"Mature T/NK-cell lymphomas, unspecified, unspecified site",Cancer,Cancer
+C8491,"Mature T/NK-cell lymph, unsp, nodes of head, face, and neck",Cancer,Cancer
+C8492,"Mature T/NK-cell lymphomas, unsp, intrathoracic lymph nodes",Cancer,Cancer
+C8493,"Mature T/NK-cell lymphomas, unsp, intra-abd lymph nodes",Cancer,Cancer
+C8494,"Mature T/NK-cell lymph, unsp, nodes of axilla and upper limb",Cancer,Cancer
+C8495,"Mature T/NK-cell lymph, unsp, nodes of ing rgn and low limb",Cancer,Cancer
+C8496,"Mature T/NK-cell lymphomas, unsp, intrapelvic lymph nodes",Cancer,Cancer
+C8497,"Mature T/NK-cell lymphomas, unspecified, spleen",Cancer,Cancer
+C8498,"Mature T/NK-cell lymphomas, unsp, lymph nodes mult site",Cancer,Cancer
+C8499,"Mature T/NK-cell lymph, unsp, extrnod and solid organ sites",Cancer,Cancer
+C8510,"Unspecified B-cell lymphoma, unspecified site",Cancer,Cancer
+C8511,"Unsp B-cell lymphoma, lymph nodes of head, face, and neck",Cancer,Cancer
+C8512,"Unspecified B-cell lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8513,"Unspecified B-cell lymphoma, intra-abdominal lymph nodes",Cancer,Cancer
+C8514,"Unsp B-cell lymphoma, lymph nodes of axilla and upper limb",Cancer,Cancer
+C8515,"Unsp B-cell lymphoma, nodes of ing region and lower limb",Cancer,Cancer
+C8516,"Unspecified B-cell lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8517,"Unspecified B-cell lymphoma, spleen",Cancer,Cancer
+C8518,"Unspecified B-cell lymphoma, lymph nodes of multiple sites",Cancer,Cancer
+C8519,"Unsp B-cell lymphoma, extranodal and solid organ sites",Cancer,Cancer
+C8520,"Mediastinal (thymic) large B-cell lymphoma, unspecified site",Cancer,Cancer
+C8521,"Mediastnl large B-cell lymph, nodes of head, face, and neck",Cancer,Cancer
+C8522,"Mediastnl (thymic) large B-cell lymphoma, intrathorac nodes",Cancer,Cancer
+C8523,"Mediastinal (thymic) large B-cell lymphoma, intra-abd nodes",Cancer,Cancer
+C8524,"Mediastnl large B-cell lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8525,"Mediastnl lg B-cell lymph, nodes of ing rgn and lower limb",Cancer,Cancer
+C8526,"Mediastinal (thymic) large B-cell lymphoma, intrapelv nodes",Cancer,Cancer
+C8527,"Mediastinal (thymic) large B-cell lymphoma, spleen",Cancer,Cancer
+C8528,"Mediastinal (thymic) large B-cell lymphoma, nodes mult site",Cancer,Cancer
+C8529,"Mediastnl large B-cell lymph, extrnod and solid organ sites",Cancer,Cancer
+C8580,"Oth types of non-Hodgkin lymphoma, unspecified site",Cancer,Cancer
+C8581,"Oth types of non-hodg lymph, nodes of head, face, and neck",Cancer,Cancer
+C8582,"Oth types of non-Hodgkin lymphoma, intrathoracic lymph nodes",Cancer,Cancer
+C8583,"Oth types of non-Hodgkin lymphoma, intra-abd lymph nodes",Cancer,Cancer
+C8584,"Oth types of non-hodg lymph, nodes of axilla and upper limb",Cancer,Cancer
+C8585,"Oth types of non-hodg lymph, nodes of ing rgn and lower limb",Cancer,Cancer
+C8586,"Oth types of non-Hodgkin lymphoma, intrapelvic lymph nodes",Cancer,Cancer
+C8587,"Other specified types of non-Hodgkin lymphoma, spleen",Cancer,Cancer
+C8588,"Oth types of non-Hodgkin lymphoma, lymph nodes mult site",Cancer,Cancer
+C8589,"Oth types of non-hodg lymph, extrnod and solid organ sites",Cancer,Cancer
+C8590,"Non-Hodgkin lymphoma, unspecified, unspecified site",Cancer,Cancer
+C8591,"Non-Hodgkin lymphoma, unsp, nodes of head, face, and neck",Cancer,Cancer
+C8592,"Non-Hodgkin lymphoma, unspecified, intrathoracic lymph nodes",Cancer,Cancer
+C8593,"Non-Hodgkin lymphoma, unsp, intra-abdominal lymph nodes",Cancer,Cancer
+C8594,"Non-Hodgkin lymphoma, unsp, nodes of axilla and upper limb",Cancer,Cancer
+C8595,"Non-hodg lymphoma, unsp, nodes of ing region and lower limb",Cancer,Cancer
+C8596,"Non-Hodgkin lymphoma, unspecified, intrapelvic lymph nodes",Cancer,Cancer
+C8597,"Non-Hodgkin lymphoma, unspecified, spleen",Cancer,Cancer
+C8598,"Non-Hodgkin lymphoma, unsp, lymph nodes of multiple sites",Cancer,Cancer
+C8599,"Non-Hodgkin lymphoma, unsp, extranodal and solid organ sites",Cancer,Cancer
+C860,"Extranodal NK/T-cell lymphoma, nasal type",Cancer,Cancer
+C861,Hepatosplenic T-cell lymphoma,Cancer,Cancer
+C862,Enteropathy-type (intestinal) T-cell lymphoma,Cancer,Cancer
+C863,Subcutaneous panniculitis-like T-cell lymphoma,Cancer,Cancer
+C864,Blastic NK-cell lymphoma,Cancer,Cancer
+C865,Angioimmunoblastic T-cell lymphoma,Cancer,Cancer
+C866,Primary cutaneous CD30-positive T-cell proliferations,Cancer,Cancer
+C880,Waldenstrom macroglobulinemia,Cancer,Cancer
+C882,Heavy chain disease,Cancer,Cancer
+C883,Immunoproliferative small intestinal disease,Cancer,Cancer
+C884,Extrnod mrgnl zn B-cell lymph of mucosa-assoc lymphoid tiss,Cancer,Cancer
+C888,Other malignant immunoproliferative diseases,Cancer,Cancer
+C889,"Malignant immunoproliferative disease, unspecified",Cancer,Cancer
+C9000,Multiple myeloma not having achieved remission,Cancer,Cancer
+C9001,Multiple myeloma in remission,Cancer,Cancer
+C9002,Multiple myeloma in relapse,Cancer,Cancer
+C9010,Plasma cell leukemia not having achieved remission,Cancer,Cancer
+C9011,Plasma cell leukemia in remission,Cancer,Cancer
+C9012,Plasma cell leukemia in relapse,Cancer,Cancer
+C9020,Extramedullary plasmacytoma not having achieved remission,Cancer,Cancer
+C9021,Extramedullary plasmacytoma in remission,Cancer,Cancer
+C9022,Extramedullary plasmacytoma in relapse,Cancer,Cancer
+C9030,Solitary plasmacytoma not having achieved remission,Cancer,Cancer
+C9031,Solitary plasmacytoma in remission,Cancer,Cancer
+C9032,Solitary plasmacytoma in relapse,Cancer,Cancer
+C9100,Acute lymphoblastic leukemia not having achieved remission,Cancer,Cancer
+C9101,"Acute lymphoblastic leukemia, in remission",Cancer,Cancer
+C9102,"Acute lymphoblastic leukemia, in relapse",Cancer,Cancer
+C9110,Chronic lymphocytic leuk of B-cell type not achieve remis,Cancer,Cancer
+C9111,Chronic lymphocytic leukemia of B-cell type in remission,Cancer,Cancer
+C9112,Chronic lymphocytic leukemia of B-cell type in relapse,Cancer,Cancer
+C9130,Prolymphocytic leukemia of B-cell type not achieve remission,Cancer,Cancer
+C9131,"Prolymphocytic leukemia of B-cell type, in remission",Cancer,Cancer
+C9132,"Prolymphocytic leukemia of B-cell type, in relapse",Cancer,Cancer
+C9140,Hairy cell leukemia not having achieved remission,Cancer,Cancer
+C9141,"Hairy cell leukemia, in remission",Cancer,Cancer
+C9142,"Hairy cell leukemia, in relapse",Cancer,Cancer
+C9150,Adult T-cell lymph/leuk (HTLV-1-assoc) not achieve remission,Cancer,Cancer
+C9151,"Adult T-cell lymphoma/leukemia (HTLV-1-assoc), in remission",Cancer,Cancer
+C9152,"Adult T-cell lymphoma/leukemia (HTLV-1-assoc), in relapse",Cancer,Cancer
+C9160,Prolymphocytic leukemia of T-cell type not achieve remission,Cancer,Cancer
+C9161,"Prolymphocytic leukemia of T-cell type, in remission",Cancer,Cancer
+C9162,"Prolymphocytic leukemia of T-cell type, in relapse",Cancer,Cancer
+C91A0,Mature B-cell leukemia Burkitt-type not achieve remission,Cancer,Cancer
+C91A1,"Mature B-cell leukemia Burkitt-type, in remission",Cancer,Cancer
+C91A2,"Mature B-cell leukemia Burkitt-type, in relapse",Cancer,Cancer
+C91Z0,Other lymphoid leukemia not having achieved remission,Cancer,Cancer
+C91Z1,"Other lymphoid leukemia, in remission",Cancer,Cancer
+C91Z2,"Other lymphoid leukemia, in relapse",Cancer,Cancer
+C9190,"Lymphoid leukemia, unspecified not having achieved remission",Cancer,Cancer
+C9191,"Lymphoid leukemia, unspecified, in remission",Cancer,Cancer
+C9192,"Lymphoid leukemia, unspecified, in relapse",Cancer,Cancer
+C9200,"Acute myeloblastic leukemia, not having achieved remission",Cancer,Cancer
+C9201,"Acute myeloblastic leukemia, in remission",Cancer,Cancer
+C9202,"Acute myeloblastic leukemia, in relapse",Cancer,Cancer
+C9210,"Chronic myeloid leuk, BCR/ABL-positive, not achieve remis",Cancer,Cancer
+C9211,"Chronic myeloid leukemia, BCR/ABL-positive, in remission",Cancer,Cancer
+C9212,"Chronic myeloid leukemia, BCR/ABL-positive, in relapse",Cancer,Cancer
+C9220,"Atyp chronic myeloid leuk, BCR/ABL-neg, not achieve remis",Cancer,Cancer
+C9221,"Atypical chronic myeloid leukemia, BCR/ABL-neg, in remission",Cancer,Cancer
+C9222,"Atypical chronic myeloid leukemia, BCR/ABL-neg, in relapse",Cancer,Cancer
+C9230,"Myeloid sarcoma, not having achieved remission",Cancer,Cancer
+C9231,"Myeloid sarcoma, in remission",Cancer,Cancer
+C9232,"Myeloid sarcoma, in relapse",Cancer,Cancer
+C9240,"Acute promyelocytic leukemia, not having achieved remission",Cancer,Cancer
+C9241,"Acute promyelocytic leukemia, in remission",Cancer,Cancer
+C9242,"Acute promyelocytic leukemia, in relapse",Cancer,Cancer
+C9250,"Acute myelomonocytic leukemia, not having achieved remission",Cancer,Cancer
+C9251,"Acute myelomonocytic leukemia, in remission",Cancer,Cancer
+C9252,"Acute myelomonocytic leukemia, in relapse",Cancer,Cancer
+C9260,Acute myeloid leukemia w 11q23-abnormality not achieve remis,Cancer,Cancer
+C9261,Acute myeloid leukemia with 11q23-abnormality in remission,Cancer,Cancer
+C9262,Acute myeloid leukemia with 11q23-abnormality in relapse,Cancer,Cancer
+C92A0,"Acute myeloid leuk w multilin dysplasia, not achieve remis",Cancer,Cancer
+C92A1,"Acute myeloid leukemia w multilin dysplasia, in remission",Cancer,Cancer
+C92A2,"Acute myeloid leukemia w multilineage dysplasia, in relapse",Cancer,Cancer
+C92Z0,Other myeloid leukemia not having achieved remission,Cancer,Cancer
+C92Z1,"Other myeloid leukemia, in remission",Cancer,Cancer
+C92Z2,"Other myeloid leukemia, in relapse",Cancer,Cancer
+C9290,"Myeloid leukemia, unspecified, not having achieved remission",Cancer,Cancer
+C9291,"Myeloid leukemia, unspecified in remission",Cancer,Cancer
+C9292,"Myeloid leukemia, unspecified in relapse",Cancer,Cancer
+C9300,"Acute monoblastic/monocytic leukemia, not achieve remission",Cancer,Cancer
+C9301,"Acute monoblastic/monocytic leukemia, in remission",Cancer,Cancer
+C9302,"Acute monoblastic/monocytic leukemia, in relapse",Cancer,Cancer
+C9310,Chronic myelomonocytic leukemia not achieve remission,Cancer,Cancer
+C9311,"Chronic myelomonocytic leukemia, in remission",Cancer,Cancer
+C9312,"Chronic myelomonocytic leukemia, in relapse",Cancer,Cancer
+C9330,"Juvenile myelomonocytic leukemia, not achieve remission",Cancer,Cancer
+C9331,"Juvenile myelomonocytic leukemia, in remission",Cancer,Cancer
+C9332,"Juvenile myelomonocytic leukemia, in relapse",Cancer,Cancer
+C93Z0,"Other monocytic leukemia, not having achieved remission",Cancer,Cancer
+C93Z1,"Other monocytic leukemia, in remission",Cancer,Cancer
+C93Z2,"Other monocytic leukemia, in relapse",Cancer,Cancer
+C9390,"Monocytic leukemia, unsp, not having achieved remission",Cancer,Cancer
+C9391,"Monocytic leukemia, unspecified in remission",Cancer,Cancer
+C9392,"Monocytic leukemia, unspecified in relapse",Cancer,Cancer
+C9400,"Acute erythroid leukemia, not having achieved remission",Cancer,Cancer
+C9401,"Acute erythroid leukemia, in remission",Cancer,Cancer
+C9402,"Acute erythroid leukemia, in relapse",Cancer,Cancer
+C9420,Acute megakaryoblastic leukemia not achieve remission,Cancer,Cancer
+C9421,"Acute megakaryoblastic leukemia, in remission",Cancer,Cancer
+C9422,"Acute megakaryoblastic leukemia, in relapse",Cancer,Cancer
+C9430,Mast cell leukemia not having achieved remission,Cancer,Cancer
+C9431,"Mast cell leukemia, in remission",Cancer,Cancer
+C9432,"Mast cell leukemia, in relapse",Cancer,Cancer
+C9440,Acute panmyelosis w myelofibrosis not achieve remission,Cancer,Cancer
+C9441,"Acute panmyelosis with myelofibrosis, in remission",Cancer,Cancer
+C9442,"Acute panmyelosis with myelofibrosis, in relapse",Cancer,Cancer
+C946,"Myelodysplastic disease, not classified",Cancer,Cancer
+C9480,Other specified leukemias not having achieved remission,Cancer,Cancer
+C9481,"Other specified leukemias, in remission",Cancer,Cancer
+C9482,"Other specified leukemias, in relapse",Cancer,Cancer
+C9500,Acute leukemia of unsp cell type not achieve remission,Cancer,Cancer
+C9501,"Acute leukemia of unspecified cell type, in remission",Cancer,Cancer
+C9502,"Acute leukemia of unspecified cell type, in relapse",Cancer,Cancer
+C9510,Chronic leukemia of unsp cell type not achieve remission,Cancer,Cancer
+C9511,"Chronic leukemia of unspecified cell type, in remission",Cancer,Cancer
+C9512,"Chronic leukemia of unspecified cell type, in relapse",Cancer,Cancer
+C9590,"Leukemia, unspecified not having achieved remission",Cancer,Cancer
+C9591,"Leukemia, unspecified, in remission",Cancer,Cancer
+C9592,"Leukemia, unspecified, in relapse",Cancer,Cancer
+C960,Multifocal and multisystemic Langerhans-cell histiocytosis,Cancer,Cancer
+C9620,"Malignant mast cell neoplasm, unspecified",Cancer,Cancer
+C9621,Aggressive systemic mastocytosis,Cancer,Cancer
+C9622,Mast cell sarcoma,Cancer,Cancer
+C9629,Other malignant mast cell neoplasm,Cancer,Cancer
+C964,Sarcoma of dendritic cells (accessory cells),Cancer,Cancer
+C965,Multifocal and unisystemic Langerhans-cell histiocytosis,Cancer,Cancer
+C966,Unifocal Langerhans-cell histiocytosis,Cancer,Cancer
+C96A,Histiocytic sarcoma,Cancer,Cancer
+C96Z,"Oth malig neoplm of lymphoid, hematpoetc and related tissue",Cancer,Cancer
+C969,"Malig neoplm of lymphoid, hematpoetc and rel tissue, unsp",Cancer,Cancer
+D0000,"Carcinoma in situ of oral cavity, unspecified site",Cancer,Cancer
+D0001,Carcinoma in situ of labial mucosa and vermilion border,Cancer,Cancer
+D0002,Carcinoma in situ of buccal mucosa,Cancer,Cancer
+D0003,Carcinoma in situ of gingiva and edentulous alveolar ridge,Cancer,Cancer
+D0004,Carcinoma in situ of soft palate,Cancer,Cancer
+D0005,Carcinoma in situ of hard palate,Cancer,Cancer
+D0006,Carcinoma in situ of floor of mouth,Cancer,Cancer
+D0007,Carcinoma in situ of tongue,Cancer,Cancer
+D0008,Carcinoma in situ of pharynx,Cancer,Cancer
+D001,Carcinoma in situ of esophagus,Cancer,Cancer
+D002,Carcinoma in situ of stomach,Cancer,Cancer
+D010,Carcinoma in situ of colon,Cancer,Cancer
+D011,Carcinoma in situ of rectosigmoid junction,Cancer,Cancer
+D012,Carcinoma in situ of rectum,Cancer,Cancer
+D013,Carcinoma in situ of anus and anal canal,Cancer,Cancer
+D0140,Carcinoma in situ of unspecified part of intestine,Cancer,Cancer
+D0149,Carcinoma in situ of other parts of intestine,Cancer,Cancer
+D015,"Carcinoma in situ of liver, gallbladder and bile ducts",Cancer,Cancer
+D017,Carcinoma in situ of other specified digestive organs,Cancer,Cancer
+D019,"Carcinoma in situ of digestive organ, unspecified",Cancer,Cancer
+D020,Carcinoma in situ of larynx,Cancer,Cancer
+D021,Carcinoma in situ of trachea,Cancer,Cancer
+D0220,Carcinoma in situ of unspecified bronchus and lung,Cancer,Cancer
+D0221,Carcinoma in situ of right bronchus and lung,Cancer,Cancer
+D0222,Carcinoma in situ of left bronchus and lung,Cancer,Cancer
+D023,Carcinoma in situ of other parts of respiratory system,Cancer,Cancer
+D024,"Carcinoma in situ of respiratory system, unspecified",Cancer,Cancer
+D030,Melanoma in situ of lip,Cancer,Cancer
+D0310,"Melanoma in situ of unspecified eyelid, including canthus",Cancer,Cancer
+D0311,"Melanoma in situ of right eyelid, including canthus",Cancer,Cancer
+D0312,"Melanoma in situ of left eyelid, including canthus",Cancer,Cancer
+D0320,Melanoma in situ of unsp ear and external auricular canal,Cancer,Cancer
+D0321,Melanoma in situ of right ear and external auricular canal,Cancer,Cancer
+D0322,Melanoma in situ of left ear and external auricular canal,Cancer,Cancer
+D0330,Melanoma in situ of unspecified part of face,Cancer,Cancer
+D0339,Melanoma in situ of other parts of face,Cancer,Cancer
+D034,Melanoma in situ of scalp and neck,Cancer,Cancer
+D0351,Melanoma in situ of anal skin,Cancer,Cancer
+D0352,Melanoma in situ of breast (skin) (soft tissue),Cancer,Cancer
+D0359,Melanoma in situ of other part of trunk,Cancer,Cancer
+D0360,"Melanoma in situ of unsp upper limb, including shoulder",Cancer,Cancer
+D0361,"Melanoma in situ of right upper limb, including shoulder",Cancer,Cancer
+D0362,"Melanoma in situ of left upper limb, including shoulder",Cancer,Cancer
+D0370,"Melanoma in situ of unspecified lower limb, including hip",Cancer,Cancer
+D0371,"Melanoma in situ of right lower limb, including hip",Cancer,Cancer
+D0372,"Melanoma in situ of left lower limb, including hip",Cancer,Cancer
+D038,Melanoma in situ of other sites,Cancer,Cancer
+D039,"Melanoma in situ, unspecified",Cancer,Cancer
+D040,Carcinoma in situ of skin of lip,Cancer,Cancer
+D0410,"Carcinoma in situ of skin of unsp eyelid, including canthus",Cancer,Cancer
+D0411,"Carcinoma in situ of skin of right eyelid, including canthus",Cancer,Cancer
+D0412,"Carcinoma in situ of skin of left eyelid, including canthus",Cancer,Cancer
+D0420,Ca in situ skin of unsp ear and external auricular canal,Cancer,Cancer
+D0421,Ca in situ skin of right ear and external auricular canal,Cancer,Cancer
+D0422,Ca in situ skin of left ear and external auricular canal,Cancer,Cancer
+D0430,Carcinoma in situ of skin of unspecified part of face,Cancer,Cancer
+D0439,Carcinoma in situ of skin of other parts of face,Cancer,Cancer
+D044,Carcinoma in situ of skin of scalp and neck,Cancer,Cancer
+D045,Carcinoma in situ of skin of trunk,Cancer,Cancer
+D0460,"Ca in situ skin of unsp upper limb, including shoulder",Cancer,Cancer
+D0461,"Ca in situ skin of right upper limb, including shoulder",Cancer,Cancer
+D0462,"Ca in situ skin of left upper limb, including shoulder",Cancer,Cancer
+D0470,"Carcinoma in situ of skin of unsp lower limb, including hip",Cancer,Cancer
+D0471,"Carcinoma in situ of skin of right lower limb, including hip",Cancer,Cancer
+D0472,"Carcinoma in situ of skin of left lower limb, including hip",Cancer,Cancer
+D048,Carcinoma in situ of skin of other sites,Cancer,Cancer
+D049,"Carcinoma in situ of skin, unspecified",Cancer,Cancer
+D0500,Lobular carcinoma in situ of unspecified breast,Cancer,Cancer
+D0501,Lobular carcinoma in situ of right breast,Cancer,Cancer
+D0502,Lobular carcinoma in situ of left breast,Cancer,Cancer
+D0510,Intraductal carcinoma in situ of unspecified breast,Cancer,Cancer
+D0511,Intraductal carcinoma in situ of right breast,Cancer,Cancer
+D0512,Intraductal carcinoma in situ of left breast,Cancer,Cancer
+D0580,Oth type of carcinoma in situ of unspecified breast,Cancer,Cancer
+D0581,Other specified type of carcinoma in situ of right breast,Cancer,Cancer
+D0582,Other specified type of carcinoma in situ of left breast,Cancer,Cancer
+D0590,Unspecified type of carcinoma in situ of unspecified breast,Cancer,Cancer
+D0591,Unspecified type of carcinoma in situ of right breast,Cancer,Cancer
+D0592,Unspecified type of carcinoma in situ of left breast,Cancer,Cancer
+D060,Carcinoma in situ of endocervix,Cancer,Cancer
+D061,Carcinoma in situ of exocervix,Cancer,Cancer
+D067,Carcinoma in situ of other parts of cervix,Cancer,Cancer
+D069,"Carcinoma in situ of cervix, unspecified",Cancer,Cancer
+D070,Carcinoma in situ of endometrium,Cancer,Cancer
+D071,Carcinoma in situ of vulva,Cancer,Cancer
+D072,Carcinoma in situ of vagina,Cancer,Cancer
+D0730,Carcinoma in situ of unspecified female genital organs,Cancer,Cancer
+D0739,Carcinoma in situ of other female genital organs,Cancer,Cancer
+D074,Carcinoma in situ of penis,Cancer,Cancer
+D075,Carcinoma in situ of prostate,Cancer,Cancer
+D0760,Carcinoma in situ of unspecified male genital organs,Cancer,Cancer
+D0761,Carcinoma in situ of scrotum,Cancer,Cancer
+D0769,Carcinoma in situ of other male genital organs,Cancer,Cancer
+D090,Carcinoma in situ of bladder,Cancer,Cancer
+D0910,Carcinoma in situ of unspecified urinary organ,Cancer,Cancer
+D0919,Carcinoma in situ of other urinary organs,Cancer,Cancer
+D0920,Carcinoma in situ of unspecified eye,Cancer,Cancer
+D0921,Carcinoma in situ of right eye,Cancer,Cancer
+D0922,Carcinoma in situ of left eye,Cancer,Cancer
+D093,Carcinoma in situ of thyroid and other endocrine glands,Cancer,Cancer
+D098,Carcinoma in situ of other specified sites,Cancer,Cancer
+D099,"Carcinoma in situ, unspecified",Cancer,Cancer
+D100,Benign neoplasm of lip,Cancer,Cancer
+D101,Benign neoplasm of tongue,Cancer,Cancer
+D102,Benign neoplasm of floor of mouth,Cancer,Cancer
+D1030,Benign neoplasm of unspecified part of mouth,Cancer,Cancer
+D1039,Benign neoplasm of other parts of mouth,Cancer,Cancer
+D104,Benign neoplasm of tonsil,Cancer,Cancer
+D105,Benign neoplasm of other parts of oropharynx,Cancer,Cancer
+D106,Benign neoplasm of nasopharynx,Cancer,Cancer
+D107,Benign neoplasm of hypopharynx,Cancer,Cancer
+D109,"Benign neoplasm of pharynx, unspecified",Cancer,Cancer
+D110,Benign neoplasm of parotid gland,Cancer,Cancer
+D117,Benign neoplasm of other major salivary glands,Cancer,Cancer
+D119,"Benign neoplasm of major salivary gland, unspecified",Cancer,Cancer
+D120,Benign neoplasm of cecum,Cancer,Cancer
+D121,Benign neoplasm of appendix,Cancer,Cancer
+D122,Benign neoplasm of ascending colon,Cancer,Cancer
+D123,Benign neoplasm of transverse colon,Cancer,Cancer
+D124,Benign neoplasm of descending colon,Cancer,Cancer
+D125,Benign neoplasm of sigmoid colon,Cancer,Cancer
+D126,"Benign neoplasm of colon, unspecified",Cancer,Cancer
+D127,Benign neoplasm of rectosigmoid junction,Cancer,Cancer
+D128,Benign neoplasm of rectum,Cancer,Cancer
+D129,Benign neoplasm of anus and anal canal,Cancer,Cancer
+D130,Benign neoplasm of esophagus,Cancer,Cancer
+D131,Benign neoplasm of stomach,Cancer,Cancer
+D132,Benign neoplasm of duodenum,Cancer,Cancer
+D1330,Benign neoplasm of unspecified part of small intestine,Cancer,Cancer
+D1339,Benign neoplasm of other parts of small intestine,Cancer,Cancer
+D134,Benign neoplasm of liver,Cancer,Cancer
+D135,Benign neoplasm of extrahepatic bile ducts,Cancer,Cancer
+D136,Benign neoplasm of pancreas,Cancer,Cancer
+D137,Benign neoplasm of endocrine pancreas,Cancer,Cancer
+D139,Benign neoplasm of ill-defined sites within the dgstv sys,Cancer,Cancer
+D140,"Benign neoplasm of mid ear, nasl cav and accessory sinuses",Cancer,Cancer
+D141,Benign neoplasm of larynx,Cancer,Cancer
+D142,Benign neoplasm of trachea,Cancer,Cancer
+D1430,Benign neoplasm of unspecified bronchus and lung,Cancer,Cancer
+D1431,Benign neoplasm of right bronchus and lung,Cancer,Cancer
+D1432,Benign neoplasm of left bronchus and lung,Cancer,Cancer
+D144,"Benign neoplasm of respiratory system, unspecified",Cancer,Cancer
+D150,Benign neoplasm of thymus,Cancer,Cancer
+D151,Benign neoplasm of heart,Cancer,Cancer
+D152,Benign neoplasm of mediastinum,Cancer,Cancer
+D157,Benign neoplasm of other specified intrathoracic organs,Cancer,Cancer
+D159,"Benign neoplasm of intrathoracic organ, unspecified",Cancer,Cancer
+D1600,Benign neoplasm of scapula and long bones of unsp upper limb,Cancer,Cancer
+D1601,Benign neoplm of scapula and long bones of right upper limb,Cancer,Cancer
+D1602,Benign neoplasm of scapula and long bones of left upper limb,Cancer,Cancer
+D1610,Benign neoplasm of short bones of unspecified upper limb,Cancer,Cancer
+D1611,Benign neoplasm of short bones of right upper limb,Cancer,Cancer
+D1612,Benign neoplasm of short bones of left upper limb,Cancer,Cancer
+D1620,Benign neoplasm of long bones of unspecified lower limb,Cancer,Cancer
+D1621,Benign neoplasm of long bones of right lower limb,Cancer,Cancer
+D1622,Benign neoplasm of long bones of left lower limb,Cancer,Cancer
+D1630,Benign neoplasm of short bones of unspecified lower limb,Cancer,Cancer
+D1631,Benign neoplasm of short bones of right lower limb,Cancer,Cancer
+D1632,Benign neoplasm of short bones of left lower limb,Cancer,Cancer
+D164,Benign neoplasm of bones of skull and face,Cancer,Cancer
+D165,Benign neoplasm of lower jaw bone,Cancer,Cancer
+D166,Benign neoplasm of vertebral column,Cancer,Cancer
+D167,"Benign neoplasm of ribs, sternum and clavicle",Cancer,Cancer
+D168,"Benign neoplasm of pelvic bones, sacrum and coccyx",Cancer,Cancer
+D169,"Benign neoplasm of bone and articular cartilage, unspecified",Cancer,Cancer
+D170,"Ben lipomatous neoplm of skin, subcu of head, face and neck",Cancer,Cancer
+D171,"Benign lipomatous neoplasm of skin, subcu of trunk",Cancer,Cancer
+D1720,"Benign lipomatous neoplasm of skin, subcu of unsp limb",Cancer,Cancer
+D1721,"Benign lipomatous neoplasm of skin, subcu of right arm",Cancer,Cancer
+D1722,"Benign lipomatous neoplasm of skin, subcu of left arm",Cancer,Cancer
+D1723,"Benign lipomatous neoplasm of skin, subcu of right leg",Cancer,Cancer
+D1724,"Benign lipomatous neoplasm of skin, subcu of left leg",Cancer,Cancer
+D1730,"Benign lipomatous neoplasm of skin, subcu of unsp sites",Cancer,Cancer
+D1739,"Benign lipomatous neoplasm of skin, subcu of sites",Cancer,Cancer
+D174,Benign lipomatous neoplasm of intrathoracic organs,Cancer,Cancer
+D175,Benign lipomatous neoplasm of intra-abdominal organs,Cancer,Cancer
+D176,Benign lipomatous neoplasm of spermatic cord,Cancer,Cancer
+D1771,Benign lipomatous neoplasm of kidney,Cancer,Cancer
+D1772,Benign lipomatous neoplasm of other genitourinary organ,Cancer,Cancer
+D1779,Benign lipomatous neoplasm of other sites,Cancer,Cancer
+D179,"Benign lipomatous neoplasm, unspecified",Cancer,Cancer
+D1800,Hemangioma unspecified site,Cancer,Cancer
+D1801,Hemangioma of skin and subcutaneous tissue,Cancer,Cancer
+D1802,Hemangioma of intracranial structures,Cancer,Cancer
+D1803,Hemangioma of intra-abdominal structures,Cancer,Cancer
+D1809,Hemangioma of other sites,Cancer,Cancer
+D181,"Lymphangioma, any site",Cancer,Cancer
+D190,Benign neoplasm of mesothelial tissue of pleura,Cancer,Cancer
+D191,Benign neoplasm of mesothelial tissue of peritoneum,Cancer,Cancer
+D197,Benign neoplasm of mesothelial tissue of other sites,Cancer,Cancer
+D199,"Benign neoplasm of mesothelial tissue, unspecified",Cancer,Cancer
+D200,Benign neoplasm of soft tissue of retroperitoneum,Cancer,Cancer
+D201,Benign neoplasm of soft tissue of peritoneum,Cancer,Cancer
+D210,"Benign neoplasm of connctv/soft tiss of head, face and neck",Cancer,Cancer
+D2110,"Ben neoplm of connctv/soft tiss of unsp upr limb, inc shldr",Cancer,Cancer
+D2111,"Ben neoplm of connctv/soft tiss of r upper limb, inc shldr",Cancer,Cancer
+D2112,"Ben neoplm of connctv/soft tiss of left upr limb, inc shldr",Cancer,Cancer
+D2120,"Ben neoplm of connctv/soft tiss of unsp lower limb, inc hip",Cancer,Cancer
+D2121,"Ben neoplm of connctv/soft tiss of right lower limb, inc hip",Cancer,Cancer
+D2122,"Ben neoplm of connctv/soft tiss of left lower limb, inc hip",Cancer,Cancer
+D213,Benign neoplasm of connective and oth soft tissue of thorax,Cancer,Cancer
+D214,Benign neoplasm of connective and oth soft tissue of abdomen,Cancer,Cancer
+D215,Benign neoplasm of connective and oth soft tissue of pelvis,Cancer,Cancer
+D216,"Benign neoplasm of connctv/soft tiss of trunk, unsp",Cancer,Cancer
+D219,"Benign neoplasm of connective and other soft tissue, unsp",Cancer,Cancer
+D220,Melanocytic nevi of lip,Cancer,Cancer
+D2210,"Melanocytic nevi of unspecified eyelid, including canthus",Cancer,Cancer
+D2211,"Melanocytic nevi of right eyelid, including canthus",Cancer,Cancer
+D2212,"Melanocytic nevi of left eyelid, including canthus",Cancer,Cancer
+D2220,Melanocytic nevi of unsp ear and external auricular canal,Cancer,Cancer
+D2221,Melanocytic nevi of right ear and external auricular canal,Cancer,Cancer
+D2222,Melanocytic nevi of left ear and external auricular canal,Cancer,Cancer
+D2230,Melanocytic nevi of unspecified part of face,Cancer,Cancer
+D2239,Melanocytic nevi of other parts of face,Cancer,Cancer
+D224,Melanocytic nevi of scalp and neck,Cancer,Cancer
+D225,Melanocytic nevi of trunk,Cancer,Cancer
+D2260,"Melanocytic nevi of unsp upper limb, including shoulder",Cancer,Cancer
+D2261,"Melanocytic nevi of right upper limb, including shoulder",Cancer,Cancer
+D2262,"Melanocytic nevi of left upper limb, including shoulder",Cancer,Cancer
+D2270,"Melanocytic nevi of unspecified lower limb, including hip",Cancer,Cancer
+D2271,"Melanocytic nevi of right lower limb, including hip",Cancer,Cancer
+D2272,"Melanocytic nevi of left lower limb, including hip",Cancer,Cancer
+D229,"Melanocytic nevi, unspecified",Cancer,Cancer
+D230,Other benign neoplasm of skin of lip,Cancer,Cancer
+D2310,"Oth benign neoplasm skin/ unsp eyelid, including canthus",Cancer,Cancer
+D2311,"Oth benign neoplasm skin/ right eyelid, including canthus",Cancer,Cancer
+D2312,"Oth benign neoplasm skin/ left eyelid, including canthus",Cancer,Cancer
+D2320,Oth benign neoplasm skin/ unsp ear and external auric canal,Cancer,Cancer
+D2321,Oth benign neoplasm skin/ right ear and external auric canal,Cancer,Cancer
+D2322,Oth benign neoplasm skin/ left ear and external auric canal,Cancer,Cancer
+D2330,Other benign neoplasm of skin of unspecified part of face,Cancer,Cancer
+D2339,Other benign neoplasm of skin of other parts of face,Cancer,Cancer
+D234,Other benign neoplasm of skin of scalp and neck,Cancer,Cancer
+D235,Other benign neoplasm of skin of trunk,Cancer,Cancer
+D2360,"Oth benign neoplasm skin/ unsp upper limb, inc shoulder",Cancer,Cancer
+D2361,"Oth benign neoplasm skin/ right upper limb, inc shoulder",Cancer,Cancer
+D2362,"Oth benign neoplasm skin/ left upper limb, inc shoulder",Cancer,Cancer
+D2370,"Oth benign neoplasm skin/ unsp lower limb, including hip",Cancer,Cancer
+D2371,"Oth benign neoplasm skin/ right lower limb, including hip",Cancer,Cancer
+D2372,"Oth benign neoplasm skin/ left lower limb, including hip",Cancer,Cancer
+D239,"Other benign neoplasm of skin, unspecified",Cancer,Cancer
+D241,Benign neoplasm of right breast,Cancer,Cancer
+D242,Benign neoplasm of left breast,Cancer,Cancer
+D249,Benign neoplasm of unspecified breast,Cancer,Cancer
+D250,Submucous leiomyoma of uterus,Cancer,Cancer
+D251,Intramural leiomyoma of uterus,Cancer,Cancer
+D252,Subserosal leiomyoma of uterus,Cancer,Cancer
+D259,"Leiomyoma of uterus, unspecified",Cancer,Cancer
+D260,Other benign neoplasm of cervix uteri,Cancer,Cancer
+D261,Other benign neoplasm of corpus uteri,Cancer,Cancer
+D267,Other benign neoplasm of other parts of uterus,Cancer,Cancer
+D269,"Other benign neoplasm of uterus, unspecified",Cancer,Cancer
+D270,Benign neoplasm of right ovary,Cancer,Cancer
+D271,Benign neoplasm of left ovary,Cancer,Cancer
+D279,Benign neoplasm of unspecified ovary,Cancer,Cancer
+D280,Benign neoplasm of vulva,Cancer,Cancer
+D281,Benign neoplasm of vagina,Cancer,Cancer
+D282,Benign neoplasm of uterine tubes and ligaments,Cancer,Cancer
+D287,Benign neoplasm of other specified female genital organs,Cancer,Cancer
+D289,"Benign neoplasm of female genital organ, unspecified",Cancer,Cancer
+D290,Benign neoplasm of penis,Cancer,Cancer
+D291,Benign neoplasm of prostate,Cancer,Cancer
+D2920,Benign neoplasm of unspecified testis,Cancer,Cancer
+D2921,Benign neoplasm of right testis,Cancer,Cancer
+D2922,Benign neoplasm of left testis,Cancer,Cancer
+D2930,Benign neoplasm of unspecified epididymis,Cancer,Cancer
+D2931,Benign neoplasm of right epididymis,Cancer,Cancer
+D2932,Benign neoplasm of left epididymis,Cancer,Cancer
+D294,Benign neoplasm of scrotum,Cancer,Cancer
+D298,Benign neoplasm of other specified male genital organs,Cancer,Cancer
+D299,"Benign neoplasm of male genital organ, unspecified",Cancer,Cancer
+D3000,Benign neoplasm of unspecified kidney,Cancer,Cancer
+D3001,Benign neoplasm of right kidney,Cancer,Cancer
+D3002,Benign neoplasm of left kidney,Cancer,Cancer
+D3010,Benign neoplasm of unspecified renal pelvis,Cancer,Cancer
+D3011,Benign neoplasm of right renal pelvis,Cancer,Cancer
+D3012,Benign neoplasm of left renal pelvis,Cancer,Cancer
+D3020,Benign neoplasm of unspecified ureter,Cancer,Cancer
+D3021,Benign neoplasm of right ureter,Cancer,Cancer
+D3022,Benign neoplasm of left ureter,Cancer,Cancer
+D303,Benign neoplasm of bladder,Cancer,Cancer
+D304,Benign neoplasm of urethra,Cancer,Cancer
+D308,Benign neoplasm of other specified urinary organs,Cancer,Cancer
+D309,"Benign neoplasm of urinary organ, unspecified",Cancer,Cancer
+D3100,Benign neoplasm of unspecified conjunctiva,Cancer,Cancer
+D3101,Benign neoplasm of right conjunctiva,Cancer,Cancer
+D3102,Benign neoplasm of left conjunctiva,Cancer,Cancer
+D3110,Benign neoplasm of unspecified cornea,Cancer,Cancer
+D3111,Benign neoplasm of right cornea,Cancer,Cancer
+D3112,Benign neoplasm of left cornea,Cancer,Cancer
+D3120,Benign neoplasm of unspecified retina,Cancer,Cancer
+D3121,Benign neoplasm of right retina,Cancer,Cancer
+D3122,Benign neoplasm of left retina,Cancer,Cancer
+D3130,Benign neoplasm of unspecified choroid,Cancer,Cancer
+D3131,Benign neoplasm of right choroid,Cancer,Cancer
+D3132,Benign neoplasm of left choroid,Cancer,Cancer
+D3140,Benign neoplasm of unspecified ciliary body,Cancer,Cancer
+D3141,Benign neoplasm of right ciliary body,Cancer,Cancer
+D3142,Benign neoplasm of left ciliary body,Cancer,Cancer
+D3150,Benign neoplasm of unspecified lacrimal gland and duct,Cancer,Cancer
+D3151,Benign neoplasm of right lacrimal gland and duct,Cancer,Cancer
+D3152,Benign neoplasm of left lacrimal gland and duct,Cancer,Cancer
+D3160,Benign neoplasm of unspecified site of unspecified orbit,Cancer,Cancer
+D3161,Benign neoplasm of unspecified site of right orbit,Cancer,Cancer
+D3162,Benign neoplasm of unspecified site of left orbit,Cancer,Cancer
+D3190,Benign neoplasm of unspecified part of unspecified eye,Cancer,Cancer
+D3191,Benign neoplasm of unspecified part of right eye,Cancer,Cancer
+D3192,Benign neoplasm of unspecified part of left eye,Cancer,Cancer
+D320,Benign neoplasm of cerebral meninges,Cancer,Cancer
+D321,Benign neoplasm of spinal meninges,Cancer,Cancer
+D329,"Benign neoplasm of meninges, unspecified",Cancer,Cancer
+D330,"Benign neoplasm of brain, supratentorial",Cancer,Cancer
+D331,"Benign neoplasm of brain, infratentorial",Cancer,Cancer
+D332,"Benign neoplasm of brain, unspecified",Cancer,Cancer
+D333,Benign neoplasm of cranial nerves,Cancer,Cancer
+D334,Benign neoplasm of spinal cord,Cancer,Cancer
+D337,Benign neoplasm of oth parts of central nervous system,Cancer,Cancer
+D339,"Benign neoplasm of central nervous system, unspecified",Cancer,Cancer
+D34,Benign neoplasm of thyroid gland,Cancer,Cancer
+D3500,Benign neoplasm of unspecified adrenal gland,Cancer,Cancer
+D3501,Benign neoplasm of right adrenal gland,Cancer,Cancer
+D3502,Benign neoplasm of left adrenal gland,Cancer,Cancer
+D351,Benign neoplasm of parathyroid gland,Cancer,Cancer
+D352,Benign neoplasm of pituitary gland,Cancer,Cancer
+D353,Benign neoplasm of craniopharyngeal duct,Cancer,Cancer
+D354,Benign neoplasm of pineal gland,Cancer,Cancer
+D355,Benign neoplasm of carotid body,Cancer,Cancer
+D356,Benign neoplasm of aortic body and other paraganglia,Cancer,Cancer
+D357,Benign neoplasm of other specified endocrine glands,Cancer,Cancer
+D359,"Benign neoplasm of endocrine gland, unspecified",Cancer,Cancer
+D360,Benign neoplasm of lymph nodes,Cancer,Cancer
+D3610,"Benign neoplasm of prph nerves and autonm nervous sys, unsp",Cancer,Cancer
+D3611,Ben neoplm of prph nerves and autonm nrv sys of face/hed/nk,Cancer,Cancer
+D3612,"Ben neoplm of prph nrv & autonm nrv sys, upr lmb, inc shldr",Cancer,Cancer
+D3613,"Ben neoplm of prph nrv & autonm nrv sys of low lmb, inc hip",Cancer,Cancer
+D3614,Benign neoplm of prph nerves and autonm nrv sys of thorax,Cancer,Cancer
+D3615,Benign neoplm of prph nerves and autonm nervous sys of abd,Cancer,Cancer
+D3616,Benign neoplm of prph nerves and autonm nrv sys of pelvis,Cancer,Cancer
+D3617,"Ben neoplm of prph nerves and autonm nrv sys of trunk, unsp",Cancer,Cancer
+D367,Benign neoplasm of other specified sites,Cancer,Cancer
+D369,"Benign neoplasm, unspecified site",Cancer,Cancer
+D3A00,Benign carcinoid tumor of unspecified site,Cancer,Cancer
+D3A010,Benign carcinoid tumor of the duodenum,Cancer,Cancer
+D3A011,Benign carcinoid tumor of the jejunum,Cancer,Cancer
+D3A012,Benign carcinoid tumor of the ileum,Cancer,Cancer
+D3A019,"Benign carcinoid tumor of the small intestine, unsp portion",Cancer,Cancer
+D3A020,Benign carcinoid tumor of the appendix,Cancer,Cancer
+D3A021,Benign carcinoid tumor of the cecum,Cancer,Cancer
+D3A022,Benign carcinoid tumor of the ascending colon,Cancer,Cancer
+D3A023,Benign carcinoid tumor of the transverse colon,Cancer,Cancer
+D3A024,Benign carcinoid tumor of the descending colon,Cancer,Cancer
+D3A025,Benign carcinoid tumor of the sigmoid colon,Cancer,Cancer
+D3A026,Benign carcinoid tumor of the rectum,Cancer,Cancer
+D3A029,"Benign carcinoid tumor of the large intestine, unsp portion",Cancer,Cancer
+D3A090,Benign carcinoid tumor of the bronchus and lung,Cancer,Cancer
+D3A091,Benign carcinoid tumor of the thymus,Cancer,Cancer
+D3A092,Benign carcinoid tumor of the stomach,Cancer,Cancer
+D3A093,Benign carcinoid tumor of the kidney,Cancer,Cancer
+D3A094,"Benign carcinoid tumor of the foregut, unspecified",Cancer,Cancer
+D3A095,"Benign carcinoid tumor of the midgut, unspecified",Cancer,Cancer
+D3A096,"Benign carcinoid tumor of the hindgut, unspecified",Cancer,Cancer
+D3A098,Benign carcinoid tumors of other sites,Cancer,Cancer
+D3A8,Other benign neuroendocrine tumors,Cancer,Cancer
+D3701,Neoplasm of uncertain behavior of lip,Cancer,Cancer
+D3702,Neoplasm of uncertain behavior of tongue,Cancer,Cancer
+D37030,Neoplasm of uncertain behavior of the parotid salivary gland,Cancer,Cancer
+D37031,Neoplasm of uncrt behavior of the sublingual salivary gland,Cancer,Cancer
+D37032,Neoplasm of uncrt behav of the submandibular salivary gland,Cancer,Cancer
+D37039,"Neoplasm of uncrt behavior of the major salivary gland, unsp",Cancer,Cancer
+D3704,Neoplasm of uncertain behavior of the minor salivary glands,Cancer,Cancer
+D3705,Neoplasm of uncertain behavior of pharynx,Cancer,Cancer
+D3709,Neoplasm of uncertain behavior of sites of the oral cavity,Cancer,Cancer
+D371,Neoplasm of uncertain behavior of stomach,Cancer,Cancer
+D372,Neoplasm of uncertain behavior of small intestine,Cancer,Cancer
+D373,Neoplasm of uncertain behavior of appendix,Cancer,Cancer
+D374,Neoplasm of uncertain behavior of colon,Cancer,Cancer
+D375,Neoplasm of uncertain behavior of rectum,Cancer,Cancer
+D376,"Neoplasm of uncertain behavior of liver, GB & bile duct",Cancer,Cancer
+D378,Neoplasm of uncertain behavior of oth digestive organs,Cancer,Cancer
+D379,"Neoplasm of uncertain behavior of digestive organ, unsp",Cancer,Cancer
+D380,Neoplasm of uncertain behavior of larynx,Cancer,Cancer
+D381,"Neoplasm of uncertain behavior of trachea, bronchus and lung",Cancer,Cancer
+D382,Neoplasm of uncertain behavior of pleura,Cancer,Cancer
+D383,Neoplasm of uncertain behavior of mediastinum,Cancer,Cancer
+D384,Neoplasm of uncertain behavior of thymus,Cancer,Cancer
+D385,Neoplasm of uncertain behavior of other respiratory organs,Cancer,Cancer
+D386,"Neoplasm of uncertain behavior of respiratory organ, unsp",Cancer,Cancer
+D390,Neoplasm of uncertain behavior of uterus,Cancer,Cancer
+D3910,Neoplasm of uncertain behavior of unspecified ovary,Cancer,Cancer
+D3911,Neoplasm of uncertain behavior of right ovary,Cancer,Cancer
+D3912,Neoplasm of uncertain behavior of left ovary,Cancer,Cancer
+D392,Neoplasm of uncertain behavior of placenta,Cancer,Cancer
+D398,Neoplasm of uncertain behavior of oth female genital organs,Cancer,Cancer
+D399,"Neoplasm of uncertain behavior of female genital organ, unsp",Cancer,Cancer
+D400,Neoplasm of uncertain behavior of prostate,Cancer,Cancer
+D4010,Neoplasm of uncertain behavior of unspecified testis,Cancer,Cancer
+D4011,Neoplasm of uncertain behavior of right testis,Cancer,Cancer
+D4012,Neoplasm of uncertain behavior of left testis,Cancer,Cancer
+D408,Neoplasm of uncertain behavior of oth male genital organs,Cancer,Cancer
+D409,"Neoplasm of uncertain behavior of male genital organ, unsp",Cancer,Cancer
+D4100,Neoplasm of uncertain behavior of unspecified kidney,Cancer,Cancer
+D4101,Neoplasm of uncertain behavior of right kidney,Cancer,Cancer
+D4102,Neoplasm of uncertain behavior of left kidney,Cancer,Cancer
+D4110,Neoplasm of uncertain behavior of unspecified renal pelvis,Cancer,Cancer
+D4111,Neoplasm of uncertain behavior of right renal pelvis,Cancer,Cancer
+D4112,Neoplasm of uncertain behavior of left renal pelvis,Cancer,Cancer
+D4120,Neoplasm of uncertain behavior of unspecified ureter,Cancer,Cancer
+D4121,Neoplasm of uncertain behavior of right ureter,Cancer,Cancer
+D4122,Neoplasm of uncertain behavior of left ureter,Cancer,Cancer
+D413,Neoplasm of uncertain behavior of urethra,Cancer,Cancer
+D414,Neoplasm of uncertain behavior of bladder,Cancer,Cancer
+D418,Neoplasm of uncertain behavior of oth urinary organs,Cancer,Cancer
+D419,Neoplasm of uncertain behavior of unspecified urinary organ,Cancer,Cancer
+D420,Neoplasm of uncertain behavior of cerebral meninges,Cancer,Cancer
+D421,Neoplasm of uncertain behavior of spinal meninges,Cancer,Cancer
+D429,"Neoplasm of uncertain behavior of meninges, unspecified",Cancer,Cancer
+D430,"Neoplasm of uncertain behavior of brain, supratentorial",Cancer,Cancer
+D431,"Neoplasm of uncertain behavior of brain, infratentorial",Cancer,Cancer
+D432,"Neoplasm of uncertain behavior of brain, unspecified",Cancer,Cancer
+D433,Neoplasm of uncertain behavior of cranial nerves,Cancer,Cancer
+D434,Neoplasm of uncertain behavior of spinal cord,Cancer,Cancer
+D438,Neoplasm of uncertain behavior of prt central nervous system,Cancer,Cancer
+D439,"Neoplasm of uncertain behavior of cnsl, unsp",Cancer,Cancer
+D440,Neoplasm of uncertain behavior of thyroid gland,Cancer,Cancer
+D4410,Neoplasm of uncertain behavior of unspecified adrenal gland,Cancer,Cancer
+D4411,Neoplasm of uncertain behavior of right adrenal gland,Cancer,Cancer
+D4412,Neoplasm of uncertain behavior of left adrenal gland,Cancer,Cancer
+D442,Neoplasm of uncertain behavior of parathyroid gland,Cancer,Cancer
+D443,Neoplasm of uncertain behavior of pituitary gland,Cancer,Cancer
+D444,Neoplasm of uncertain behavior of craniopharyngeal duct,Cancer,Cancer
+D445,Neoplasm of uncertain behavior of pineal gland,Cancer,Cancer
+D446,Neoplasm of uncertain behavior of carotid body,Cancer,Cancer
+D447,Neoplasm of uncrt behav of aortic body and oth paraganglia,Cancer,Cancer
+D449,Neoplasm of uncertain behavior of unsp endocrine gland,Cancer,Cancer
+D45,Polycythemia vera,Cancer,Cancer
+D460,"Refractory anemia without ring sideroblasts, so stated",Cancer,Cancer
+D461,Refractory anemia with ring sideroblasts,Cancer,Cancer
+D4620,"Refractory anemia with excess of blasts, unspecified",Cancer,Cancer
+D4621,Refractory anemia with excess of blasts 1,Cancer,Cancer
+D4622,Refractory anemia with excess of blasts 2,Cancer,Cancer
+D46A,Refractory cytopenia with multilineage dysplasia,Cancer,Cancer
+D46B,Refract cytopenia w multilin dysplasia and ring sideroblasts,Cancer,Cancer
+D46C,Myelodysplastic syndrome w isolated del(5q) chromsoml abnlt,Cancer,Cancer
+D464,"Refractory anemia, unspecified",Cancer,Cancer
+D46Z,Other myelodysplastic syndromes,Cancer,Cancer
+D469,"Myelodysplastic syndrome, unspecified",Cancer,Cancer
+D4701,Cutaneous mastocytosis,Cancer,Cancer
+D4702,Systemic mastocytosis,Cancer,Cancer
+D4709,Other mast cell neoplasms of uncertain behavior,Cancer,Cancer
+D471,Chronic myeloproliferative disease,Cancer,Cancer
+D472,Monoclonal gammopathy,Cancer,Cancer
+D473,Essential (hemorrhagic) thrombocythemia,Cancer,Cancer
+D474,Osteomyelofibrosis,Cancer,Cancer
+D47Z1,Post-transplant lymphoproliferative disorder (PTLD),Cancer,Cancer
+D47Z2,Castleman disease,Cancer,Cancer
+D47Z9,"Oth neoplm of uncrt behav of lymphoid, hematpoetc & rel tiss",Cancer,Cancer
+D479,"Neoplm of uncrt behav of lymphoid,hematpoetc & rel tiss,unsp",Cancer,Cancer
+D480,Neoplasm of uncertain behavior of bone/artic cartl,Cancer,Cancer
+D481,Neoplasm of uncertain behavior of connctv/soft tiss,Cancer,Cancer
+D482,Neoplm of uncrt behav of prph nerves and autonm nervous sys,Cancer,Cancer
+D483,Neoplasm of uncertain behavior of retroperitoneum,Cancer,Cancer
+D484,Neoplasm of uncertain behavior of peritoneum,Cancer,Cancer
+D485,Neoplasm of uncertain behavior of skin,Cancer,Cancer
+D4860,Neoplasm of uncertain behavior of unspecified breast,Cancer,Cancer
+D4861,Neoplasm of uncertain behavior of right breast,Cancer,Cancer
+D4862,Neoplasm of uncertain behavior of left breast,Cancer,Cancer
+D487,Neoplasm of uncertain behavior of other specified sites,Cancer,Cancer
+D489,"Neoplasm of uncertain behavior, unspecified",Cancer,Cancer
+D490,Neoplasm of unspecified behavior of digestive system,Cancer,Cancer
+D491,Neoplasm of unspecified behavior of respiratory system,Cancer,Cancer
+D492,"Neoplasm of unsp behavior of bone, soft tissue, and skin",Cancer,Cancer
+D493,Neoplasm of unspecified behavior of breast,Cancer,Cancer
+D494,Neoplasm of unspecified behavior of bladder,Cancer,Cancer
+D49511,Neoplasm of unspecified behavior of right kidney,Cancer,Cancer
+D49512,Neoplasm of unspecified behavior of left kidney,Cancer,Cancer
+D49519,Neoplasm of unspecified behavior of unspecified kidney,Cancer,Cancer
+D4959,Neoplasm of unspecified behavior of other GU organ,Cancer,Cancer
+D496,Neoplasm of unspecified behavior of brain,Cancer,Cancer
+D497,Neoplm of unsp behav of endo glands and oth prt nervous sys,Cancer,Cancer
+D4981,Neoplasm of unspecified behavior of retina and choroid,Cancer,Cancer
+D4989,Neoplasm of unspecified behavior of other specified sites,Cancer,Cancer
+D499,Neoplasm of unspecified behavior of unspecified site,Cancer,Cancer
